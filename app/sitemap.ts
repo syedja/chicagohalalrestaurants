@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import restaurants from '@/app/data/restaurants.json'
+import { restaurantsWithPages } from '@/lib/restaurants'
 
 const BASE_URL = 'https://www.chicagohalalrestaurants.com'
 
@@ -113,12 +114,21 @@ const uniqueCombos = [...new Map(
     priority: 0.9,
   }))
 
+  // /[slug] — restaurants that have their own page (a "slug" in the data)
+  const restaurantRoutes: MetadataRoute.Sitemap = restaurantsWithPages(restaurants).map((r: { slug: string }) => ({
+    url: `${BASE_URL}/${r.slug}`,
+    lastModified,
+    changeFrequency: 'weekly' as const,
+    priority: 0.7,
+  }))
+
   const allRoutes = [
     ...staticRoutes,
     ...blogRoutes,
     ...neighborhoodRoutes,
     ...cuisineNeighborhoodRoutes,
     ...chicagoRoutes,
+    ...restaurantRoutes,
   ]
 
   // Deduplicate by URL

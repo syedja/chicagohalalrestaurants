@@ -4,6 +4,7 @@ import { useMemo, useRef, useState, Fragment } from 'react';
 import styles from './RestaurantDirectory.module.css';
 import { CONTACT_EMAIL, PRICE_FEATURED, PRICE_PREMIUM, claimHref, mailtoContact } from '@/lib/siteConfig';
 import { trackEvent } from '@/components/AnalyticsTracker';
+import { hasPage, pagePath } from '@/lib/restaurants';
 
 /**
  * RestaurantDirectory — chicagohalalrestaurants.com one-pager
@@ -11,13 +12,14 @@ import { trackEvent } from '@/components/AnalyticsTracker';
  * Data contract (app/data/restaurants.json — plain array):
  *   name, address, neighborhood (slug), zip, cuisine (slug),
  *   rating, certified_halal (bool), family_friendly, delivery_available
- *   Optional future fields: tier ("free"|"featured"|"premium"), slug
+ *   Optional: tier ("free"|"featured"|"premium"), and slug plus the page
+ *   fields described in lib/restaurants.js (a slug gives it a /{slug} page)
  *
  * NOTE ON DUPLICATE NAMES: chains (The Halal Guys, Pita Inn, ...) appear
  * at multiple addresses, so name-derived slugs collide. React keys here
- * use slug+index (safe). BEFORE building /restaurantname Premium pages,
- * duplicate slugs must be made unique in the data (e.g. append location:
- * "the-halal-guys-loop", "the-halal-guys-skokie").
+ * use slug+index (safe). Page slugs are set by hand in the data, so give
+ * each location its own (e.g. "the-halal-guys-skokie"); the build refuses
+ * duplicates.
  *
  * STYLING: migrated from styled-jsx to RestaurantDirectory.module.css
  * (CSS Module) so styles are extracted into a render-blocking stylesheet
@@ -55,7 +57,7 @@ function normalize(r, i) {
     address: r.address ?? '',
     rating: typeof r.rating === 'number' ? r.rating : null,
     tier: r.tier ?? 'free',
-    slug: r.slug ?? slugify(r.name),
+    pageHref: hasPage(r) ? pagePath(r) : null,
   };
 }
 
@@ -320,8 +322,8 @@ function Card({ r, open, onToggle }) {
             <a href={mapsUrl(r.address)} target="_blank" rel="noopener noreferrer" className={styles.dir}>
               Directions →
             </a>
-            {isPremium && (
-              <a href={`/${r.slug}`} className={styles.full} data-track="restaurant_page_click">
+            {r.pageHref && (
+              <a href={r.pageHref} className={styles.full} data-track="restaurant_page_click">
                 View full page →
               </a>
             )}
