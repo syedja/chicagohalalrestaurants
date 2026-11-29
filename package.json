@@ -6,11 +6,16 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "textback:migrate": "tsx textback/scripts/migrate.ts",
+    "textback:seed": "tsx textback/scripts/seed.ts",
+    "textback:set-demo": "tsx textback/scripts/set-demo.ts",
+    "textback:test": "vitest run --dir textback/tests"
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.2.2",
     "@vercel/analytics": "^2.0.1",
+    "@vercel/functions": "^3.12.0",
     "bcryptjs": "^3.0.3",
     "next": "^16.2.4",
     "next-sitemap": "^4.2.3",
@@ -20,12 +25,16 @@
     "react-dom": "^19.0.0",
     "sharp": "^0.34.5",
     "stripe": "^22.3.0",
-    "tailwindcss": "^4.2.2"
+    "tailwindcss": "^4.2.2",
+    "twilio": "^6.3.1"
   },
   "devDependencies": {
     "@types/node": "25.6.0",
+    "@types/pg": "^8.23.1",
     "@types/react": "19.2.14",
     "eslint": "^9.0.0",
-    "eslint-config-next": "^16.2.4"
+    "eslint-config-next": "^16.2.4",
+    "tsx": "^4.23.15",
+    "vitest": "^5.1.2"
   }
 }

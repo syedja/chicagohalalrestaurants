@@ -40,3 +40,8 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .env.local
+
+# missed-call text-back
+!textback/.env.example
+# real restaurant list has owner phone numbers: keep it out of git
+textback/db/seed/restaurants.json
