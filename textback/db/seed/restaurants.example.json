@@ -1,0 +1,47 @@
+[
+  {
+    "_note": "Example only: names, numbers and links below are made up. Copy this file to restaurants.json and edit. Fields starting with _ are ignored.",
+    "slug": "example-grill",
+    "name": "Example Grill",
+    "twilio_number": "+13125550100",
+    "owner_name": "Brother Ahmed",
+    "owner_cell": "(312) 555-0101",
+    "order_url": "https://order.example.com/example-grill",
+    "hours_json": {
+      "timezone": "America/Chicago",
+      "mon": [["11:00", "22:00"]],
+      "tue": [["11:00", "22:00"]],
+      "wed": [["11:00", "22:00"]],
+      "thu": [["11:00", "22:00"]],
+      "fri": [["11:00", "13:00"], ["14:30", "23:30"]],
+      "sat": [["11:00", "02:00"]],
+      "sun": [["12:00", "21:00"]]
+    },
+    "dedupe_hours": 12,
+    "voicemail_enabled": false,
+    "landline_check_enabled": false,
+    "active": true
+  },
+  {
+    "_note": "Shows a custom greeting and texts. Leave these three out to use the defaults.",
+    "slug": "example-kabob-house",
+    "name": "Example Kabob House",
+    "twilio_number": "+17735550100",
+    "owner_name": "Sister Fatima",
+    "owner_cell": "+17735550101",
+    "order_url": "https://order.example.com/kabob",
+    "greeting_text": "Assalamu alaikum, thank you for calling {Restaurant}. We're busy with customers right now. We're texting you our menu and order link.",
+    "sms_template": "{Restaurant}: Sorry we missed your call! Menu & order: {order_url} | Hours, photos & map: {listing_url} Reply STOP to opt out.",
+    "closed_message": "{Restaurant}: Sorry we missed your call! We're closed now. Hours: {hours}. Menu & order: {order_url} | {listing_url} Reply STOP to opt out.",
+    "hours_json": {
+      "mon": [],
+      "tue": [["16:00", "23:00"]],
+      "wed": [["16:00", "23:00"]],
+      "thu": [["16:00", "23:00"]],
+      "fri": [["16:00", "00:00"]],
+      "sat": [["13:00", "00:00"]],
+      "sun": [["13:00", "22:00"]]
+    },
+    "active": true
+  }
+]
