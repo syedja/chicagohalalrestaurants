@@ -12,13 +12,17 @@ import { checkCaller, withinDedupeWindow } from './caller';
 import { isOpenAt } from './hours';
 import { maskPhone, toE164 } from './phone';
 import { findRestaurantByTwilioNumber, type Restaurant } from './restaurant';
+import { safeError, sendSms } from './sms';
 import { renderTemplate } from './templates';
-import { twilioClient } from './twilio';
+import { publicBaseUrl, twilioClient } from './twilio';
 
 type Outcome = 'texted' | 'deduped' | 'opted_out' | 'no_caller_id' | 'landline' | 'error';
 
 /** Twilio error code for "this person replied STOP to this sender". */
-const TWILIO_UNSUBSCRIBED = 21610;
+export const TWILIO_UNSUBSCRIBED = 21610;
+
+/** Longest voicemail, in seconds. Twilio's own default is 3600 (1 hour). */
+export const VOICEMAIL_MAX_SECONDS = 120;
 
 export interface TextBackJob {
   callEventId: string;
@@ -37,6 +41,28 @@ function sayAndHangUp(text: string): string {
   const response = new twilio.twiml.VoiceResponse();
   response.say(text);
   response.hangup();
+  return response.toString();
+}
+
+/**
+ * Greeting, then a voicemail after the beep. When recording ends, Twilio
+ * requests the "action" URL (which just hangs up). Without an action,
+ * Twilio would re-request this webhook and loop. The finished recording is
+ * reported separately to recordingStatusCallback.
+ */
+function sayAndRecord(text: string): string {
+  const base = publicBaseUrl();
+  const response = new twilio.twiml.VoiceResponse();
+  response.say(text);
+  response.say('If you like, leave a short message after the beep, and the team will get back to you.');
+  response.record({
+    maxLength: VOICEMAIL_MAX_SECONDS,
+    timeout: 5,
+    playBeep: true,
+    action: `${base}/api/voice/voicemail-done`,
+    recordingStatusCallback: `${base}/api/voice/recording-status`,
+    recordingStatusCallbackEvent: ['completed'],
+  });
   return response.toString();
 }
 
@@ -80,14 +106,24 @@ export async function answerMissedCall(params: Record<string, string>): Promise<
   );
 
   const job = caller.ok && !isRetry ? { callEventId: rows[0].id, restaurant, caller: caller.phone, afterHours } : null;
-  // Voicemail (voicemail_enabled) is added in step (c).
-  return { twiml: sayAndHangUp(greeting), job };
+  // Voicemail needs someone to send it to.
+  const twiml =
+    restaurant.voicemail_enabled && restaurant.owner_cell ? sayAndRecord(greeting) : sayAndHangUp(greeting);
+  return { twiml, job };
 }
 
 async function finish(callEventId: string, outcome: Outcome, messageSid: string | null, detail: string | null) {
   await db().query(
     `UPDATE textback.call_events SET outcome = $2, message_sid = $3, error_detail = $4 WHERE id = $1`,
     [callEventId, outcome, messageSid, detail],
+  );
+}
+
+/** Saves an opt-out in our own table (backup to Twilio's own list). */
+export async function recordOptOut(phone: string, restaurantId: string | null) {
+  await db().query(
+    `INSERT INTO textback.opt_outs (phone, restaurant_id) VALUES ($1, $2) ON CONFLICT DO NOTHING`,
+    [phone, restaurantId],
   );
 }
 
@@ -125,61 +161,32 @@ export async function sendTextBack(job: TextBackJob): Promise<void> {
     if (r.landline_check_enabled) {
       try {
         const info = await twilioClient().lookups.v2.phoneNumbers(caller).fetch({ fields: 'line_type_intelligence' });
-        const type = info.lineTypeIntelligence?.type;
-        if (type === 'landline') {
+        if (info.lineTypeIntelligence?.type === 'landline') {
           console.log(`${tag} is a landline, not texting`);
           return finish(callEventId, 'landline', null, null);
         }
       } catch (err) {
         // If the lookup fails, send anyway rather than miss a customer.
-        console.warn(`${tag} landline lookup failed (${(err as Error).message}); texting anyway`);
+        console.warn(`${tag} landline lookup failed (${safeError(err)}); texting anyway`);
       }
     }
 
-    // 4. Send. Passing both "from" and the Messaging Service makes Twilio
-    //    send from this restaurant's own number (it must be in the service's
-    //    sender pool, or Twilio returns error 21711), so replies come back to
-    //    the right restaurant.
-    const serviceSid = r.messaging_service_sid || process.env.TWILIO_MESSAGING_SERVICE_SID;
-    if (!serviceSid) throw new Error('TWILIO_MESSAGING_SERVICE_SID is not set');
+    // 4. Send, from this restaurant's own number so replies come back here.
     const body = renderTemplate(afterHours ? r.closed_message : r.sms_template, r);
-
-    let message;
     try {
-      message = await twilioClient().messages.create({
-        to: caller,
-        from: r.twilio_number,
-        messagingServiceSid: serviceSid,
-        body,
-        // Delivery-status callbacks (/api/sms/status) are added in step (c).
-      });
+      const message = await sendSms(r, caller, body, 'textback');
+      await finish(callEventId, 'texted', message.sid, null);
     } catch (err) {
-      const code = (err as { code?: number }).code;
-      if (code === TWILIO_UNSUBSCRIBED) {
+      if ((err as { code?: number }).code === TWILIO_UNSUBSCRIBED) {
         // They replied STOP at some point; remember it in our own table too.
-        await db().query(
-          `INSERT INTO textback.opt_outs (phone, restaurant_id) VALUES ($1, $2) ON CONFLICT DO NOTHING`,
-          [caller, r.id],
-        );
+        await recordOptOut(caller, r.id);
         console.log(`${tag} Twilio says this number opted out (21610), not texting`);
         return finish(callEventId, 'opted_out', null, 'twilio 21610');
       }
       throw err;
     }
-
-    await db().query(
-      `INSERT INTO textback.sms_events (restaurant_id, message_sid, kind, to_number, status)
-       VALUES ($1, $2, 'textback', $3, $4)
-       ON CONFLICT (message_sid) DO NOTHING`,
-      [r.id, message.sid, caller, message.status],
-    );
-    await finish(callEventId, 'texted', message.sid, null);
-    console.log(`${tag} texted (${message.sid}, status ${message.status})`);
   } catch (err) {
-    const e = err as { code?: number | string; message?: string };
-    const detail = (typeof e.code === 'number' ? `twilio ${e.code}: ` : '') + (e.message ?? 'unknown error');
-    // Twilio error messages can include the full phone number; mask it.
-    const safe = detail.replace(/\+?\d{10,15}/g, (m) => maskPhone(m)).slice(0, 300);
+    const safe = safeError(err);
     console.error(`${tag} text failed: ${safe}`);
     await finish(callEventId, 'error', null, safe).catch(() => {});
   }

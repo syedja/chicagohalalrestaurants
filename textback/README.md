@@ -1,7 +1,7 @@
 # Missed-Call Text-Back (ChicagoHalalRestaurants.com)
 
-> **Work in progress.** Done so far: step (a) database and step (b) the voice webhook and
-> text-back in demo mode. Replies, delivery status and voicemail (c), the monthly report (d),
+> **Work in progress.** Done so far: (a) database, (b) voice webhook and text-back in demo
+> mode, (c) customer replies, delivery status and optional voicemail. The monthly report (d)
 > and the full guide with compliance and costs (e) come next.
 
 When a customer calls a restaurant and nobody answers, the restaurant's phone forwards the call
@@ -14,9 +14,18 @@ The text-back service is part of the website's code (same Vercel project, same d
 apart from the site's own files:
 
 ```
-app/api/voice/incoming/route.ts   The webhook Twilio calls for every forwarded call
+app/api/voice/incoming/          Twilio calls this for every forwarded call
+app/api/sms/incoming/            Twilio calls this when someone texts our number
+app/api/sms/status/              Twilio reports delivery status here
+app/api/voice/voicemail-done/    Ends the call after a voicemail
+app/api/voice/recording-status/  Twilio reports a finished voicemail here
+app/api/voice/voicemail/[token]/ The link the owner taps to hear a voicemail
 lib/textback/                     All text-back logic
   missed-call.ts                  Greeting, logging, and the checks before texting
+  replies.ts / keywords.ts        Customer replies, STOP/START/HELP
+  sms.ts                          Sending a text and logging it
+  status.ts                       Delivery status updates
+  voicemail.ts                    Saving voicemails and the owner's listen link
   caller.ts                       Blocked/anonymous caller detection, dedupe window
   hours.ts                        "Is the restaurant open?" and the {hours} text
   templates.ts                    Filling in {Restaurant} etc., and SMS segment counting
@@ -80,7 +89,8 @@ arrive.
    numbers > your number > Voice configuration > "A call comes in": **Webhook**,
    `https://www.chicagohalalrestaurants.com/api/voice/incoming`, **HTTP POST**. Save.
    Use `www.` exactly: the site redirects the non-www address, and the signature check needs the
-   exact URL.
+   exact URL. In the same screen, also set Messaging configuration > "A message comes in" to
+   `https://www.chicagohalalrestaurants.com/api/sms/incoming` (HTTP POST) so replies work.
 4. **Vercel: add settings** (Project > Settings > Environment Variables, Production):
    `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_MESSAGING_SERVICE_SID`,
    `PUBLIC_BASE_URL` = `https://www.chicagohalalrestaurants.com`, `DEMO_MODE` = `true`.
@@ -127,6 +137,65 @@ rule is switched off for the demo record only.
 6. The text uses `closed_message` when the call comes in outside `hours_json`. Otherwise it uses
    `sms_template`. It's sent from the restaurant's own Twilio number through the Messaging Service.
    If Twilio says the person replied STOP before (error 21610), they're added to `opt_outs`.
+
+## Replies, delivery status and voicemail (step c)
+
+### Extra Twilio setting
+
+On each Twilio number: Console > Phone Numbers > Manage > Active numbers > the number >
+Messaging configuration > "A message comes in": **Webhook**,
+`https://www.chicagohalalrestaurants.com/api/sms/incoming`, **HTTP POST**.
+(This works with the Messaging Service left on "Defer to sender's webhook".)
+Delivery status and voicemail URLs are sent by the code itself, so they need no console setting.
+
+### What happens when a customer texts back
+
+- **A normal message** is saved in `textback.inbound_replies`. It's forwarded to the owner's
+  cell as `[Customer reply via text-back] +1XXXXXXXXXX: their message`, and the customer gets
+  one auto-reply: "Thanks! The team will get back to you shortly. To order now: {order_url}".
+  "One" means at most one auto-reply per customer per restaurant within `dedupe_hours`.
+- **STOP** (also UNSUBSCRIBE, END, QUIT, STOPALL, REVOKE, OPTOUT, CANCEL; the word on its own):
+  Twilio blocks further texts to that person and sends its own confirmation. We add them to
+  `textback.opt_outs` as a backup and send nothing.
+- **START / UNSTOP / YES**: removed from our `opt_outs` for that restaurant. Twilio handles the rest.
+- **HELP / INFO**: left to Twilio; we send nothing.
+- **Texts from the owner's own cell** are ignored. If the owner replies to a forwarded message,
+  it doesn't go to the customer, so the owner should text or call the customer from their own
+  phone.
+
+Two points I couldn't confirm in Twilio's current docs. First, whether a STOP is still passed to
+our webhook when Twilio's Advanced Opt-Out is off. The code works either way. Second, the exact
+default STOP/HELP reply wording.
+
+### Delivery status
+
+Every text we send asks Twilio to report progress to `/api/sms/status`. `textback.sms_events`
+keeps the latest status (`sent`, `delivered`, `undelivered`, `failed`) and Twilio's error code.
+If reports arrive out of order, a later stage is never overwritten by an earlier one.
+
+### Voicemail (off by default)
+
+Set `"voicemail_enabled": true` for a restaurant in the seed file and run
+`npm run textback:seed`. Voicemail only switches on if the restaurant also has an `owner_cell`.
+
+- After the greeting, the caller hears "If you like, leave a short message after the beep...".
+  Messages can be up to 2 minutes long. A recording under 2 seconds is treated as a hang-up.
+- The owner gets a text like `[Voicemail via text-back] Sabri Nihari: +1XXXXXXXXXX left a 0:45
+  message. Listen: https://www.chicagohalalrestaurants.com/api/voice/voicemail/...`.
+- Why a link to our site and not Twilio's? Twilio's
+  [Recordings docs](https://www.twilio.com/docs/voice/api/recording) say "Twilio enforces HTTP
+  Basic Authentication for all media URLs", so Twilio's own link would ask the owner for a
+  password. Our link fetches the audio with your Twilio credentials. It's long and random, and it
+  stops working after 30 days.
+- Optional: set `TWILIO_API_KEY_SID` and `TWILIO_API_KEY_SECRET` (Console > Account > API keys).
+  Twilio's docs suggest an API key for downloading recordings. Without them the account SID and
+  auth token are used. I haven't been able to test either against real Twilio.
+- Recordings stay in your Twilio account, and Twilio may charge for storing them. Check
+  [Twilio voice pricing](https://www.twilio.com/en-us/voice/pricing/us).
+- **Recording laws:** Twilio's `<Record>` docs remind you that you must follow laws about
+  consent to record. Illinois has strict eavesdropping rules. The caller hears that they can
+  "leave a message after the beep", but please confirm with a lawyer that this is enough before
+  turning voicemail on.
 
 ## Database setup details (step a)
 
