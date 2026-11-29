@@ -3,6 +3,7 @@
 import { useMemo, useRef, useState, Fragment } from 'react';
 import styles from './RestaurantDirectory.module.css';
 import { CONTACT_EMAIL, PRICE_FEATURED, PRICE_PREMIUM, claimHref, mailtoContact } from '@/lib/siteConfig';
+import { trackEvent } from '@/components/AnalyticsTracker';
 
 /**
  * RestaurantDirectory — chicagohalalrestaurants.com one-pager
@@ -220,7 +221,16 @@ export default function RestaurantDirectory({ restaurants = [] }) {
                       key={r.id}
                       r={r}
                       open={expanded === r.id}
-                      onToggle={() => setExpanded(expanded === r.id ? null : r.id)}
+                      onToggle={() => {
+                        if (expanded !== r.id) {
+                          trackEvent('listing_open', {
+                            restaurant_name: r.name,
+                            cuisine: r.cuisine,
+                            neighborhood: r.neighborhood,
+                          });
+                        }
+                        setExpanded(expanded === r.id ? null : r.id);
+                      }}
                     />
                   ))}
                 </div>
@@ -275,7 +285,7 @@ function Card({ r, open, onToggle }) {
   const isFeatured = r.tier === 'featured';
 
   return (
-    <article className={`${styles.card} ${isFeatured ? styles.cardFeatured : ''} ${isPremium ? styles.cardPremium : ''}`}>
+    <article data-restaurant={r.name} className={`${styles.card} ${isFeatured ? styles.cardFeatured : ''} ${isPremium ? styles.cardPremium : ''}`}>
       <button className={styles.face} onClick={onToggle} aria-expanded={open}>
         <span className={styles.row}>
           <span className={styles.name}>{r.name}</span>
@@ -311,7 +321,7 @@ function Card({ r, open, onToggle }) {
               Directions →
             </a>
             {isPremium && (
-              <a href={`/${r.slug}`} className={styles.full}>
+              <a href={`/${r.slug}`} className={styles.full} data-track="restaurant_page_click">
                 View full page →
               </a>
             )}
