@@ -10,7 +10,8 @@ import { useEffect } from 'react';
  *
  * Events (register restaurant_name as a custom dimension in GA4):
  *   directions_click  — Google Maps link          { restaurant_name }
- *   restaurant_page_click — Premium "full page"    { restaurant_name }
+ *   restaurant_page_click — "View full page" link  { restaurant_name }
+ *   order_click       — "Order online" on a /{slug} page { restaurant_name }
  *   claim_click       — "Claim or fix it" / /claim { restaurant_name }
  *   contact_click     — WhatsApp / phone / email   { method }
  *   plan_checkout_click — Stripe buy link          { plan_url }
