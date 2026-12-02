@@ -73,8 +73,20 @@ export default function RootLayout({ children }) {
               <img src="/logo.png" alt="Chicago Halal Restaurants logo" style={{ width: '40px', height: '40px', objectFit: 'contain' }} />
               <span className="nav-wordmark">Chicago Halal Restaurants</span>
             </a>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <a href="/blog" style={{
+            <div className="nav-links" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+              <a href="https://deals.chicagohalalrestaurants.com/?utm_source=chicagohalalrestaurants&utm_medium=nav&utm_campaign=deals" className="nav-deals" style={{
+                fontSize: '14px',
+                fontWeight: '700',
+                color: '#14352a',
+                background: '#f5d76e',
+                textDecoration: 'none',
+                padding: '7px 14px',
+                borderRadius: '6px',
+                whiteSpace: 'nowrap',
+              }}>
+                🔥 Deals
+              </a>
+              <a href="/blog" className="nav-guides" style={{
                 fontSize: '14px',
                 fontWeight: '600',
                 color: '#15803d',
@@ -86,7 +98,7 @@ export default function RootLayout({ children }) {
               }}>
                 Guides
               </a>
-              <a href="/grade" style={{
+              <a href="/grade" className="nav-report" style={{
                 fontSize: '14px',
                 fontWeight: '600',
                 color: '#15803d',
@@ -96,7 +108,8 @@ export default function RootLayout({ children }) {
                 border: '1.5px solid #16a34a',
                 whiteSpace: 'nowrap',
               }}>
-                Free Visibility Report
+                <span className="nav-long">Free Visibility Report</span>
+                <span className="nav-short">Free Report</span>
               </a>
               <Link href="/advertise" className="nav-owners" style={{
                 fontSize: '14px',

@@ -7,5 +7,16 @@ export const metadata = {
 }
 
 export default function Home() {
-  return <RestaurantDirectory restaurants={restaurants} />
+  return (
+    <>
+      <a
+        className="deals-banner"
+        href="https://deals.chicagohalalrestaurants.com/?utm_source=chicagohalalrestaurants&utm_medium=home_banner&utm_campaign=deals"
+      >
+        <strong>New:</strong> this week’s deals at Zabihah-certified halal restaurants
+        <span>See the deals →</span>
+      </a>
+      <RestaurantDirectory restaurants={restaurants} />
+    </>
+  )
 }

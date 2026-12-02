@@ -23,3 +23,25 @@
     max-width: 84px;
   }
 }
+
+/* Header "Deals" link and homepage deals banner */
+.nav-short { display: none; }
+@media (max-width: 480px) {
+  .nav-links { gap: 4px !important; }
+  .nav-deals, .nav-report, .nav-guides { font-size: 12px !important; padding: 6px 8px !important; }
+  .nav-long { display: none; }
+  .nav-short { display: inline; }
+}
+.deals-banner {
+  display: block;
+  background: #14352a;
+  color: #fff;
+  text-decoration: none;
+  font: 500 15px/1.4 Inter, system-ui, sans-serif;
+  padding: 12px 1rem;
+  text-align: center;
+}
+.deals-banner strong { color: #f5d76e; font-weight: 700; }
+.deals-banner span { text-decoration: underline; text-underline-offset: 3px; margin-left: 6px; white-space: nowrap; }
+.deals-banner:hover span { color: #f5d76e; }
+@media (max-width: 480px) { .deals-banner { font-size: 13.5px; padding: 10px 0.75rem; } }
