@@ -82,11 +82,6 @@ export default async function SeoPage({ searchParams }) {
             <p style={{ margin: '0.6rem 0 0', color: '#4b5563', lineHeight: 1.6 }}>{a}</p>
           </details>
         ))}
-        <p style={{ fontSize: 13, color: '#9ca3af', marginTop: '1.5rem' }}>
-          Technical checks are based on the open-source{' '}
-          <a href="https://github.com/TahaHachana/OpenSEO" target="_blank" rel="noopener noreferrer" style={{ color: '#6b7280' }}>OpenSEO</a>{' '}
-          project (MIT / Apache-2.0). A good score helps, but it does not guarantee rankings.
-        </p>
       </section>
     </main>
   );
