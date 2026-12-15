@@ -23,7 +23,7 @@ const FAQ = [
   ['Is it really free?', 'Yes. No sign-up, no card. Run it as often as you like.'],
   ['What does it check?', 'Over 40 checks: halal wording, Google restaurant data, phone, address, menu, ordering links, phone layout, security, spam from hacked sites, page titles and more.'],
   ['Will it change my website?', 'No. It only reads your public homepage, the same way Google does.'],
-  ['Who made it?', 'Chicago Halal Restaurants, the halal food directory for Chicagoland, built on the open-source OpenSEO checker.'],
+  ['Who made it?', 'Chicago Halal Restaurants, the halal food directory for Chicagoland.'],
 ];
 
 const faqLd = {
