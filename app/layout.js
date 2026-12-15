@@ -130,6 +130,10 @@ export default function RootLayout({ children }) {
             About us
           </Link>
           <span style={{ color: '#d1d5db', margin: '0 0.6rem' }}>·</span>
+          <Link href="/seo" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
+            Free Halal SEO Checkup
+          </Link>
+          <span style={{ color: '#d1d5db', margin: '0 0.6rem' }}>·</span>
           <Link href="/claim" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
             For restaurant owners: claim or fix your listing →
           </Link>
