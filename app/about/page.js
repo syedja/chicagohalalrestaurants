@@ -1,5 +1,7 @@
 import Link from 'next/link'
 import { CONTACT_EMAIL, mailtoContact } from '@/lib/siteConfig'
+import { CERT_BODIES } from '@/lib/restaurants'
+import CertBadge from '@/components/CertBadge'
 
 export const metadata = {
   title: 'About Us | Chicago Halal Restaurants',
@@ -56,23 +58,23 @@ export default function About() {
 
       <section style={card}>
         <h2 style={h2}>What our halal labels mean</h2>
-        <div style={{ display: 'grid', gap: '0.75rem', marginBottom: '1rem' }}>
-          <div style={{ background: IVORY, border: `1px solid ${GOLD}`, borderRadius: '10px', padding: '0.85rem 1rem' }}>
-            <div style={{ fontWeight: 700, color: '#7a5c00', fontSize: '0.95rem' }}>Zabihah Halal Certified</div>
-            <div style={{ color: '#555', fontSize: '0.88rem', lineHeight: 1.6 }}>
-              We have verified this restaurant&apos;s Zabihah certification with HMS or HFSAA.
+        <div style={{ display: 'grid', gap: '0.9rem', marginBottom: '1rem' }}>
+          <div style={{ display: 'flex', gap: '0.9rem', alignItems: 'flex-start', flexWrap: 'wrap' }}>
+            <CertBadge certified body="HFSAA" compact />
+            <div style={{ color: '#4A5A51', fontSize: '0.92rem', lineHeight: 1.6, flex: '1 1 240px' }}>
+              We confirmed this restaurant&apos;s Zabihah certificate with the certifier and recorded the date.
             </div>
           </div>
-          <div style={{ background: '#fff', border: '1px solid #e6dfc9', borderRadius: '10px', padding: '0.85rem 1rem' }}>
-            <div style={{ fontWeight: 700, color: FOREST, fontSize: '0.95rem' }}>Halal</div>
-            <div style={{ color: '#555', fontSize: '0.88rem', lineHeight: 1.6 }}>
-              Listed as halal in public listings. Please confirm Zabihah status directly with the restaurant.
+          <div style={{ display: 'flex', gap: '0.9rem', alignItems: 'flex-start', flexWrap: 'wrap' }}>
+            <CertBadge certified={false} compact />
+            <div style={{ color: '#4A5A51', fontSize: '0.92rem', lineHeight: 1.6, flex: '1 1 240px' }}>
+              Listed as halal, but we haven&apos;t seen a certificate yet. Please confirm with the restaurant.
             </div>
           </div>
         </div>
         <p style={{ ...p, margin: 0 }}>
-          Certifications we accept: HFSAA (Halal Food Standards Alliance of America) and HMS (Halal
-          Monitoring Services).
+          Certifiers we accept: {CERT_BODIES.map((c) => `${c.name} (${c.full})`).join(', ')}.{' '}
+          <Link href="/how-we-verify" style={{ color: FOREST, fontWeight: 600 }}>How we verify</Link>
         </p>
       </section>
 

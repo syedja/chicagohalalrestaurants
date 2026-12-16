@@ -1,4 +1,5 @@
 import fs from 'fs'
+import { onlyNew } from './dedupe.mjs'
 
 const API_KEY = process.env.GOOGLE_MAPS_API_KEY
 
@@ -54,9 +55,11 @@ async function fetchAndMerge() {
     }
   }
 
-  const merged = [...existing, ...newRestaurants]
+  // Duplicate check: normalised name + address (see scripts/dedupe.mjs).
+  const fresh = onlyNew(existing, newRestaurants).map((r) => ({ ...r, certStatus: 'unverified' }))
+  const merged = [...existing, ...fresh]
   fs.writeFileSync('app/data/restaurants.json', JSON.stringify(merged, null, 2))
-  console.log(`\nDone! Added ${newRestaurants.length} new restaurants. Total: ${merged.length}`)
+  console.log(`\nDone! Added ${fresh.length} new restaurants. Total: ${merged.length}`)
 }
 
 fetchAndMerge()

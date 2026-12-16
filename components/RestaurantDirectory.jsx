@@ -4,6 +4,9 @@ import { useMemo, useRef, useState, Fragment } from 'react';
 import styles from './RestaurantDirectory.module.css';
 import { CONTACT_EMAIL, PRICE_FEATURED, PRICE_PREMIUM, claimHref, mailtoContact } from '@/lib/siteConfig';
 import { trackEvent } from '@/components/AnalyticsTracker';
+import { CERT_BODIES, isCertified } from '@/lib/restaurants';
+import CertBadge from '@/components/CertBadge';
+import { openFeedbackForm } from '@/components/FeedbackForms';
 
 /**
  * RestaurantDirectory — chicagohalalrestaurants.com one-pager
@@ -50,8 +53,10 @@ function normalize(r, i) {
     cuisine: prettify(r.cuisine ?? 'halal'),
     cuisineRaw: r.cuisine ?? 'halal',
     neighborhood: prettify(r.neighborhood ?? ''),
-    certifiedHalal: r.certified_halal ?? false,
-    zabihahConfirmed: r.zabihah_confirmed ?? false,
+    nameAlt: r.nameAlt ?? '',
+    certified: isCertified(r),
+    certBody: r.certBody ?? '',
+    certCheckedAt: r.certCheckedAt ?? '',
     address: r.address ?? '',
     rating: typeof r.rating === 'number' ? r.rating : null,
     tier: r.tier ?? 'free',
@@ -71,10 +76,14 @@ function mapsUrl(address) {
 export default function RestaurantDirectory({ restaurants = [] }) {
   const [query, setQuery] = useState('');
   const [cuisineFilter, setCuisineFilter] = useState('All');
+  const [certOnly, setCertOnly] = useState(false);
   const [expanded, setExpanded] = useState(null);
   const mainRef = useRef(null);
 
   const data = useMemo(() => restaurants.map(normalize), [restaurants]);
+  const certifiedCount = useMemo(() => data.filter((r) => r.certified).length, [data]);
+  const areaCount = useMemo(() => new Set(data.map((r) => r.neighborhood).filter(Boolean)).size, [data]);
+  const certNames = CERT_BODIES.map((c) => c.name).join(', ').replace(/, ([^,]*)$/, ' or $1');
 
   const cuisines = useMemo(() => {
     const map = new Map();
@@ -88,10 +97,18 @@ export default function RestaurantDirectory({ restaurants = [] }) {
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return data
+      .filter((r) => !certOnly || r.certified)
       .filter((r) => cuisineFilter === 'All' || r.cuisineRaw === cuisineFilter)
-      .filter((r) => !q || r.name.toLowerCase().includes(q) || r.cuisine.toLowerCase().includes(q))
+      .filter((r) =>
+        !q ||
+        r.name.toLowerCase().includes(q) ||
+        r.nameAlt.includes(query.trim()) ||
+        r.cuisine.toLowerCase().includes(q) ||
+        r.neighborhood.toLowerCase().includes(q))
       .sort((a, b) => a.name.localeCompare(b.name));
-  }, [data, query, cuisineFilter]);
+  }, [data, query, cuisineFilter, certOnly]);
+
+  const clearAll = () => { setQuery(''); setCuisineFilter('All'); setCertOnly(false); };
 
   const grouped = useMemo(() => {
     const map = new Map();
@@ -120,18 +137,18 @@ export default function RestaurantDirectory({ restaurants = [] }) {
       <header className={styles.hero}>
         <div className={styles.heroLattice} aria-hidden="true" />
         <div className={styles.heroInner}>
-          <p className={styles.heroEyebrow}>Halal Restaurants · Chicago &amp; Suburbs</p>
           <h1 className={styles.heroTitle}>
-            Every Halal Restaurant<br />
-            in Chicagoland. <em>One Page.</em>
+            Halal food in Chicagoland, <em>checked before it&apos;s listed.</em>
           </h1>
           <p className={styles.heroSub}>
-            {data.length} restaurants across {cuisines.length} cuisines — alphabetical, searchable, and growing every week.
+            {`${data.length} restaurants across ${areaCount} areas. `}Every Zabihah badge is confirmed against the
+            certifier&apos;s own records. Verification is free, and it is never for sale.
           </p>
           <p className={styles.heroDisclaimer}>
-            (Zabihah halal status should be verified directly with each restaurant.)
+            Listings without the Zabihah badge are not yet verified. Please confirm with the restaurant before ordering.
           </p>
 
+          <div className={styles.searchRow}>
           <div className={styles.searchwrap} role="search">
             <svg className={styles.searchIcon} viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
               <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" strokeWidth="2" />
@@ -139,24 +156,40 @@ export default function RestaurantDirectory({ restaurants = [] }) {
             </svg>
             <input
               type="text"
-              placeholder="Search a restaurant or a cuisine…"
+              placeholder="Search a restaurant, cuisine or area…"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              aria-label="Search restaurants by name or cuisine"
+              aria-label="Search restaurants by name, cuisine or area"
             />
             {query && (
               <button className={styles.searchClear} onClick={() => setQuery('')} aria-label="Clear search">
-                ✕
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
               </button>
             )}
           </div>
-
-          <a
-            className={styles.addRestaurantLink}
-            href="/advertise"
+          <button
+            type="button"
+            className={`${styles.certToggle} ${certOnly ? styles.certToggleOn : ''}`}
+            aria-pressed={certOnly}
+            onClick={() => setCertOnly(!certOnly)}
           >
-            Don't see your favorite restaurant? Help us complete Chicagoland's halal restaurant directory. <strong>Add a Restaurant →</strong>
-          </a>
+            <span className={styles.certToggleBox} aria-hidden="true">
+              {certOnly && (
+                <svg viewBox="0 0 24 24" width="14" height="14"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
+              )}
+            </span>
+            Zabihah certified only
+            <span className={styles.certToggleCount}>{certifiedCount} certified</span>
+          </button>
+          </div>
+
+          <button
+            type="button"
+            className={styles.addRestaurantLink}
+            onClick={() => openFeedbackForm('suggest')}
+          >
+            Don&apos;t see your favorite restaurant? <strong>Suggest a restaurant →</strong>
+          </button>
 
           <div className={styles.chips} role="group" aria-label="Filter by cuisine">
             <button
@@ -177,6 +210,21 @@ export default function RestaurantDirectory({ restaurants = [] }) {
           </div>
         </div>
       </header>
+
+      {/* ============ BADGE KEY ============ */}
+      <section className={styles.badgeKey} aria-label="What the badges mean">
+        <div className={styles.badgeKeyInner}>
+          <div className={styles.badgeKeyItem}>
+            <CertBadge certified body="HFSAA" compact />
+            <p>We confirmed this restaurant&apos;s Zabihah certificate with {certNames} and recorded the date.</p>
+          </div>
+          <div className={styles.badgeKeyItem}>
+            <CertBadge certified={false} compact />
+            <p>Listed as halal, but we haven&apos;t seen a certificate yet. Ask the restaurant before ordering.</p>
+          </div>
+          <a className={styles.badgeKeyLink} href="/how-we-verify">How we verify →</a>
+        </div>
+      </section>
 
       {/* ============ A–Z INDEX RAIL ============ */}
       <nav className={styles.azbar} aria-label="Jump to letter">
@@ -200,11 +248,26 @@ export default function RestaurantDirectory({ restaurants = [] }) {
       <main className={styles.ledger} ref={mainRef}>
         {filtered.length === 0 ? (
           <div className={styles.empty}>
-            <p className={styles.emptyTitle}>No restaurants match “{query}”.</p>
-            <p className={styles.emptyHint}>Try a shorter name, or clear the cuisine filter.</p>
-            <button className={styles.emptyReset} onClick={() => { setQuery(''); setCuisineFilter('All'); }}>
-              Show all {data.length} restaurants
-            </button>
+            <p className={styles.emptyTitle}>
+              {certOnly && certifiedCount === 0
+                ? 'No restaurants are Zabihah-verified on our list yet.'
+                : query
+                  ? `No restaurants match “${query}”.`
+                  : 'No restaurants match these filters.'}
+            </p>
+            <p className={styles.emptyHint}>
+              {certOnly && certifiedCount === 0
+                ? "We're confirming certificates with the certifiers now. Own a certified restaurant? Send us your certificate, it's free."
+                : "Try a shorter name, clear the filters, or tell us about a place we're missing."}
+            </p>
+            <div className={styles.emptyActions}>
+              <button className={styles.emptyReset} onClick={clearAll}>
+                Clear filters
+              </button>
+              <button className={`${styles.emptyReset} ${styles.emptyGhost}`} onClick={() => openFeedbackForm('suggest', query)}>
+                Suggest a restaurant
+              </button>
+            </div>
           </div>
         ) : (
           orderedLetters.map((letter) => (
@@ -254,10 +317,10 @@ export default function RestaurantDirectory({ restaurants = [] }) {
           <p className={styles.footEyebrow}>For restaurant owners</p>
           <h2 className={styles.footTitle}>Your restaurant belongs on this page.</h2>
           <p className={styles.footCopy}>
-            Free listings for every Zabihah halal restaurant in Chicagoland. Featured spots and
-            dedicated pages available.
+            Listing is free for every halal restaurant in Chicagoland, and so is Zabihah verification.
+            Send us your certificate and we&apos;ll confirm it with the certifier. Pay only to stand out.
           </p>
-          <p className={styles.footTiers}>Featured {PRICE_FEATURED} and Premium {PRICE_PREMIUM} available. Accepted certifications: HFSAA, HMS.</p>
+          <p className={styles.footTiers}>Featured {PRICE_FEATURED} and Premium {PRICE_PREMIUM} available. Accepted certifiers: {CERT_BODIES.map((c) => c.name).join(', ')}.</p>
           <div className={styles.footActions}>
             <a className={styles.footBtn} href="https://wa.me/16302104365" target="_blank" rel="noopener noreferrer">
               WhatsApp us · (630) 210-4365
@@ -288,7 +351,10 @@ function Card({ r, open, onToggle }) {
     <article data-restaurant={r.name} className={`${styles.card} ${isFeatured ? styles.cardFeatured : ''} ${isPremium ? styles.cardPremium : ''}`}>
       <button className={styles.face} onClick={onToggle} aria-expanded={open}>
         <span className={styles.row}>
-          <span className={styles.name}>{r.name}</span>
+          <span className={styles.name}>
+            {r.name}
+            {r.nameAlt && <span className={styles.nameAlt} lang="ar" dir="rtl">{r.nameAlt}</span>}
+          </span>
           {r.rating != null && (
             <span className={styles.rating} aria-label={`Rated ${r.rating} out of 5`}>
               <svg viewBox="0 0 20 20" width="12" height="12" aria-hidden="true">
@@ -306,8 +372,7 @@ function Card({ r, open, onToggle }) {
           {r.neighborhood ? ` · ${r.neighborhood}` : ''}
         </span>
         <span className={styles.badges}>
-          {r.zabihahConfirmed && <span className={`${styles.badge} ${styles.badgeZabihah}`}>Zabihah Halal Certified</span>}
-          {r.certifiedHalal && !r.zabihahConfirmed && <span className={`${styles.badge} ${styles.badgeCert}`}>Halal</span>}
+          <CertBadge certified={r.certified} body={r.certBody} checkedAt={r.certCheckedAt} />
           {isPremium && <span className={`${styles.badge} ${styles.badgePrem}`}>★ Premium</span>}
           {isFeatured && !isPremium && <span className={`${styles.badge} ${styles.badgeFeat}`}>Featured</span>}
         </span>

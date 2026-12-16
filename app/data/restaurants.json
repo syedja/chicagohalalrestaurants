@@ -8,7 +8,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Bundoo Khan",
@@ -19,7 +20,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Ghareeb Nawaz Restaurant",
@@ -30,7 +32,8 @@
     "rating": 4.1,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Usmania Fine Dining",
@@ -41,7 +44,8 @@
     "rating": 4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Ali's Nihari & BBQ",
@@ -52,7 +56,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Serena Restaurant",
@@ -63,7 +68,8 @@
     "rating": 4.1,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Naan On Devon & Grill",
@@ -74,7 +80,8 @@
     "rating": 4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Pak Sweets",
@@ -85,7 +92,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Karachi Chaat House",
@@ -96,10 +104,11 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Spinzer Restaurant | Authentic Pakistani Food",
+    "name": "Spinzer Restaurant",
     "address": "2331 W Devon Ave, Chicago, IL 60659, USA",
     "neighborhood": "devon-ave",
     "zip": "",
@@ -107,7 +116,8 @@
     "rating": 4.1,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Kabab King Grill Fine Dinning",
@@ -118,7 +128,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Delhi Darbar Chicago Restaurant",
@@ -129,19 +140,20 @@
     "rating": 4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "AJWAAH SWEETS",
+    "name": "Ajwaah Sweets",
     "address": "2453 W Devon Ave, Chicago, IL 60659, USA",
-    "zabihah_confirmed": true,
     "neighborhood": "devon-ave",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Nepal House",
@@ -152,7 +164,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "King Sweets Restaurant",
@@ -163,7 +176,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Tabaq Restaurant",
@@ -174,7 +188,8 @@
     "rating": 4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Khan B.B.Q. Restaurant",
@@ -185,10 +200,11 @@
     "rating": 3.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Halal Smash Burger and Phillies (Devon California)",
+    "name": "Halal Smash Burger and Phillies",
     "address": "6404 N California Ave, Chicago, IL 60659, USA",
     "neighborhood": "devon-ave",
     "zip": "",
@@ -196,7 +212,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "OMG Nafisa's Kitchen",
@@ -207,7 +224,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Awami Bazaar",
@@ -218,19 +236,20 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Addah",
     "address": "1300 S Main St U, Lombard, IL 60148, USA",
-    "zabihah_confirmed": true,
     "neighborhood": "chicago",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Zahid Nihari",
@@ -241,7 +260,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Kabab Mahal",
@@ -252,7 +272,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Tandoori AlBadia Dallah",
@@ -263,7 +284,8 @@
     "rating": 4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Al Halal Zaiqa Restaurant",
@@ -274,7 +296,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Shahi Nihari and Chopsticks",
@@ -285,7 +308,8 @@
     "rating": 3.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Tandoori Restaurant",
@@ -296,7 +320,8 @@
     "rating": 4.1,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Niwaala Street Food",
@@ -307,7 +332,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Shan Restaurant and Grocery",
@@ -318,7 +344,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Rehman Sweets",
@@ -329,7 +356,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Kababish BBQ & Grill",
@@ -340,10 +368,11 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "TASTY NIHARI & Burger Tree(Zabiha Halal)",
+    "name": "Tasty Nihari & Burger Tree",
     "address": "2255 W Schaumburg Rd, Schaumburg, IL 60194, USA",
     "neighborhood": "chicago",
     "zip": "",
@@ -351,7 +380,8 @@
     "rating": 3.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Hyderabad House",
@@ -362,7 +392,8 @@
     "rating": 3.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Mehrab Restaurant",
@@ -373,7 +404,8 @@
     "rating": 4.1,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Curry Kitchen",
@@ -384,10 +416,11 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "NYC HALAL EATS",
+    "name": "NYC Halal Eats",
     "address": "2657 W Devon Ave, Chicago, IL 60659, USA",
     "neighborhood": "devon-ave",
     "zip": "",
@@ -395,7 +428,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Thali Corner",
@@ -406,7 +440,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Hyderabad Kitchen - Dining",
@@ -417,7 +452,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Usmania Chinese Restaurant",
@@ -428,7 +464,8 @@
     "rating": 3.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "The Charcoal Grill",
@@ -439,7 +476,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Biryani Baithak",
@@ -450,7 +488,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Desi Tadka",
@@ -461,7 +500,8 @@
     "rating": 4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Bawarchi Biryanis Schaumburg",
@@ -472,7 +512,8 @@
     "rating": 4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "VANAM - INDIAN VEGETARIAN",
@@ -483,7 +524,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Nawabi Hyderabad House - Biryani Place",
@@ -494,7 +536,8 @@
     "rating": 3.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Tabla Indian Restaurant Schaumburg",
@@ -505,7 +548,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "TASTY BITES USA",
@@ -516,7 +560,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Hyderabad House",
@@ -527,7 +572,8 @@
     "rating": 3.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Bikanervala Schaumburg",
@@ -538,7 +584,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Barakat Restaurant",
@@ -549,7 +596,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Choice Indian Restaurant",
@@ -560,7 +608,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Deccani Zaiqah",
@@ -571,7 +620,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Kolachi Tandoori Grill express",
@@ -582,7 +632,8 @@
     "rating": 3.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "New Delhi Restaurant of India",
@@ -593,7 +644,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Ali Baba Kabab",
@@ -604,7 +656,8 @@
     "rating": 4.1,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Eggholic - Indian Street Food",
@@ -615,7 +668,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "The Port of Peri Peri",
@@ -626,7 +680,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Al Bawadi Grill",
@@ -637,7 +692,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Al Manakeesh",
@@ -648,10 +704,11 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "M'dakhan (Mdakhan - مدخن)‎",
+    "name": "M'dakhan",
     "address": "9115 S Harlem Ave, Bridgeview, IL 60455, USA",
     "neighborhood": "bridgeview",
     "zip": "",
@@ -659,7 +716,9 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "nameAlt": "مدخن",
+    "certStatus": "unverified"
   },
   {
     "name": "The Nile Restaurant",
@@ -670,10 +729,11 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "REEF KABOB مشاوي ريف",
+    "name": "Reef Kabob",
     "address": "7219 W 103rd St, Palos Hills, IL 60465, USA",
     "neighborhood": "bridgeview",
     "zip": "",
@@ -681,7 +741,9 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "nameAlt": "مشاوي ريف",
+    "certStatus": "unverified"
   },
   {
     "name": "Alasala Restaurant",
@@ -692,7 +754,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Ghawar restaurant",
@@ -703,7 +766,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Mashawee Guy",
@@ -714,7 +778,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Baba Saj - Palos Hills",
@@ -725,7 +790,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Hello Shawarma",
@@ -736,10 +802,11 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Atino’s Pizza & Mediterranean Cuisine",
+    "name": "Atino's Pizza & Mediterranean Cuisine",
     "address": "8711 W 95th St, Hickory Hills, IL 60457, USA",
     "neighborhood": "bridgeview",
     "zip": "",
@@ -747,7 +814,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Fattoush",
@@ -758,7 +826,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Hakuna Matata",
@@ -769,7 +838,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Baba Saj - Oak Lawn",
@@ -780,7 +850,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Palace Istanbul Kebab House",
@@ -791,7 +862,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "SemSem Mediterranean",
@@ -802,7 +874,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Noon O Kabab of Hickory Hills",
@@ -813,7 +886,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Nariman Restaurants",
@@ -824,10 +898,11 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Mandi king ملك المندي",
+    "name": "Mandi King",
     "address": "6925 W 111th St, Worth, IL 60482, USA",
     "neighborhood": "bridgeview",
     "zip": "",
@@ -835,7 +910,9 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "nameAlt": "ملك المندي",
+    "certStatus": "unverified"
   },
   {
     "name": "Pita Land",
@@ -846,7 +923,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Jarasa Kabob - Skokie",
@@ -857,7 +935,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Sarra Grill",
@@ -868,7 +947,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Zad",
@@ -879,7 +959,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "The Fry Fusion",
@@ -890,7 +971,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Pita Inn",
@@ -901,10 +983,11 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Spice & Fire Grill مطعم بهار و نار",
+    "name": "Spice & Fire Grill",
     "address": "7925 Golf Rd, Morton Grove, IL 60053, USA",
     "neighborhood": "skokie",
     "zip": "",
@@ -912,7 +995,9 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "nameAlt": "مطعم بهار و نار",
+    "certStatus": "unverified"
   },
   {
     "name": "Kabul House Restaurant",
@@ -923,7 +1008,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Al Safa Mandi House",
@@ -934,7 +1020,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Hello Shawarma",
@@ -945,7 +1032,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Ya Hala Food Catering",
@@ -956,7 +1044,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Al Bawadi Grill",
@@ -967,7 +1056,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "The Halal Guys",
@@ -978,7 +1068,8 @@
     "rating": 4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Skokie Grill and Bakery",
@@ -989,7 +1080,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Habibi In Mediterranean Grill-Evanston",
@@ -1000,7 +1092,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Shemroon kabab house",
@@ -1011,7 +1104,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Taboun Grill",
@@ -1022,7 +1116,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Cappadocia Mediterranean Grill",
@@ -1033,7 +1128,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Larsa Mediterranean Grill & Pizzeria",
@@ -1044,7 +1140,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Habibi In Mediterranean Grill - Elk Grove",
@@ -1055,7 +1152,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Hakuna Matata 2",
@@ -1066,7 +1164,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Nashmi",
@@ -1077,10 +1176,11 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "NYC HALAL EATS (Burbank/Bridgeview) The Original!",
+    "name": "NYC Halal Eats",
     "address": "8409 S Harlem Ave, Burbank, IL 60459, USA",
     "neighborhood": "bridgeview",
     "zip": "",
@@ -1088,7 +1188,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Al Basha Restaurant",
@@ -1099,7 +1200,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Taza Bakery and Hadramout Restaurant",
@@ -1110,7 +1212,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Nineveh Kebob Express",
@@ -1121,7 +1224,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Libanais Restaurant",
@@ -1132,7 +1236,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "The Gundis Kurdish Kitchen",
@@ -1143,7 +1248,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Noon O Kabab Chicago",
@@ -1154,7 +1260,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Bab Alsalam Restaurant",
@@ -1165,7 +1272,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Shawarma inn 2",
@@ -1176,7 +1284,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Afghan Bamyan Kabob",
@@ -1187,7 +1296,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Hala In Restaurant",
@@ -1198,7 +1308,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Mr. Kabab",
@@ -1209,7 +1320,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Elia Chicago",
@@ -1220,7 +1332,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Alhambra Palace Chicago",
@@ -1231,7 +1344,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Rumi Middle Eastern Grill",
@@ -1242,7 +1356,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Sultan's Market",
@@ -1253,7 +1368,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Al-Diar Restaurant",
@@ -1264,7 +1380,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Olive Mountain Grill",
@@ -1275,7 +1392,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Cedar Palace",
@@ -1286,7 +1404,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Old Jerusalem Restaurant",
@@ -1297,7 +1416,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Bai Ordo",
@@ -1308,7 +1428,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Aba",
@@ -1319,7 +1440,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Antepli Mediterranean Grill",
@@ -1330,7 +1452,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Kebab House",
@@ -1341,7 +1464,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Cafe Istanbul",
@@ -1352,7 +1476,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "THE CHEF GRILL",
@@ -1363,7 +1488,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "iCafe Chicago",
@@ -1374,10 +1500,11 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Bereket Turkish Mediterranean restaurant (Halal Certified)",
+    "name": "Bereket Turkish Mediterranean Restaurant",
     "address": "333 S Franklin St, Chicago, IL 60606, USA",
     "neighborhood": "chicago",
     "zip": "",
@@ -1385,7 +1512,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Zizi's Cafe",
@@ -1396,7 +1524,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Turkish Doner",
@@ -1407,7 +1536,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Turquoise Cafe & Restaurant",
@@ -1418,7 +1548,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "ANATOLIA",
@@ -1429,7 +1560,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "My Doner",
@@ -1440,7 +1572,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Avaspi",
@@ -1451,7 +1584,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Istanbul Mediterranean Grill,Baklava&Kunafa",
@@ -1462,7 +1596,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Chicago Kabob House",
@@ -1473,7 +1608,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "SHAHIRIZADA RESTAURANT",
@@ -1484,7 +1620,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Habibi Shawarma",
@@ -1495,7 +1632,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Jibek Jolu",
@@ -1506,7 +1644,8 @@
     "rating": 4.1,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Pitaville Mediterranean Grill",
@@ -1517,7 +1656,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Shawarma Express",
@@ -1528,7 +1668,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Hungry Belly",
@@ -1539,7 +1680,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Vasili's",
@@ -1550,7 +1692,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Kabab King Grill Naperville fine Dining",
@@ -1561,7 +1704,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Mediterranean Oasis Mart",
@@ -1572,7 +1716,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Pita Inn",
@@ -1583,7 +1728,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Afghani Box",
@@ -1594,7 +1740,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Charred Fork",
@@ -1605,7 +1752,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Milliy Family Restaurant",
@@ -1616,7 +1764,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Anatolian Flame",
@@ -1627,7 +1776,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Istanbul Market and Cafe",
@@ -1638,7 +1788,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Jerusalem Cafe - Restaurant and Grill - Lombard",
@@ -1649,7 +1800,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Suda's",
@@ -1660,7 +1812,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Sinya Mediterranean",
@@ -1671,7 +1824,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Salam Restaurant",
@@ -1682,10 +1836,11 @@
     "rating": 4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Mashawee guy",
+    "name": "Mashawee Guy",
     "address": "13010 LaGrange Rd, Palos Park, IL 60464, USA",
     "neighborhood": "bridgeview",
     "zip": "",
@@ -1693,7 +1848,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Krave Restaurant-Bridgeview",
@@ -1704,7 +1860,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Shah's Halal Food",
@@ -1715,10 +1872,11 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "البوادي",
+    "name": "Al Bawadi",
     "address": "7285 W 87th St, Bridgeview, IL 60455, USA",
     "neighborhood": "bridgeview",
     "zip": "",
@@ -1726,7 +1884,9 @@
     "rating": 3.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "nameAlt": "البوادي",
+    "certStatus": "unverified"
   },
   {
     "name": "Hangry Cluck",
@@ -1737,7 +1897,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Mighty Halal",
@@ -1748,7 +1909,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Holy Buckets Halal Chicken & Pizza",
@@ -1759,10 +1921,11 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "HALAL INN (Pizza, Wings & Grilled Chicken)",
+    "name": "Halal Inn",
     "address": "4825 N Kedzie Ave, Chicago, IL 60625, USA",
     "neighborhood": "chicago",
     "zip": "",
@@ -1770,10 +1933,11 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Ali's broast & burgers evanston حلال",
+    "name": "Ali's Broast & Burgers",
     "address": "955 W Howard St, Evanston, IL 60202, USA",
     "neighborhood": "chicago",
     "zip": "",
@@ -1781,7 +1945,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Crimson Coward",
@@ -1792,7 +1957,8 @@
     "rating": 4.1,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Nash Bros",
@@ -1803,7 +1969,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Holy Buckets Halal Chicken & Pizza",
@@ -1814,10 +1981,11 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Dave’s Hot Chicken",
+    "name": "Dave's Hot Chicken",
     "address": "169 W Ontario St, Chicago, IL 60654, USA",
     "neighborhood": "chicago",
     "zip": "",
@@ -1825,10 +1993,11 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "FRY CHICKEN ‘N FRIES - Niles",
+    "name": "FRY CHICKEN 'N FRIES - Niles",
     "address": "8439 W Golf Rd, Niles, IL 60714, USA",
     "neighborhood": "chicago",
     "zip": "",
@@ -1836,7 +2005,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "MR BROAST LOMBARD \"HOME OF THE ZINGER BURGER\"",
@@ -1847,10 +2017,11 @@
     "rating": 3.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Krispy's Halal كرسبي حلال",
+    "name": "Krispy's Halal",
     "address": "10137 S Harlem Ave, Chicago Ridge, IL 60415, USA",
     "neighborhood": "chicago",
     "zip": "",
@@ -1858,7 +2029,9 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "nameAlt": "كرسبي حلال",
+    "certStatus": "unverified"
   },
   {
     "name": "The Halal Guys",
@@ -1869,10 +2042,11 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Student Burger (Halal)",
+    "name": "Student Burger",
     "address": "2110 E Army Trail Rd, Addison, IL 60101, USA",
     "neighborhood": "chicago",
     "zip": "",
@@ -1880,7 +2054,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Red Light Chicken",
@@ -1891,7 +2066,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "The Halal Burger",
@@ -1902,7 +2078,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Firefly Burger",
@@ -1913,10 +2090,11 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Halal Food • حلال فود",
+    "name": "Halal Food",
     "address": "5601 W 79th St Unit A, Burbank, IL 60459, USA",
     "neighborhood": "oak-lawn",
     "zip": "",
@@ -1924,7 +2102,9 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "nameAlt": "حلال فود",
+    "certStatus": "unverified"
   },
   {
     "name": "Halal Express Cuisine",
@@ -1935,10 +2115,11 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Fry the Coop (Oak Lawn)",
+    "name": "Fry the Coop",
     "address": "5128 W 95th St, Oak Lawn, IL 60453, USA",
     "neighborhood": "oak-lawn",
     "zip": "",
@@ -1946,7 +2127,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Brooklyn Halal Grilled Chicken & Pizza",
@@ -1957,7 +2139,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "The Halal Burger",
@@ -1968,7 +2151,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Wing Snob",
@@ -1979,7 +2163,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Holy Peno",
@@ -1990,7 +2175,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "CHI TEA - Hot Chicken & Burgers",
@@ -2001,7 +2187,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Safari Somali Cuisine",
@@ -2012,7 +2199,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "BULSHO restaurant",
@@ -2023,7 +2211,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Tesfa Ethiopian Cuisine",
@@ -2034,7 +2223,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Demera Restaurant",
@@ -2045,7 +2235,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Awash Ethiopian Restaurant",
@@ -2056,7 +2247,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Ethiopian Diamond Restaurant & Bar",
@@ -2067,7 +2259,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Axum Ethiopian Restaurant",
@@ -2078,7 +2271,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Ethio Beans Ethiopian Restaurant and Cafe",
@@ -2089,7 +2283,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Michuu Ethiopian Restaurant",
@@ -2100,7 +2295,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Denden Restaurant",
@@ -2111,7 +2307,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Mogadishu Restaurant",
@@ -2122,7 +2319,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Gorée Cuisine",
@@ -2133,10 +2331,11 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Pa Lian Burmese Restaurant ( BYOB)",
+    "name": "Pa Lian Burmese Restaurant",
     "address": "254 E Geneva Rd, Wheaton, IL 60187, USA",
     "neighborhood": "chicago",
     "zip": "",
@@ -2144,7 +2343,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Zebda",
@@ -2155,7 +2355,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Yassa African Restaurant",
@@ -2166,7 +2367,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Beit Shawarma",
@@ -2177,7 +2379,8 @@
     "rating": 5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Halal Food Studio",
@@ -2188,7 +2391,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Crave Cookies - Evanston",
@@ -2199,7 +2403,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Smash IT Burgers",
@@ -2210,10 +2415,11 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Asada mexican grill (Aurora-Naperville)",
+    "name": "Asada Mexican Grill",
     "address": "633 Rte 59, Aurora, IL 60504, USA",
     "neighborhood": "naperville",
     "zip": "",
@@ -2221,7 +2427,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Bombay Chopsticks by India House-Naperville",
@@ -2232,7 +2439,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Deccan Spice",
@@ -2243,7 +2451,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "JK Kabab",
@@ -2254,7 +2463,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Dave's Hot Chicken",
@@ -2265,7 +2475,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Sara's Pakistani & Indian Cuisine",
@@ -2276,7 +2487,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Fusion Social",
@@ -2287,7 +2499,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Nawabi Hyderabad House",
@@ -2298,7 +2511,8 @@
     "rating": 3.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Bundoo Khan Express Grill",
@@ -2309,7 +2523,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "J'S Kitchen",
@@ -2320,10 +2535,11 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Sorry Mommy Restaurant (Halal)",
+    "name": "Sorry Mommy Restaurant",
     "address": "5153 New Wilke Rd, Rolling Meadows, IL 60008, USA",
     "neighborhood": "schaumburg",
     "zip": "",
@@ -2331,7 +2547,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Falafill",
@@ -2342,7 +2559,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Chicago Pros Restaurant",
@@ -2353,7 +2571,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Shawarma stop",
@@ -2364,7 +2583,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Pita House Restaurant",
@@ -2375,7 +2595,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Lazzat",
@@ -2386,7 +2607,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "MazMez Middle Eastern Grill",
@@ -2397,7 +2619,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "La Charanga Mexican Restaurant,halal",
@@ -2408,7 +2631,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Vasco's Peri Peri SCHAUMBURG",
@@ -2419,7 +2643,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "The Halal Steakhouse",
@@ -2430,7 +2655,8 @@
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Flaming Wings",
@@ -2441,7 +2667,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Naz's Halal Food - Lakeview",
@@ -2452,7 +2679,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Mirra",
@@ -2463,7 +2691,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Sultan's Market",
@@ -2474,7 +2703,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Arzan Cafe",
@@ -2485,7 +2715,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "EUROASIA RESTAURANT",
@@ -2496,7 +2727,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Dell' Rooster Restaurant & Bar",
@@ -2507,7 +2739,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Suffron Cafe",
@@ -2518,7 +2751,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Cedars Palestine Kitchen",
@@ -2529,7 +2763,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Cafe 53",
@@ -2540,10 +2775,11 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Baba’s Halal Cheesesteak & Lemonade",
+    "name": "Baba's Halal Cheesesteak & Lemonade",
     "address": "1800 E 79th St, Chicago, IL 60649, USA",
     "neighborhood": "hyde-park",
     "zip": "",
@@ -2551,7 +2787,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "The Nile of Hyde Park",
@@ -2562,10 +2799,11 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Migos Fine Foods (Portage Park)",
+    "name": "Migos Fine Foods",
     "address": "5044 W Montrose Ave, Chicago, IL 60641, USA",
     "neighborhood": "hyde-park",
     "zip": "",
@@ -2573,7 +2811,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Kabob-it",
@@ -2584,7 +2823,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "The Halal Guys",
@@ -2595,7 +2835,8 @@
     "rating": 3.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Valley of Jordan Food",
@@ -2606,7 +2847,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Mezze Mediterranean Grill",
@@ -2617,10 +2859,11 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "NYC HALAL EATS (ORLAND PARK/PALOS PARK)",
+    "name": "NYC Halal Eats",
     "address": "13037 LaGrange Rd, Palos Park, IL 60464, USA",
     "neighborhood": "orland-park",
     "zip": "",
@@ -2628,7 +2871,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Haifa Restaurant",
@@ -2639,7 +2883,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Al Bahaar",
@@ -2650,7 +2895,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "ROSES&KEBAB",
@@ -2661,7 +2907,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "WOW Halal Grill & Pizza",
@@ -2672,7 +2919,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Yummi Saj",
@@ -2683,7 +2931,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Naz's Halal Food - Tinley Park",
@@ -2694,7 +2943,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Char & Coal Mediterranean",
@@ -2705,7 +2955,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "AlDiar Restaurant",
@@ -2716,7 +2967,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Ya Hala Market",
@@ -2727,7 +2979,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Tanour Restaurant",
@@ -2738,7 +2991,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "NYC Halal Eats",
@@ -2749,7 +3003,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Burger Factory Lombard",
@@ -2760,7 +3015,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "ANJIR UZBEK HALAL CUISINE",
@@ -2771,7 +3027,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Sweet Reserve Bakery & Cafe",
@@ -2782,10 +3039,11 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Biryani Pointe Lombard (Home of Butter Chicken)",
+    "name": "Biryani Pointe",
     "address": "40 W Roosevelt Rd, Lombard, IL 60148, USA",
     "neighborhood": "lombard",
     "zip": "",
@@ -2793,7 +3051,8 @@
     "rating": 4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Señor Jalalpeño",
@@ -2804,7 +3063,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Original Shawarma",
@@ -2815,7 +3075,8 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Teriyaki Madness",
@@ -2826,7 +3087,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "The Desi Accent",
@@ -2837,7 +3099,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Rude Rooster",
@@ -2848,7 +3111,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Burnin Mouth Yorktown",
@@ -2859,7 +3123,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Shawarma Express",
@@ -2870,7 +3135,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Buns On Fire - Glendale Heights",
@@ -2881,7 +3147,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Chai Chaat",
@@ -2892,7 +3159,8 @@
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "FYVE BROS",
@@ -2903,7 +3171,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Italian Express",
@@ -2914,19 +3183,20 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Fahrenheit Halal",
     "address": "136 E Army Trail Rd, Glendale Heights, IL 60139, USA",
-    "zabihah_confirmed": true,
     "neighborhood": "glendale-heights",
     "zip": "",
     "cuisine": "middle-eastern",
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Nay Restaurant",
@@ -2937,7 +3207,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Chinor",
@@ -2948,10 +3219,11 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "Vasco’s Peri Peri LOMBARD",
+    "name": "Vasco's Peri Peri",
     "address": "440 E Roosevelt Rd, Lombard, IL 60148, USA",
     "neighborhood": "glendale-heights",
     "zip": "",
@@ -2959,7 +3231,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Halaleez Chicken and Gyro",
@@ -2970,10 +3243,11 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "J Beez Grill & Catering (Zabiha Halal) Mediterranean, Pakistani & Indian Cuisines",
+    "name": "J Beez Grill & Catering",
     "address": "976 W Army Trail Rd, Carol Stream, IL 60188, USA",
     "neighborhood": "glendale-heights",
     "zip": "",
@@ -2981,7 +3255,8 @@
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Wah Taj Indo-Pak Fusion Food",
@@ -2992,10 +3267,11 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
-    "name": "BBQLAND RESTAURANT (INDIAN PAKISTANI CUISINE)",
+    "name": "BBQLand Restaurant",
     "address": "1234 E Lake St, Hanover Park, IL 60133, USA",
     "neighborhood": "glendale-heights",
     "zip": "",
@@ -3003,19 +3279,20 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Shaahi Biryani",
     "address": "246 Town Center Ln, Glendale Heights, IL 60139, USA",
-    "zabihah_confirmed": true,
     "neighborhood": "glendale-heights",
     "zip": "",
     "cuisine": "indian",
     "rating": 4,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Karachi chatkhara",
@@ -3026,7 +3303,8 @@
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Curry à la Flambè",
@@ -3037,7 +3315,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Qcurrys Indian Kitchen",
@@ -3048,7 +3327,8 @@
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "HUSSAIN CATERING & CARRY OUT",
@@ -3059,7 +3339,8 @@
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Pita Zone Mediterranean Grill",
@@ -3070,7 +3351,8 @@
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   },
   {
     "name": "Amy's Kebab",
@@ -3081,6 +3363,7 @@
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
-    "delivery_available": true
+    "delivery_available": true,
+    "certStatus": "unverified"
   }
 ]

@@ -1,4 +1,5 @@
 import fs from 'fs'
+import { onlyNew } from './dedupe.mjs'
 
 const API_KEY = process.env.GOOGLE_MAPS_API_KEY
 
@@ -96,7 +97,15 @@ async function fetchRestaurants() {
     }
   }
 
+  // Merge instead of overwrite, so hand-entered fields (certStatus, certBody,
+  // certCheckedAt, hours, photos...) are never wiped. Duplicate check:
+  // normalised name + address (see scripts/dedupe.mjs).
+  const existing = JSON.parse(fs.readFileSync('app/data/restaurants.json', 'utf8'))
+  const fresh = onlyNew(existing, allRestaurants).map((r) => ({ ...r, certStatus: 'unverified' }))
+  allRestaurants.length = 0
+  allRestaurants.push(...existing, ...fresh)
   fs.writeFileSync('app/data/restaurants.json', JSON.stringify(allRestaurants, null, 2))
+  console.log(`Added ${fresh.length} new (duplicates skipped).`)
   console.log(`\nDone! Total restaurants saved: ${allRestaurants.length}`)
 }
 

@@ -3,10 +3,11 @@ import {
   STRIPE_FEATURED_URL, STRIPE_PREMIUM_URL, PRICE_FEATURED, PRICE_PREMIUM,
   FOUNDING_PARTNER_NOTE, linkOrMailto, mailtoContact, splitPrice,
 } from '@/lib/siteConfig'
+import { CERT_BODIES } from '@/lib/restaurants'
 
 export const metadata = {
   title: 'List Your Restaurant | Chicago Halal Restaurants',
-  description: 'Free directory listings for every Zabihah halal restaurant in Chicagoland. Featured and Premium tiers available for restaurants who want more visibility.',
+  description: 'Free listing and free Zabihah verification for every halal restaurant in Chicagoland. Featured and Premium tiers buy visibility, never the badge.',
 }
 
 const FOREST = '#14352a';
@@ -20,6 +21,7 @@ const plans = [
     price: '$0',
     border: '#e6dfc9',
     features: [
+      'Zabihah certified badge once we confirm your certificate',
       'Listed in the searchable directory',
       'Name, cuisine & neighborhood shown',
     ],
@@ -33,7 +35,6 @@ const plans = [
     border: GOLD,
     features: [
       'Everything in Free',
-      'Verified halal badge',
       'Highlighted card styling in the directory',
       'Priority placement within your cuisine',
     ],
@@ -57,10 +58,7 @@ const plans = [
   },
 ]
 
-const certifications = [
-  { name: 'HFSAA', full: 'Halal Food Standards Alliance of America' },
-  { name: 'HMS', full: 'Halal Monitoring Services' },
-]
+const certifications = CERT_BODIES
 
 const steps = [
   { step: '1', title: 'Message Us', desc: 'WhatsApp, call, or email — tell us about your restaurant.' },
@@ -70,7 +68,7 @@ const steps = [
 ]
 
 const faqs = [
-  { q: 'Is the Free tier really free, forever?', a: 'Yes. Every certified halal restaurant can be listed in our directory at no cost — name, cuisine, and neighborhood.' },
+  { q: 'Is the Free tier really free, forever?', a: 'Yes. Every halal restaurant can be listed in our directory at no cost, and Zabihah verification is free too. Paid tiers only add visibility.' },
   { q: 'Why is billing annual?', a: 'Featured and Premium are billed once a year. Paying once keeps card processing fees from eating into what you pay, so more of your money goes toward your listing.' },
   { q: 'Can I pay by Zelle instead of card?', a: "Yes — message us on WhatsApp and we'll set that up directly, no online payment required." },
   { q: 'Do I need to build my own Premium page?', a: "No. Send us your menu, photos, and details, and we'll build and publish your dedicated page for you." },
@@ -96,8 +94,8 @@ export default function Advertise() {
           Get your restaurant found.
         </h1>
         <p style={{ fontSize: '1.05rem', color: '#555', maxWidth: '560px', margin: '0 auto 1rem', lineHeight: 1.6 }}>
-          Every Zabihah halal restaurant in Chicagoland can be listed for free. Featured and
-          Premium tiers get you more visibility, billed once a year.
+          Every halal restaurant in Chicagoland can be listed, and Zabihah-verified, for free.
+          Featured and Premium tiers get you more visibility, billed once a year. They never buy the badge.
         </p>
         <div style={{ display: 'inline-block', background: '#fef3c7', border: '1px solid #fde68a', borderRadius: '8px', padding: '0.5rem 1.25rem', fontSize: '0.88rem', color: '#92400e', fontWeight: 600 }}>
           We aim to list only halal restaurants, and verify Zabihah certification with owners.

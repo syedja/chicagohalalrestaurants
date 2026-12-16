@@ -2,15 +2,17 @@ import { Analytics } from '@vercel/analytics/next';
 import Link from 'next/link';
 import Script from 'next/script';
 import AnalyticsTracker from '@/components/AnalyticsTracker';
+import { FeedbackBand } from '@/components/FeedbackForms';
 import './globals.css';
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID || 'G-25G1CEZKJP';
 
 export const metadata = {
-  title: 'Chicago Halal Restaurants | Find the Best Halal Food in Chicago',
-  description: 'Find halal restaurants across Chicago and suburbs. Browse by cuisine or neighborhood.',
+  metadataBase: new URL('https://www.chicagohalalrestaurants.com'),
+  title: 'Chicago Halal Restaurants | Zabihah-certified and halal food in Chicagoland',
+  description: 'Find halal restaurants across Chicago and the suburbs. Zabihah badges appear only after we confirm the certificate with the certifier.',
   openGraph: {
-    title: 'Chicago Halal Restaurants | Find the Best Halal Food in Chicago',
+    title: 'Chicago Halal Restaurants | Zabihah-certified and halal food in Chicagoland',
     description: 'Find halal restaurants across Chicago and suburbs.',
     url: 'https://www.chicagohalalrestaurants.com',
     siteName: 'Chicago Halal Restaurants',
@@ -84,7 +86,7 @@ export default function RootLayout({ children }) {
                 borderRadius: '6px',
                 whiteSpace: 'nowrap',
               }}>
-                🔥 Deals
+                Deals
               </a>
               <a href="/blog" className="nav-guides" style={{
                 fontSize: '14px',
@@ -125,9 +127,14 @@ export default function RootLayout({ children }) {
           </div>
         </nav>
         {children}
+        <FeedbackBand />
         <footer style={{ textAlign: 'center', padding: '1.25rem 1rem 1.5rem', fontSize: '0.85rem', borderTop: '1px solid #e5e7eb', background: '#fff' }}>
           <Link href="/about" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
             About us
+          </Link>
+          <span style={{ color: '#d1d5db', margin: '0 0.6rem' }}>·</span>
+          <Link href="/how-we-verify" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
+            How we verify
           </Link>
           <span style={{ color: '#d1d5db', margin: '0 0.6rem' }}>·</span>
           <Link href="/seo" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
