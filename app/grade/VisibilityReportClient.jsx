@@ -19,8 +19,8 @@ const CHECK_COPY = {
     fail: "Not in our directory — you're invisible to halal food seekers",
   },
   verified: {
-    pass: 'Zabihah certification verified with HMS or HFSAA',
-    warn: 'Halal status not yet verified — claim your listing to get verified',
+    pass: 'Zabihah certificate confirmed with the certifier',
+    warn: 'Zabihah not yet verified. Send us your HFSAA, HMS or IFANCA certificate, it is free',
   },
   phone: {
     pass: 'Phone number listed',
@@ -58,7 +58,7 @@ function ScoreRing({ score }) {
         />
       </svg>
       <div>
-        <p className={styles.scoreLabel}>Visibility score</p>
+        <p className={styles.scoreLabel}>Listing score</p>
         <p className={styles.scoreNum} style={{ color }}>{score}<span className={styles.scoreOf}>/100</span></p>
         <p className={styles.scoreSub}>{label}</p>
       </div>
@@ -80,6 +80,54 @@ function CheckItem({ type, passes, isWarn }) {
   );
 }
 
+// AI visibility: monthly batch of real ChatGPT answers (see scripts/ai-visibility.mjs)
+function AiPanel({ ai, name }) {
+  const color = ai.score >= 65 ? '#15803d' : ai.score >= 35 ? '#b45309' : '#b91c1c';
+  const date = ai.generatedAt
+    ? new Date(`${ai.generatedAt}T12:00:00`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })
+    : '';
+  return (
+    <section className={styles.aiPanel} aria-label="AI visibility">
+      <p className={styles.aiEyebrow}>AI visibility · does ChatGPT recommend you?</p>
+      <div className={styles.aiTop}>
+        <div className={styles.aiScore} style={{ borderColor: color }}>
+          <span style={{ color }}>{ai.score}</span>
+          <small>/100</small>
+          <em style={{ background: color }}>Grade {ai.grade.letter} · {ai.grade.label}</em>
+        </div>
+        <p className={styles.aiLead}>
+          We asked ChatGPT <b>{ai.asked}</b> questions halal diners ask about your area and cuisine.
+          It named <b>{name}</b> in <b>{ai.named} of {ai.asked}</b> answers.
+        </p>
+      </div>
+      <div className={styles.aiKpis}>
+        <div><b>{ai.mentionRate}%</b><span>Answers that name you</span></div>
+        <div><b>{ai.avgPosition == null ? '—' : `#${ai.avgPosition}`}</b><span>Your spot when named (1 = first)</span></div>
+        <div><b>{ai.shareOfVoice}%</b><span>Your share of all restaurants named</span></div>
+      </div>
+      {ai.topRivals.length > 0 && (
+        <p className={styles.aiRivals}>
+          Named instead of you most often: {ai.topRivals.map((r) => r.name).join(', ')}
+        </p>
+      )}
+      {ai.missed.length > 0 && (
+        <div className={styles.aiMissed}>
+          <p className={styles.checksHeading}>Questions where you were missing</p>
+          {ai.missed.map((m) => (
+            <div key={m.q} className={styles.aiGap}>
+              <span>"{m.q}"</span>
+              {m.instead.length > 0 && <small>ChatGPT named: {m.instead.join(', ')}</small>}
+            </div>
+          ))}
+        </div>
+      )}
+      <p className={styles.aiNote}>
+        {ai.engine}{date ? `, asked ${date}` : ''}. AI answers change between people and over time, so treat this as a snapshot.
+      </p>
+    </section>
+  );
+}
+
 // Shared pricing block — Featured / Premium, prices from lib/siteConfig.js
 function PricingTiers({ needsFeatured, needsPremium, heading, ctaHref, ctaLabel }) {
   return (
@@ -91,9 +139,9 @@ function PricingTiers({ needsFeatured, needsPremium, heading, ctaHref, ctaLabel 
             <span className={styles.tierLabel}>Featured</span>
             <span className={styles.tierPrice}>{splitPrice(PRICE_FEATURED).amount}<span>{splitPrice(PRICE_FEATURED).period}</span></span>
             <ul className={styles.tierFeatures}>
-              <li>Verified halal badge</li>
-              <li>Phone &amp; hours listed</li>
-              <li>Priority placement</li>
+              <li>Everything in Free</li>
+              <li>Highlighted card styling</li>
+              <li>Priority placement within your cuisine</li>
             </ul>
           </div>
         )}
@@ -146,11 +194,13 @@ function ReportCard({ data, onReset }) {
         </div>
       )}
 
+      {data.ai && <AiPanel ai={data.ai} name={restaurant.name} />}
+
       <ScoreRing score={score} />
 
       <hr className={styles.divider} />
 
-      <p className={styles.checksHeading}>What we checked</p>
+      <p className={styles.checksHeading}>Your listing on this site</p>
       <ul className={styles.checkList}>
         {Object.entries(checks).map(([key, val]) => (
           <CheckItem

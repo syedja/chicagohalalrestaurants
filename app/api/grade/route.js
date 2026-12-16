@@ -1,5 +1,8 @@
 import { NextResponse } from 'next/server';
 import restaurantsData from '../../data/restaurants.json';
+import aiVisibility from '../../data/ai-visibility.json';
+import { isCertified } from '@/lib/restaurants';
+import { scoreRestaurant as scoreAi } from '@/lib/aiVisibility.mjs';
 
 const WEIGHTS = {
   listed: 30,
@@ -13,8 +16,8 @@ const WEIGHTS = {
 function scoreRestaurant(r) {
   return {
     listed:      true,
-    // Only the gold-label restaurants (verified with HMS or HFSAA) pass.
-    verified:    !!r.zabihah_confirmed,
+    // Passes only when we confirmed the certificate (certifier + check date on file).
+    verified:    isCertified(r),
     phone:       !!(r.phone && r.phone.trim()),
     hours:       !!(r.hours && r.hours.trim()),
     photo:       !!(r.photo_url || r.image || r.photo),
@@ -91,6 +94,7 @@ export async function GET(request) {
     },
     checks,
     score: listingScore,
+    ai: scoreAi(best, aiVisibility, restaurantsData),
     weights: WEIGHTS,
     alternatives: scored.slice(1).map(({ r }) => ({
       name: r.name,
