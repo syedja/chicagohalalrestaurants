@@ -110,8 +110,46 @@ function parse(resp) {
 
 const findMentions = (text) => findIn(text, restaurants);
 
+// --questions FILE: write the question list as JSON (for answering with another assistant).
+// --import DIR: read answers from DIR/*.json ([{id, answer, sources:[url]}]) instead of calling OpenAI.
+//   Label the engine with AIV_ENGINE (default "Claude with web search").
+function importAnswers(dir, questions) {
+  const answers = new Map();
+  for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.json'))) {
+    for (const a of JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))) answers.set(a.id, a);
+  }
+  const results = [];
+  for (const q of questions) {
+    const a = answers.get(q.id);
+    if (!a || !a.answer) { console.log(`MISSING · ${q.id} · ${q.q}`); continue; }
+    const domains = [...new Set((a.sources || []).map((u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return null; } }).filter(Boolean))];
+    const named = findMentions(a.answer).map((idx) => restaurantKey(restaurants[idx]));
+    results.push({ ...q, named, siteCited: domains.some((d) => d.endsWith(SITE)), sources: domains.slice(0, 12) });
+    console.log(`${named.length} named · ${q.q}`);
+  }
+  return results;
+}
+
 async function main() {
   const questions = buildQuestions().slice(0, LIMIT);
+  if (args.includes('--questions')) {
+    fs.writeFileSync(args[args.indexOf('--questions') + 1], JSON.stringify(questions.map(({ id, q }) => ({ id, q })), null, 1));
+    console.log(`Wrote ${questions.length} questions`);
+    return;
+  }
+  if (args.includes('--import')) {
+    const results = importAnswers(args[args.indexOf('--import') + 1], questions);
+    if (!results.length) throw new Error('No answers found; keeping the old file.');
+    const out = {
+      generatedAt: new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' }),
+      engine: process.env.AIV_ENGINE || 'Claude with web search',
+      questionCount: results.length,
+      questions: results,
+    };
+    fs.writeFileSync(OUT, `${JSON.stringify(out, null, 1)}\n`);
+    console.log(`Saved ${results.length} of ${questions.length} answers.`);
+    return;
+  }
   console.log(`${questions.length} questions, model ${MODEL}`);
   if (DRY) { questions.forEach((q) => console.log(q.q)); return; }
   if (!process.env.OPENAI_API_KEY) throw new Error('OPENAI_API_KEY is not set');
@@ -134,7 +172,7 @@ async function main() {
   }
   if (!results.length) throw new Error('No answers collected; keeping the old file.');
   const out = {
-    generatedAt: new Date().toISOString().slice(0, 10),
+    generatedAt: new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' }),
     engine: `ChatGPT (${MODEL}) with web search`,
     questionCount: results.length,
     questions: results,

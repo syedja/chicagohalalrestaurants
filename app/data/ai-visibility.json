@@ -1,6 +1,1109 @@
 {
- "generatedAt": null,
- "engine": null,
- "questionCount": 0,
- "questions": []
+ "generatedAt": "2026-12-16",
+ "engine": "Claude with web search",
+ "questionCount": 60,
+ "questions": [
+  {
+   "id": "c:pakistani|devon-ave",
+   "cuisine": "pakistani",
+   "area": "devon-ave",
+   "q": "What are the best halal Pakistani restaurants on Devon Avenue, Chicago?",
+   "named": [
+    "sabri-nihari-restaurant-2502-w-devon-ave-chicago-il-60659-usa",
+    "usmania-fine-dining-2244-w-devon-ave-chicago-il-60659-usa",
+    "ghareeb-nawaz-restaurant-2032-w-devon-ave-chicago-il-60659-usa",
+    "pak-sweets-2326-w-devon-ave-chicago-il-60659-usa",
+    "spinzer-restaurant-2331-w-devon-ave-chicago-il-60659-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "cbsnews.com",
+    "zabihah.com",
+    "lv.foursquare.com"
+   ]
+  },
+  {
+   "id": "c:nepali|devon-ave",
+   "cuisine": "nepali",
+   "area": "devon-ave",
+   "q": "What are the best halal Nepali restaurants on Devon Avenue, Chicago?",
+   "named": [
+    "nepal-house-2601-w-devon-ave-chicago-il-60659-usa",
+    "ghareeb-nawaz-restaurant-2032-w-devon-ave-chicago-il-60659-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "menupages.com",
+    "ubereats.com",
+    "choosechicago.com",
+    "allmenus.com",
+    "timeout.com"
+   ]
+  },
+  {
+   "id": "c:pakistani|chicago",
+   "cuisine": "pakistani",
+   "area": "chicago",
+   "q": "What are the best halal Pakistani restaurants in Chicago?",
+   "named": [
+    "sabri-nihari-restaurant-2502-w-devon-ave-chicago-il-60659-usa",
+    "usmania-fine-dining-2244-w-devon-ave-chicago-il-60659-usa",
+    "al-halal-zaiqa-restaurant-449-w-north-ave-chicago-il-60610-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "cbsnews.com",
+    "timeout.com",
+    "app.zabihah.com",
+    "opentable.co.uk",
+    "about.me",
+    "zabihah.com"
+   ]
+  },
+  {
+   "id": "c:indian|devon-ave",
+   "cuisine": "indian",
+   "area": "devon-ave",
+   "q": "What are the best halal Indian restaurants on Devon Avenue, Chicago?",
+   "named": [
+    "ghareeb-nawaz-restaurant-2032-w-devon-ave-chicago-il-60659-usa",
+    "usmania-fine-dining-2244-w-devon-ave-chicago-il-60659-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "app.zabihah.com",
+    "redirect.foursquare.com"
+   ]
+  },
+  {
+   "id": "c:indian|schaumburg",
+   "cuisine": "indian",
+   "area": "schaumburg",
+   "q": "What are the best halal Indian restaurants in Schaumburg, IL?",
+   "named": [
+    "desi-tadka-927-w-golf-rd-schaumburg-il-60194-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "members.schaumburgbusiness.com",
+    "opentable.ca",
+    "app.zabihah.com"
+   ]
+  },
+  {
+   "id": "c:mediterranean|bridgeview",
+   "cuisine": "mediterranean",
+   "area": "bridgeview",
+   "q": "What are the best halal Mediterranean restaurants in Bridgeview, IL?",
+   "named": [
+    "al-bawadi-grill-7216-w-87th-st-bridgeview-il-60455-usa",
+    "al-bawadi-grill-8501-w-dempster-st-niles-il-60714-usa",
+    "al-manakeesh-8401-s-harlem-ave-bridgeview-il-60455-usa",
+    "atinos-pizza-and-mediterranean-cuisine-8711-w-95th-st-hickory-hills-il-60457-usa",
+    "semsem-mediterranean-9348-s-roberts-rd-hickory-hills-il-60457-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "doordash.com",
+    "ubereats.com",
+    "trycaviar.com"
+   ]
+  },
+  {
+   "id": "c:mediterranean|skokie",
+   "cuisine": "mediterranean",
+   "area": "skokie",
+   "q": "What are the best halal Mediterranean restaurants in Skokie, IL?",
+   "named": [
+    "pita-inn-4710-dempster-st-skokie-il-60076-usa",
+    "pita-inn-1835-abriter-ct-naperville-il-60563-usa",
+    "jarasa-kabob-skokie-3641-dempster-st-skokie-il-60076-usa",
+    "larsa-mediterranean-grill-and-pizzeria-3724-dempster-st-skokie-il-60076-usa",
+    "sarra-grill-8335-skokie-blvd-skokie-il-60077-usa",
+    "skokie-grill-and-bakery-4209-main-st-skokie-il-60076-usa",
+    "the-halal-guys-3616-w-touhy-ave-skokie-il-60076-usa",
+    "the-halal-guys-100-n-lasalle-st-chicago-il-60602-usa",
+    "the-halal-guys-172-n-wabash-ave-chicago-il-60601-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "restaurantji.com",
+    "atly.com",
+    "ubereats.com"
+   ]
+  },
+  {
+   "id": "c:mediterranean|oak-lawn",
+   "cuisine": "mediterranean",
+   "area": "oak-lawn",
+   "q": "What are the best halal Mediterranean restaurants in Oak Lawn, IL?",
+   "named": [
+    "alasala-restaurant-8028-s-harlem-ave-bridgeview-il-60455-usa",
+    "pita-land-7831-95th-st-hickory-hills-il-60457-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "app.zabihah.com",
+    "ubereats.com",
+    "trycaviar.com"
+   ]
+  },
+  {
+   "id": "c:middle-eastern|bridgeview",
+   "cuisine": "middle-eastern",
+   "area": "bridgeview",
+   "q": "What are the best halal Middle Eastern restaurants in Bridgeview, IL?",
+   "named": [
+    "al-bawadi-grill-7216-w-87th-st-bridgeview-il-60455-usa",
+    "al-bawadi-grill-8501-w-dempster-st-niles-il-60714-usa",
+    "alasala-restaurant-8028-s-harlem-ave-bridgeview-il-60455-usa",
+    "mighty-halal-7026-w-111th-st-worth-il-60482-usa",
+    "shahs-halal-food-9920-s-ridgeland-ave-chicago-ridge-il-60415-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "doordash.com",
+    "timeout.com"
+   ]
+  },
+  {
+   "id": "c:middle-eastern|devon-ave",
+   "cuisine": "middle-eastern",
+   "area": "devon-ave",
+   "q": "What are the best halal Middle Eastern restaurants on Devon Avenue, Chicago?",
+   "named": [
+    "mehrab-restaurant-2437-w-devon-ave-chicago-il-60659-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "app.zabihah.com",
+    "timeout.com",
+    "mapquest.com"
+   ]
+  },
+  {
+   "id": "c:middle-eastern|chicago",
+   "cuisine": "middle-eastern",
+   "area": "chicago",
+   "q": "What are the best halal Middle Eastern restaurants in Chicago?",
+   "named": [
+    "salam-restaurant-4636-n-kedzie-ave-chicago-il-60625-usa",
+    "the-halal-guys-3616-w-touhy-ave-skokie-il-60076-usa",
+    "the-halal-guys-100-n-lasalle-st-chicago-il-60602-usa",
+    "the-halal-guys-172-n-wabash-ave-chicago-il-60601-usa",
+    "rumi-middle-eastern-grill-1534-n-milwaukee-ave-chicago-il-60622-usa",
+    "hala-in-restaurant-4624-w-lawrence-ave-chicago-il-60630-usa",
+    "antepli-mediterranean-grill-4849-n-kedzie-ave-chicago-il-60625-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "theculturetrip.com",
+    "trip101.com",
+    "zabihah.com",
+    "app.zabihah.com",
+    "opentable.co.uk"
+   ]
+  },
+  {
+   "id": "c:turkish|chicago",
+   "cuisine": "turkish",
+   "area": "chicago",
+   "q": "What are the best halal Turkish restaurants in Chicago?",
+   "named": [
+    "zizis-cafe-2825-n-sheffield-ave-chicago-il-60657-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "wanderlog.com",
+    "doordash.com"
+   ]
+  },
+  {
+   "id": "c:afghan|naperville",
+   "cuisine": "afghan",
+   "area": "naperville",
+   "q": "What are the best halal Afghan restaurants in Naperville, IL?",
+   "named": [
+    "afghani-box-1220-w-ogden-ave-suite-c-naperville-il-60563-usa",
+    "shahirizada-restaurant-3124-rte-59-158-naperville-il-60564-usa",
+    "milliy-family-restaurant-1279-rickert-dr-naperville-il-60540-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "atly.com",
+    "ubereats.com",
+    "startpage.mapquest.com",
+    "doordash.com"
+   ]
+  },
+  {
+   "id": "c:middle-eastern|naperville",
+   "cuisine": "middle-eastern",
+   "area": "naperville",
+   "q": "What are the best halal Middle Eastern restaurants in Naperville, IL?",
+   "named": [
+    "mediterranean-oasis-mart-357-e-bailey-rd-naperville-il-60565-usa",
+    "milliy-family-restaurant-1279-rickert-dr-naperville-il-60540-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "atly.com"
+   ]
+  },
+  {
+   "id": "c:mediterranean|naperville",
+   "cuisine": "mediterranean",
+   "area": "naperville",
+   "q": "What are the best halal Mediterranean restaurants in Naperville, IL?",
+   "named": [
+    "mediterranean-oasis-mart-357-e-bailey-rd-naperville-il-60565-usa",
+    "shawarma-express-4003-plainfield-naperville-rd-ste-121-naperville-il-60564-usa",
+    "shawarma-express-898-e-roosevelt-rd-lombard-il-60148-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "atly.com"
+   ]
+  },
+  {
+   "id": "c:turkish|naperville",
+   "cuisine": "turkish",
+   "area": "naperville",
+   "q": "What are the best halal Turkish restaurants in Naperville, IL?",
+   "named": [
+    "mediterranean-oasis-mart-357-e-bailey-rd-naperville-il-60565-usa",
+    "milliy-family-restaurant-1279-rickert-dr-naperville-il-60540-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "ubereats.com",
+    "doordash.com",
+    "startpage.mapquest.com",
+    "toasttab.com"
+   ]
+  },
+  {
+   "id": "c:american|naperville",
+   "cuisine": "american",
+   "area": "naperville",
+   "q": "What are the best halal American restaurants in Naperville, IL?",
+   "named": [
+    "hungry-belly-1620-pebblewood-ln-naperville-il-60563-usa",
+    "halal-smash-burger-and-phillies-6404-n-california-ave-chicago-il-60659-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "toasttab.com",
+    "atly.com",
+    "app.zabihah.com"
+   ]
+  },
+  {
+   "id": "c:lebanese|chicago",
+   "cuisine": "lebanese",
+   "area": "chicago",
+   "q": "What are the best halal Lebanese restaurants in Chicago?",
+   "named": [
+    "hala-in-restaurant-4624-w-lawrence-ave-chicago-il-60630-usa",
+    "sinya-mediterranean-3224-n-damen-ave-chicago-il-60618-usa",
+    "sudas-1524-w-fullerton-ave-chicago-il-60614-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "app.zabihah.com",
+    "stacker.com"
+   ]
+  },
+  {
+   "id": "c:lebanese|bridgeview",
+   "cuisine": "lebanese",
+   "area": "bridgeview",
+   "q": "What are the best halal Lebanese restaurants in Bridgeview, IL?",
+   "named": [
+    "al-bawadi-grill-7216-w-87th-st-bridgeview-il-60455-usa",
+    "al-bawadi-grill-8501-w-dempster-st-niles-il-60714-usa",
+    "al-manakeesh-8401-s-harlem-ave-bridgeview-il-60455-usa",
+    "the-nile-restaurant-7333-w-87th-st-bridgeview-il-60455-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "startpage.mapquest.com",
+    "timeout.com",
+    "doordash.com",
+    "ubereats.com"
+   ]
+  },
+  {
+   "id": "c:fried-chicken|chicago",
+   "cuisine": "fried-chicken",
+   "area": "chicago",
+   "q": "What are the best halal fried chicken restaurants in Chicago?",
+   "named": [
+    "daves-hot-chicken-169-w-ontario-st-chicago-il-60654-usa",
+    "daves-hot-chicken-2736-showplace-dr-naperville-il-60564-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "atly.com",
+    "doordash.com"
+   ]
+  },
+  {
+   "id": "c:american|chicago",
+   "cuisine": "american",
+   "area": "chicago",
+   "q": "What are the best halal American restaurants in Chicago?",
+   "named": [
+    "halal-smash-burger-and-phillies-6404-n-california-ave-chicago-il-60659-usa",
+    "the-halal-burger-6234-n-california-ave-chicago-il-60659-usa",
+    "the-halal-burger-916-e-roosevelt-rd-lombard-il-60148-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "app.zabihah.com",
+    "zabihah.com",
+    "atly.com"
+   ]
+  },
+  {
+   "id": "c:fried-chicken|oak-lawn",
+   "cuisine": "fried-chicken",
+   "area": "oak-lawn",
+   "q": "What are the best halal fried chicken restaurants in Oak Lawn, IL?",
+   "named": [
+    "holy-buckets-halal-chicken-and-pizza-7150-n-mccormick-blvd-lincolnwood-il-60712-usa",
+    "holy-buckets-halal-chicken-and-pizza-7331-w-87th-st-bridgeview-il-60455-usa",
+    "brooklyn-halal-grilled-chicken-and-pizza-10607-s-harlem-ave-worth-il-60482-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "joe-fontana-3sbz.squarespace.com",
+    "slicelife.com",
+    "mapquest.com",
+    "ubereats.com"
+   ]
+  },
+  {
+   "id": "c:fried-chicken|bridgeview",
+   "cuisine": "fried-chicken",
+   "area": "bridgeview",
+   "q": "What are the best halal fried chicken restaurants in Bridgeview, IL?",
+   "named": [
+    "holy-buckets-halal-chicken-and-pizza-7150-n-mccormick-blvd-lincolnwood-il-60712-usa",
+    "holy-buckets-halal-chicken-and-pizza-7331-w-87th-st-bridgeview-il-60455-usa",
+    "nyc-halal-eats-2657-w-devon-ave-chicago-il-60659-usa",
+    "nyc-halal-eats-8409-s-harlem-ave-burbank-il-60459-usa",
+    "nyc-halal-eats-13037-lagrange-rd-palos-park-il-60464-usa",
+    "nyc-halal-eats-52-w-roosevelt-rd-lombard-il-60148-usa",
+    "alasala-restaurant-8028-s-harlem-ave-bridgeview-il-60455-usa",
+    "shahs-halal-food-9920-s-ridgeland-ave-chicago-ridge-il-60415-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "slicelife.com",
+    "startpage.mapquest.com",
+    "app.zabihah.com",
+    "doordash.com"
+   ]
+  },
+  {
+   "id": "c:somali|chicago",
+   "cuisine": "somali",
+   "area": "chicago",
+   "q": "What are the best halal Somali restaurants in Chicago?",
+   "named": [
+    "bulsho-restaurant-211-w-walton-st-chicago-il-60610-usa",
+    "safari-somali-cuisine-6319-n-ridge-ave-chicago-il-60660-usa",
+    "mogadishu-restaurant-931-n-orleans-st-chicago-il-60610-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "atly.com",
+    "wbez.org"
+   ]
+  },
+  {
+   "id": "c:ethiopian|chicago",
+   "cuisine": "ethiopian",
+   "area": "chicago",
+   "q": "What are the best halal Ethiopian restaurants in Chicago?",
+   "named": [
+    "demera-restaurant-4801-n-broadway-chicago-il-60640-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "timeout.com",
+    "guide.michelin.com",
+    "opentable.com.mx",
+    "theinfatuation.com"
+   ]
+  },
+  {
+   "id": "c:asian|chicago",
+   "cuisine": "asian",
+   "area": "chicago",
+   "q": "What are the best halal Asian restaurants in Chicago?",
+   "named": [],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "trip101.com",
+    "theculturetrip.com",
+    "theinfatuation.com"
+   ]
+  },
+  {
+   "id": "c:middle-eastern|evanston",
+   "cuisine": "middle-eastern",
+   "area": "evanston",
+   "q": "What are the best halal Middle Eastern restaurants in Evanston, IL?",
+   "named": [
+    "kabul-house-restaurant-2424-dempster-st-evanston-il-60202-usa",
+    "pita-inn-4710-dempster-st-skokie-il-60076-usa",
+    "pita-inn-1835-abriter-ct-naperville-il-60563-usa",
+    "alis-broast-and-burgers-955-w-howard-st-evanston-il-60202-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "frankiapp.com",
+    "opentable.ca"
+   ]
+  },
+  {
+   "id": "c:indian|naperville",
+   "cuisine": "indian",
+   "area": "naperville",
+   "q": "What are the best halal Indian restaurants in Naperville, IL?",
+   "named": [
+    "saras-pakistani-and-indian-cuisine-2860-showplace-dr-naperville-il-60564-usa",
+    "jk-kabab-572-weston-ridge-dr-112-naperville-il-60563-usa",
+    "hungry-belly-1620-pebblewood-ln-naperville-il-60563-usa",
+    "deccan-spice-192-w-gartner-rd-124-naperville-il-60540-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "trip101.com",
+    "atly.com",
+    "cozymeal.com"
+   ]
+  },
+  {
+   "id": "c:pakistani|naperville",
+   "cuisine": "pakistani",
+   "area": "naperville",
+   "q": "What are the best halal Pakistani restaurants in Naperville, IL?",
+   "named": [
+    "jk-kabab-572-weston-ridge-dr-112-naperville-il-60563-usa",
+    "saras-pakistani-and-indian-cuisine-2860-showplace-dr-naperville-il-60564-usa",
+    "bundoo-khan-express-grill-2603-aurora-ave-123-naperville-il-60540-usa",
+    "hungry-belly-1620-pebblewood-ln-naperville-il-60563-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "app.zabihah.com",
+    "atly.com"
+   ]
+  },
+  {
+   "id": "c:middle-eastern|schaumburg",
+   "cuisine": "middle-eastern",
+   "area": "schaumburg",
+   "q": "What are the best halal Middle Eastern restaurants in Schaumburg, IL?",
+   "named": [
+    "falafill-unit-vc02-food-court-woodfield-mall-dining-pavilion-5-woodfield-mall-schaumburg-i",
+    "ali-baba-kabab-869-s-roselle-rd-schaumburg-il-60193-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "app.zabihah.com",
+    "allmenus.com"
+   ]
+  },
+  {
+   "id": "c:mexican|schaumburg",
+   "cuisine": "mexican",
+   "area": "schaumburg",
+   "q": "What are the best halal Mexican restaurants in Schaumburg, IL?",
+   "named": [
+    "la-charanga-mexican-restaurant-halal-4003-algonquin-rd-rolling-meadows-il-60008-usa",
+    "falafill-unit-vc02-food-court-woodfield-mall-dining-pavilion-5-woodfield-mall-schaumburg-i",
+    "ali-baba-kabab-869-s-roselle-rd-schaumburg-il-60193-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "startpage.mapquest.com"
+   ]
+  },
+  {
+   "id": "c:middle-eastern|logan-square",
+   "cuisine": "middle-eastern",
+   "area": "logan-square",
+   "q": "What are the best halal Middle Eastern restaurants in Logan Square, Chicago?",
+   "named": [
+    "rumi-middle-eastern-grill-1534-n-milwaukee-ave-chicago-il-60622-usa",
+    "hala-in-restaurant-4624-w-lawrence-ave-chicago-il-60630-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "startpage.mapquest.com"
+   ]
+  },
+  {
+   "id": "c:middle-eastern|hyde-park",
+   "cuisine": "middle-eastern",
+   "area": "hyde-park",
+   "q": "What are the best halal Middle Eastern restaurants in Hyde Park, Chicago?",
+   "named": [
+    "the-nile-restaurant-7333-w-87th-st-bridgeview-il-60455-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "app.zabihah.com",
+    "tripadvisor.com"
+   ]
+  },
+  {
+   "id": "c:mediterranean|orland-park",
+   "cuisine": "mediterranean",
+   "area": "orland-park",
+   "q": "What are the best halal Mediterranean restaurants in Orland Park, IL?",
+   "named": [
+    "hakuna-matata-6035-w-95th-st-oak-lawn-il-60453-usa",
+    "semsem-mediterranean-9348-s-roberts-rd-hickory-hills-il-60457-usa",
+    "roses-and-kebab-15845-s-harlem-ave-orland-park-il-60462-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "phoenix.aws.mapquest.com",
+    "ubereats.com"
+   ]
+  },
+  {
+   "id": "c:middle-eastern|lombard",
+   "cuisine": "middle-eastern",
+   "area": "lombard",
+   "q": "What are the best halal Middle Eastern restaurants in Lombard, IL?",
+   "named": [
+    "jerusalem-cafe-restaurant-and-grill-lombard-300-w-roosevelt-rd-lombard-il-60148-usa",
+    "shawarma-express-4003-plainfield-naperville-rd-ste-121-naperville-il-60564-usa",
+    "shawarma-express-898-e-roosevelt-rd-lombard-il-60148-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com"
+   ]
+  },
+  {
+   "id": "c:asian|lombard",
+   "cuisine": "asian",
+   "area": "lombard",
+   "q": "What are the best halal Asian restaurants in Lombard, IL?",
+   "named": [
+    "shahi-nihari-and-chopsticks-541-w-north-ave-villa-park-il-60181-usa",
+    "chi-tea-hot-chicken-and-burgers-8723-s-harlem-ave-bridgeview-il-60455-usa",
+    "biryani-pointe-40-w-roosevelt-rd-lombard-il-60148-usa",
+    "niwaala-street-food-95-e-roosevelt-rd-lombard-il-60148-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "eventective.com"
+   ]
+  },
+  {
+   "id": "c:middle-eastern|glendale-heights",
+   "cuisine": "middle-eastern",
+   "area": "glendale-heights",
+   "q": "What are the best halal Middle Eastern restaurants in Glendale Heights, IL?",
+   "named": [],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "atly.com"
+   ]
+  },
+  {
+   "id": "c:american|glendale-heights",
+   "cuisine": "american",
+   "area": "glendale-heights",
+   "q": "What are the best halal American restaurants in Glendale Heights, IL?",
+   "named": [
+    "fyve-bros-1581-bloomingdale-rd-glendale-heights-il-60139-usa",
+    "buns-on-fire-glendale-heights-258-town-center-ln-glendale-heights-il-60139-usa",
+    "fahrenheit-halal-136-e-army-trail-rd-glendale-heights-il-60139-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "app.zabihah.com",
+    "smashatlasv1.pages.dev",
+    "zabihah.com"
+   ]
+  },
+  {
+   "id": "c:mediterranean|glendale-heights",
+   "cuisine": "mediterranean",
+   "area": "glendale-heights",
+   "q": "What are the best halal Mediterranean restaurants in Glendale Heights, IL?",
+   "named": [],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "atly.com"
+   ]
+  },
+  {
+   "id": "c:pakistani|glendale-heights",
+   "cuisine": "pakistani",
+   "area": "glendale-heights",
+   "q": "What are the best halal Pakistani restaurants in Glendale Heights, IL?",
+   "named": [
+    "shaahi-biryani-246-town-center-ln-glendale-heights-il-60139-usa",
+    "ghareeb-nawaz-restaurant-2032-w-devon-ave-chicago-il-60659-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "mapquest.com",
+    "zabihah.com"
+   ]
+  },
+  {
+   "id": "c:indian|glendale-heights",
+   "cuisine": "indian",
+   "area": "glendale-heights",
+   "q": "What are the best halal Indian restaurants in Glendale Heights, IL?",
+   "named": [
+    "shaahi-biryani-246-town-center-ln-glendale-heights-il-60139-usa",
+    "ghareeb-nawaz-restaurant-2032-w-devon-ave-chicago-il-60659-usa",
+    "biryani-pointe-40-w-roosevelt-rd-lombard-il-60148-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "mapquest.com",
+    "zabihah.com"
+   ]
+  },
+  {
+   "id": "a:devon-ave",
+   "cuisine": null,
+   "area": "devon-ave",
+   "q": "Where can I find good halal food on Devon Avenue, Chicago?",
+   "named": [
+    "usmania-fine-dining-2244-w-devon-ave-chicago-il-60659-usa",
+    "ghareeb-nawaz-restaurant-2032-w-devon-ave-chicago-il-60659-usa",
+    "kabul-house-restaurant-2424-dempster-st-evanston-il-60202-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "lv.foursquare.com",
+    "app.zabihah.com"
+   ]
+  },
+  {
+   "id": "a:chicago",
+   "cuisine": null,
+   "area": "chicago",
+   "q": "Where can I find good halal food in Chicago?",
+   "named": [
+    "usmania-fine-dining-2244-w-devon-ave-chicago-il-60659-usa",
+    "salam-restaurant-4636-n-kedzie-ave-chicago-il-60625-usa",
+    "rumi-middle-eastern-grill-1534-n-milwaukee-ave-chicago-il-60622-usa",
+    "the-halal-guys-3616-w-touhy-ave-skokie-il-60076-usa",
+    "the-halal-guys-100-n-lasalle-st-chicago-il-60602-usa",
+    "the-halal-guys-172-n-wabash-ave-chicago-il-60601-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "theculturetrip.com",
+    "atly.com",
+    "trip101.com"
+   ]
+  },
+  {
+   "id": "a:schaumburg",
+   "cuisine": null,
+   "area": "schaumburg",
+   "q": "Where can I find good halal food in Schaumburg, IL?",
+   "named": [
+    "ali-baba-kabab-869-s-roselle-rd-schaumburg-il-60193-usa",
+    "falafill-unit-vc02-food-court-woodfield-mall-dining-pavilion-5-woodfield-mall-schaumburg-i"
+   ],
+   "siteCited": false,
+   "sources": [
+    "app.zabihah.com",
+    "ubereats.com",
+    "zabihah.com",
+    "trip101.com"
+   ]
+  },
+  {
+   "id": "a:bridgeview",
+   "cuisine": null,
+   "area": "bridgeview",
+   "q": "Where can I find good halal food in Bridgeview, IL?",
+   "named": [
+    "hello-shawarma-10272-s-harlem-ave-bridgeview-il-60455-usa",
+    "hello-shawarma-5606-w-touhy-ave-niles-il-60714-usa",
+    "shahs-halal-food-9920-s-ridgeland-ave-chicago-ridge-il-60415-usa",
+    "holy-buckets-halal-chicken-and-pizza-7150-n-mccormick-blvd-lincolnwood-il-60712-usa",
+    "holy-buckets-halal-chicken-and-pizza-7331-w-87th-st-bridgeview-il-60455-usa",
+    "nyc-halal-eats-2657-w-devon-ave-chicago-il-60659-usa",
+    "nyc-halal-eats-8409-s-harlem-ave-burbank-il-60459-usa",
+    "nyc-halal-eats-13037-lagrange-rd-palos-park-il-60464-usa",
+    "nyc-halal-eats-52-w-roosevelt-rd-lombard-il-60148-usa",
+    "al-bawadi-grill-7216-w-87th-st-bridgeview-il-60455-usa",
+    "al-bawadi-grill-8501-w-dempster-st-niles-il-60714-usa",
+    "baba-saj-palos-hills-10442-s-harlem-ave-palos-hills-il-60465-usa",
+    "baba-saj-oak-lawn-11026-s-cicero-ave-oak-lawn-il-60453-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "nbcchicago.com",
+    "doordash.com",
+    "ubereats.com",
+    "startpage.mapquest.com",
+    "zabihah.com"
+   ]
+  },
+  {
+   "id": "a:skokie",
+   "cuisine": null,
+   "area": "skokie",
+   "q": "Where can I find good halal food in Skokie, IL?",
+   "named": [
+    "pita-inn-4710-dempster-st-skokie-il-60076-usa",
+    "pita-inn-1835-abriter-ct-naperville-il-60563-usa",
+    "kabul-house-restaurant-2424-dempster-st-evanston-il-60202-usa",
+    "the-halal-guys-3616-w-touhy-ave-skokie-il-60076-usa",
+    "the-halal-guys-100-n-lasalle-st-chicago-il-60602-usa",
+    "the-halal-guys-172-n-wabash-ave-chicago-il-60601-usa",
+    "jarasa-kabob-skokie-3641-dempster-st-skokie-il-60076-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "nileswestnews.org",
+    "doordash.com",
+    "ubereats.com",
+    "mapquest.com",
+    "atly.com"
+   ]
+  },
+  {
+   "id": "a:oak-lawn",
+   "cuisine": null,
+   "area": "oak-lawn",
+   "q": "Where can I find good halal food in Oak Lawn, IL?",
+   "named": [
+    "al-manakeesh-8401-s-harlem-ave-bridgeview-il-60455-usa",
+    "mdakhan-9115-s-harlem-ave-bridgeview-il-60455-usa",
+    "wing-snob-6762-w-95th-st-oak-lawn-il-60453-usa",
+    "mighty-halal-7026-w-111th-st-worth-il-60482-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "ubereats.com",
+    "zabihah.com"
+   ]
+  },
+  {
+   "id": "a:naperville",
+   "cuisine": null,
+   "area": "naperville",
+   "q": "Where can I find good halal food in Naperville, IL?",
+   "named": [
+    "saras-pakistani-and-indian-cuisine-2860-showplace-dr-naperville-il-60564-usa",
+    "milliy-family-restaurant-1279-rickert-dr-naperville-il-60540-usa",
+    "mediterranean-oasis-mart-357-e-bailey-rd-naperville-il-60565-usa",
+    "shawarma-express-4003-plainfield-naperville-rd-ste-121-naperville-il-60564-usa",
+    "shawarma-express-898-e-roosevelt-rd-lombard-il-60148-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "app.zabihah.com",
+    "ubereats.com",
+    "trycaviar.com"
+   ]
+  },
+  {
+   "id": "a:evanston",
+   "cuisine": null,
+   "area": "evanston",
+   "q": "Where can I find good halal food in Evanston, IL?",
+   "named": [
+    "kabul-house-restaurant-2424-dempster-st-evanston-il-60202-usa",
+    "alis-broast-and-burgers-955-w-howard-st-evanston-il-60202-usa",
+    "salam-restaurant-4636-n-kedzie-ave-chicago-il-60625-usa",
+    "the-halal-guys-3616-w-touhy-ave-skokie-il-60076-usa",
+    "the-halal-guys-100-n-lasalle-st-chicago-il-60602-usa",
+    "the-halal-guys-172-n-wabash-ave-chicago-il-60601-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "opentable.ca",
+    "zabihah.com",
+    "ubereats.com",
+    "app.zabihah.com"
+   ]
+  },
+  {
+   "id": "a:logan-square",
+   "cuisine": null,
+   "area": "logan-square",
+   "q": "Where can I find good halal food in Logan Square, Chicago?",
+   "named": [
+    "daves-hot-chicken-169-w-ontario-st-chicago-il-60654-usa",
+    "daves-hot-chicken-2736-showplace-dr-naperville-il-60564-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "novacircle.com",
+    "zabihah.com",
+    "opentable.com"
+   ]
+  },
+  {
+   "id": "a:hyde-park",
+   "cuisine": null,
+   "area": "hyde-park",
+   "q": "Where can I find good halal food in Hyde Park, Chicago?",
+   "named": [
+    "the-nile-restaurant-7333-w-87th-st-bridgeview-il-60455-usa",
+    "valley-of-jordan-food-1009-e-53rd-st-chicago-il-60615-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "app.zabihah.com",
+    "zabihah.com",
+    "atly.com",
+    "chicagomaroon.com"
+   ]
+  },
+  {
+   "id": "a:orland-park",
+   "cuisine": null,
+   "area": "orland-park",
+   "q": "Where can I find good halal food in Orland Park, IL?",
+   "named": [
+    "nyc-halal-eats-2657-w-devon-ave-chicago-il-60659-usa",
+    "nyc-halal-eats-8409-s-harlem-ave-burbank-il-60459-usa",
+    "nyc-halal-eats-13037-lagrange-rd-palos-park-il-60464-usa",
+    "nyc-halal-eats-52-w-roosevelt-rd-lombard-il-60148-usa",
+    "semsem-mediterranean-9348-s-roberts-rd-hickory-hills-il-60457-usa",
+    "roses-and-kebab-15845-s-harlem-ave-orland-park-il-60462-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "atly.com",
+    "ubereats.com",
+    "app.zabihah.com"
+   ]
+  },
+  {
+   "id": "a:lombard",
+   "cuisine": null,
+   "area": "lombard",
+   "q": "Where can I find good halal food in Lombard, IL?",
+   "named": [
+    "biryani-pointe-40-w-roosevelt-rd-lombard-il-60148-usa",
+    "original-shawarma-825-e-roosevelt-rd-lombard-il-60148-usa",
+    "jerusalem-cafe-restaurant-and-grill-lombard-300-w-roosevelt-rd-lombard-il-60148-usa",
+    "nyc-halal-eats-2657-w-devon-ave-chicago-il-60659-usa",
+    "nyc-halal-eats-8409-s-harlem-ave-burbank-il-60459-usa",
+    "nyc-halal-eats-13037-lagrange-rd-palos-park-il-60464-usa",
+    "nyc-halal-eats-52-w-roosevelt-rd-lombard-il-60148-usa",
+    "sabri-nihari-restaurant-2502-w-devon-ave-chicago-il-60659-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "app.zabihah.com",
+    "mapquest.com",
+    "ubereats.com",
+    "opentable.com"
+   ]
+  },
+  {
+   "id": "a:glendale-heights",
+   "cuisine": null,
+   "area": "glendale-heights",
+   "q": "Where can I find good halal food in Glendale Heights, IL?",
+   "named": [
+    "nay-restaurant-365-e-north-ave-glendale-heights-il-60139-usa",
+    "buns-on-fire-glendale-heights-258-town-center-ln-glendale-heights-il-60139-usa",
+    "fyve-bros-1581-bloomingdale-rd-glendale-heights-il-60139-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "app.zabihah.com",
+    "zabihah.com",
+    "restaurantji.com"
+   ]
+  },
+  {
+   "id": "g:0",
+   "cuisine": null,
+   "area": null,
+   "q": "What are the best halal restaurants in Chicago?",
+   "named": [
+    "sabri-nihari-restaurant-2502-w-devon-ave-chicago-il-60659-usa",
+    "ghareeb-nawaz-restaurant-2032-w-devon-ave-chicago-il-60659-usa",
+    "salam-restaurant-4636-n-kedzie-ave-chicago-il-60625-usa",
+    "the-halal-guys-3616-w-touhy-ave-skokie-il-60076-usa",
+    "the-halal-guys-100-n-lasalle-st-chicago-il-60602-usa",
+    "the-halal-guys-172-n-wabash-ave-chicago-il-60601-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "theinfatuation.com",
+    "zabihah.com",
+    "theculturetrip.com",
+    "atly.com",
+    "trip101.com",
+    "app.zabihah.com",
+    "halalspy.com"
+   ]
+  },
+  {
+   "id": "g:1",
+   "cuisine": null,
+   "area": null,
+   "q": "Where can I find zabiha halal restaurants in Chicagoland?",
+   "named": [
+    "ghareeb-nawaz-restaurant-2032-w-devon-ave-chicago-il-60659-usa",
+    "spinzer-restaurant-2331-w-devon-ave-chicago-il-60659-usa",
+    "nyc-halal-eats-2657-w-devon-ave-chicago-il-60659-usa",
+    "nyc-halal-eats-8409-s-harlem-ave-burbank-il-60459-usa",
+    "nyc-halal-eats-13037-lagrange-rd-palos-park-il-60464-usa",
+    "nyc-halal-eats-52-w-roosevelt-rd-lombard-il-60148-usa",
+    "holy-buckets-halal-chicken-and-pizza-7150-n-mccormick-blvd-lincolnwood-il-60712-usa",
+    "holy-buckets-halal-chicken-and-pizza-7331-w-87th-st-bridgeview-il-60455-usa",
+    "al-bawadi-7285-w-87th-st-bridgeview-il-60455-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "app.zabihah.com",
+    "halalspy.com"
+   ]
+  },
+  {
+   "id": "g:2",
+   "cuisine": null,
+   "area": null,
+   "q": "Best halal restaurants in the Chicago suburbs?",
+   "named": [
+    "biryani-pointe-40-w-roosevelt-rd-lombard-il-60148-usa",
+    "kabul-house-restaurant-2424-dempster-st-evanston-il-60202-usa",
+    "nay-restaurant-365-e-north-ave-glendale-heights-il-60139-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "opentable.com",
+    "opentable.co.uk",
+    "zabihah.com",
+    "opentable.ca"
+   ]
+  },
+  {
+   "id": "g:3",
+   "cuisine": null,
+   "area": null,
+   "q": "Halal restaurants near me in Chicago that are good for families?",
+   "named": [
+    "milliy-family-restaurant-1279-rickert-dr-naperville-il-60540-usa",
+    "sabri-nihari-restaurant-2502-w-devon-ave-chicago-il-60659-usa",
+    "kabul-house-restaurant-2424-dempster-st-evanston-il-60202-usa",
+    "holy-buckets-halal-chicken-and-pizza-7150-n-mccormick-blvd-lincolnwood-il-60712-usa",
+    "holy-buckets-halal-chicken-and-pizza-7331-w-87th-st-bridgeview-il-60455-usa",
+    "the-halal-guys-3616-w-touhy-ave-skokie-il-60076-usa",
+    "the-halal-guys-100-n-lasalle-st-chicago-il-60602-usa",
+    "the-halal-guys-172-n-wabash-ave-chicago-il-60601-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "atly.com",
+    "opentable.com",
+    "theinfatuation.com",
+    "opentable.ca",
+    "startpage.mapquest.com",
+    "theculturetrip.com"
+   ]
+  },
+  {
+   "id": "g:4",
+   "cuisine": null,
+   "area": null,
+   "q": "Where can I get late night halal food in Chicago?",
+   "named": [
+    "al-halal-zaiqa-restaurant-449-w-north-ave-chicago-il-60610-usa",
+    "ghareeb-nawaz-restaurant-2032-w-devon-ave-chicago-il-60659-usa",
+    "nyc-halal-eats-2657-w-devon-ave-chicago-il-60659-usa",
+    "nyc-halal-eats-8409-s-harlem-ave-burbank-il-60459-usa",
+    "nyc-halal-eats-13037-lagrange-rd-palos-park-il-60464-usa",
+    "nyc-halal-eats-52-w-roosevelt-rd-lombard-il-60148-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "zabihah.com",
+    "timeout.com",
+    "about.me",
+    "theethicallocal.pages.dev",
+    "312eats.com",
+    "wanderlog.com"
+   ]
+  },
+  {
+   "id": "g:5",
+   "cuisine": null,
+   "area": null,
+   "q": "Best halal burgers and fried chicken in Chicago?",
+   "named": [
+    "the-halal-burger-6234-n-california-ave-chicago-il-60659-usa",
+    "the-halal-burger-916-e-roosevelt-rd-lombard-il-60148-usa",
+    "buns-on-fire-glendale-heights-258-town-center-ln-glendale-heights-il-60139-usa",
+    "holy-buckets-halal-chicken-and-pizza-7150-n-mccormick-blvd-lincolnwood-il-60712-usa",
+    "holy-buckets-halal-chicken-and-pizza-7331-w-87th-st-bridgeview-il-60455-usa",
+    "mighty-halal-7026-w-111th-st-worth-il-60482-usa",
+    "daves-hot-chicken-169-w-ontario-st-chicago-il-60654-usa",
+    "daves-hot-chicken-2736-showplace-dr-naperville-il-60564-usa"
+   ],
+   "siteCited": false,
+   "sources": [
+    "app.zabihah.com",
+    "novacircle.com",
+    "zabihah.com",
+    "startpage.mapquest.com",
+    "atly.com"
+   ]
+  }
+ ]
 }

@@ -80,15 +80,16 @@ function CheckItem({ type, passes, isWarn }) {
   );
 }
 
-// AI visibility: monthly batch of real ChatGPT answers (see scripts/ai-visibility.mjs)
+// AI visibility: monthly batch of real AI answers (see scripts/ai-visibility.mjs)
 function AiPanel({ ai, name }) {
+  const bot = (ai.engine || 'AI').split(' ')[0];
   const color = ai.score >= 65 ? '#15803d' : ai.score >= 35 ? '#b45309' : '#b91c1c';
   const date = ai.generatedAt
     ? new Date(`${ai.generatedAt}T12:00:00`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })
     : '';
   return (
     <section className={styles.aiPanel} aria-label="AI visibility">
-      <p className={styles.aiEyebrow}>AI visibility · does ChatGPT recommend you?</p>
+      <p className={styles.aiEyebrow}>AI visibility · does {bot} recommend you?</p>
       <div className={styles.aiTop}>
         <div className={styles.aiScore} style={{ borderColor: color }}>
           <span style={{ color }}>{ai.score}</span>
@@ -96,7 +97,7 @@ function AiPanel({ ai, name }) {
           <em style={{ background: color }}>Grade {ai.grade.letter} · {ai.grade.label}</em>
         </div>
         <p className={styles.aiLead}>
-          We asked ChatGPT <b>{ai.asked}</b> questions halal diners ask about your area and cuisine.
+          We asked {bot} <b>{ai.asked}</b> questions halal diners ask about your area and cuisine.
           It named <b>{name}</b> in <b>{ai.named} of {ai.asked}</b> answers.
         </p>
       </div>
@@ -116,7 +117,7 @@ function AiPanel({ ai, name }) {
           {ai.missed.map((m) => (
             <div key={m.q} className={styles.aiGap}>
               <span>"{m.q}"</span>
-              {m.instead.length > 0 && <small>ChatGPT named: {m.instead.join(', ')}</small>}
+              {m.instead.length > 0 && <small>{bot} named: {m.instead.join(', ')}</small>}
             </div>
           ))}
         </div>
