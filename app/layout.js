@@ -110,11 +110,7 @@ export default function RootLayout({ children }) {
           </Link>
           <span style={{ color: '#d1d5db', margin: '0 0.6rem' }}>·</span>
           <Link href="/advertise" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
-            For restaurant owners
-          </Link>
-          <span style={{ color: '#d1d5db', margin: '0 0.6rem' }}>·</span>
-          <Link href="/claim" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
-            Claim or fix your listing →
+            For restaurant owners: claim or fix your listing →
           </Link>
         </footer>
         <Analytics />
