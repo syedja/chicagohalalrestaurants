@@ -75,53 +75,17 @@ export default function RootLayout({ children }) {
               <img src="/logo.png" alt="Chicago Halal Restaurants logo" style={{ width: '40px', height: '40px', objectFit: 'contain' }} />
               <span className="nav-wordmark">Chicago Halal Restaurants</span>
             </a>
-            <div className="nav-links" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <a href="https://deals.chicagohalalrestaurants.com/?utm_source=chicagohalalrestaurants&utm_medium=nav&utm_campaign=deals" className="nav-deals" style={{
-                fontSize: '14px',
-                fontWeight: '700',
-                color: '#14352a',
-                background: '#f5d76e',
-                textDecoration: 'none',
-                padding: '7px 14px',
-                borderRadius: '6px',
-                whiteSpace: 'nowrap',
-              }}>
+            <div className="nav-links">
+              <a href="https://deals.chicagohalalrestaurants.com/?utm_source=chicagohalalrestaurants&utm_medium=nav&utm_campaign=deals" className="nav-btn nav-deals">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z" />
+                  <circle cx="7.5" cy="7.5" r="1.5" fill="currentColor" stroke="none" />
+                </svg>
                 Deals
               </a>
-              <a href="/blog" className="nav-guides" style={{
-                fontSize: '14px',
-                fontWeight: '600',
-                color: '#15803d',
-                background: '#dcfce7',
-                textDecoration: 'none',
-                padding: '7px 16px',
-                borderRadius: '6px',
-                whiteSpace: 'nowrap',
-              }}>
-                Guides
-              </a>
-              <a href="/grade" className="nav-report" style={{
-                fontSize: '14px',
-                fontWeight: '600',
-                color: '#15803d',
-                textDecoration: 'none',
-                padding: '7px 14px',
-                borderRadius: '6px',
-                border: '1.5px solid #16a34a',
-                whiteSpace: 'nowrap',
-              }}>
+              <Link href="/grade" className="nav-btn nav-report">
                 <span className="nav-long">Free Visibility Report</span>
                 <span className="nav-short">Free Report</span>
-              </a>
-              <Link href="/advertise" className="nav-owners" style={{
-                fontSize: '14px',
-                fontWeight: '600',
-                color: '#15803d',
-                textDecoration: 'none',
-                padding: '7px 10px',
-                whiteSpace: 'nowrap',
-              }}>
-                For restaurant owners
               </Link>
             </div>
           </div>
@@ -141,8 +105,16 @@ export default function RootLayout({ children }) {
             Free Halal SEO Checkup
           </Link>
           <span style={{ color: '#d1d5db', margin: '0 0.6rem' }}>·</span>
+          <Link href="/blog" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
+            Guides
+          </Link>
+          <span style={{ color: '#d1d5db', margin: '0 0.6rem' }}>·</span>
+          <Link href="/advertise" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
+            For restaurant owners
+          </Link>
+          <span style={{ color: '#d1d5db', margin: '0 0.6rem' }}>·</span>
           <Link href="/claim" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
-            For restaurant owners: claim or fix your listing →
+            Claim or fix your listing →
           </Link>
         </footer>
         <Analytics />

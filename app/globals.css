@@ -12,26 +12,38 @@
   }
 }
 
-/* Header "For restaurant owners" link: tighter on small phones so the nav fits */
-@media (max-width: 480px) {
-  .nav-owners {
-    font-size: 12px !important;
-    padding: 6px 4px !important;
-    white-space: normal !important;
-    line-height: 1.15;
-    text-align: center;
-    max-width: 84px;
-  }
+/* Header nav: two matching pill buttons on the right */
+.nav-links { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font: 600 14px/1 Inter, system-ui, sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+  box-sizing: border-box;
 }
-
-/* Header "Deals" link and homepage deals banner */
+.nav-btn:focus-visible { outline: 2px solid #0F2E23; outline-offset: 2px; }
+.nav-deals { background: #D4AF5A; border-color: #D4AF5A; color: #0F2E23; }
+.nav-deals:hover { background: #c9a24a; border-color: #c9a24a; }
+.nav-report { background: transparent; border-color: #16402F; color: #16402F; }
+.nav-report:hover { background: rgba(22, 64, 47, 0.06); }
 .nav-short { display: none; }
+/* Small phones: tighter padding; shorter label only where the full one cannot fit */
 @media (max-width: 480px) {
-  .nav-links { gap: 4px !important; }
-  .nav-deals, .nav-report, .nav-guides { font-size: 12px !important; padding: 6px 8px !important; }
+  .nav-btn { padding: 0 14px; }
+}
+@media (max-width: 379px) {
   .nav-long { display: none; }
   .nav-short { display: inline; }
 }
+
+/* Homepage deals banner */
 .deals-banner {
   display: block;
   background: #14352a;
