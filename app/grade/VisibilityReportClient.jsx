@@ -2,7 +2,12 @@
 
 import { useState, useEffect, useRef } from 'react';
 import styles from './report.module.css';
-import { PRICE_FEATURED, PRICE_PREMIUM, claimHref, splitPrice } from '@/lib/siteConfig';
+import { PRICE_FEATURED, PRICE_PREMIUM, claimHref, splitPrice, mailtoContact } from '@/lib/siteConfig';
+
+const WHATSAPP = 'https://wa.me/16302104365';
+function track(name, params) {
+  if (typeof window !== 'undefined' && window.gtag) window.gtag('event', name, params);
+}
 
 const WEIGHTS = {
   listed: 30,
@@ -82,14 +87,13 @@ function CheckItem({ type, passes, isWarn }) {
 
 // AI visibility: monthly batch of real AI answers (see scripts/ai-visibility.mjs)
 function AiPanel({ ai, name }) {
-  const bot = (ai.engine || 'AI').split(' ')[0];
   const color = ai.score >= 65 ? '#15803d' : ai.score >= 35 ? '#b45309' : '#b91c1c';
   const date = ai.generatedAt
     ? new Date(`${ai.generatedAt}T12:00:00`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })
     : '';
   return (
     <section className={styles.aiPanel} aria-label="AI visibility">
-      <p className={styles.aiEyebrow}>AI visibility · does {bot} recommend you?</p>
+      <p className={styles.aiEyebrow}>AI visibility · does AI recommend you?</p>
       <div className={styles.aiTop}>
         <div className={styles.aiScore} style={{ borderColor: color }}>
           <span style={{ color }}>{ai.score}</span>
@@ -97,7 +101,7 @@ function AiPanel({ ai, name }) {
           <em style={{ background: color }}>Grade {ai.grade.letter} · {ai.grade.label}</em>
         </div>
         <p className={styles.aiLead}>
-          We asked {bot} <b>{ai.asked}</b> questions halal diners ask about your area and cuisine.
+          We asked an AI assistant <b>{ai.asked}</b> questions halal diners ask about your area and cuisine.
           It named <b>{name}</b> in <b>{ai.named} of {ai.asked}</b> answers.
         </p>
       </div>
@@ -117,13 +121,30 @@ function AiPanel({ ai, name }) {
           {ai.missed.map((m) => (
             <div key={m.q} className={styles.aiGap}>
               <span>"{m.q}"</span>
-              {m.instead.length > 0 && <small>{bot} named: {m.instead.join(', ')}</small>}
+              {m.instead.length > 0 && <small>AI named: {m.instead.join(', ')}</small>}
             </div>
           ))}
         </div>
       )}
+      <div className={styles.aiFix}>
+        <div>
+          <b>Want AI to recommend you?</b>
+          <span>One-time AI visibility fix: we work on what keeps AI from naming you, like your listing details, structured data and mentions on trusted sites. Quoted for your restaurant.</span>
+        </div>
+        <div className={styles.aiFixBtns}>
+          <a
+            href={`${WHATSAPP}?text=${encodeURIComponent(`Hi, I saw the AI visibility report for ${name} (score ${ai.score}/100). I'd like a quote for the one-time AI visibility fix.`)}`}
+            target="_blank" rel="noopener noreferrer"
+            onClick={() => track('ai_fix_contact', { restaurant_name: name, method: 'whatsapp', score: ai.score })}
+          >Contact us on WhatsApp</a>
+          <a
+            href={mailtoContact(`AI visibility fix: ${name}`)}
+            onClick={() => track('ai_fix_contact', { restaurant_name: name, method: 'email', score: ai.score })}
+          >Email us</a>
+        </div>
+      </div>
       <p className={styles.aiNote}>
-        {ai.engine}{date ? `, asked ${date}` : ''}. AI answers change between people and over time, so treat this as a snapshot.
+        An AI assistant with live web search{date ? `, asked ${date}` : ''}. AI answers change between people and over time, so treat this as a snapshot.
       </p>
     </section>
   );

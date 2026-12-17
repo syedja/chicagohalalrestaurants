@@ -3,14 +3,13 @@ import aiVisibility from '../data/ai-visibility.json';
 
 // The AI part only shows once a real batch of AI answers exists.
 const HAS_AI = (aiVisibility.questions || []).length > 0;
-const BOT = (aiVisibility.engine || 'AI').split(' ')[0];
 
 export const metadata = {
   title: HAS_AI
     ? 'Free AI Visibility Report for Halal Restaurants | Chicago Halal Restaurants'
     : 'Free Restaurant Visibility Report | Chicago Halal Restaurants',
   description: HAS_AI
-    ? `Does ${BOT} recommend your halal restaurant? See how often AI names you, who it names instead, and how complete your listing is. Free for Chicagoland restaurants.`
+    ? `Does AI recommend your halal restaurant? See how often AI names you, who it names instead, and how complete your listing is. Free for Chicagoland restaurants.`
     : "See how visible your halal restaurant is to customers searching online. Get your free visibility report and find out exactly how to get more customers from Chicago's halal restaurant directory.",
 };
 
@@ -50,7 +49,7 @@ export default async function VisibilityReportPage({ searchParams }) {
           margin: '0 0 0.75rem',
           lineHeight: 1.25,
         }}>
-          {HAS_AI ? `Does ${BOT} recommend your restaurant?` : 'Free Restaurant Visibility Report'}
+          {HAS_AI ? 'Does AI recommend your restaurant?' : 'Free Restaurant Visibility Report'}
         </h1>
 
         <p style={{
@@ -60,7 +59,7 @@ export default async function VisibilityReportPage({ searchParams }) {
           lineHeight: 1.6,
         }}>
           {HAS_AI
-            ? `More diners now ask AI where to eat. We asked ${BOT} ${aiVisibility.questionCount} real halal food questions about Chicagoland. Type your restaurant to see if it named you, who it named instead, and how complete your listing is.`
+            ? `More diners now ask AI where to eat. We asked an AI assistant ${aiVisibility.questionCount} real halal food questions about Chicagoland. Type your restaurant to see if it named you, who it named instead, and how complete your listing is.`
             : 'See how visible your restaurant is to halal food seekers across Chicago, and get a step-by-step report on exactly how to improve it.'}
         </p>
       </div>
