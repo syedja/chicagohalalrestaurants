@@ -1,15 +1,7 @@
 /* Global styles — kept minimal to avoid site-wide side effects. */
-.nav-wordmark {
-  font-weight: 700;
-  font-size: 15px;
-  color: #111;
-  white-space: nowrap;
-  letter-spacing: -0.01em;
-}
-@media (max-width: 640px) {
-  .nav-wordmark {
-    display: none;
-  }
+.nav-logo { display: block; height: 48px; width: auto; }
+@media (max-width: 480px) {
+  .nav-logo { height: 32px; }
 }
 
 /* Header nav: two matching pill buttons on the right */
@@ -34,13 +26,15 @@
 .nav-report { background: transparent; border-color: #16402F; color: #16402F; }
 .nav-report:hover { background: rgba(22, 64, 47, 0.06); }
 .nav-short { display: none; }
-/* Small phones: tighter padding; shorter label only where the full one cannot fit */
+/* Phones: tighter padding and the short label so the wordmark logo fits */
 @media (max-width: 480px) {
   .nav-btn { padding: 0 14px; }
-}
-@media (max-width: 379px) {
   .nav-long { display: none; }
   .nav-short { display: inline; }
+}
+@media (max-width: 379px) {
+  .nav-btn { padding: 0 12px; }
+  .nav-logo { height: 28px; }
 }
 
 /* Homepage deals banner */

@@ -11,7 +11,7 @@ export const metadata = {
     description: 'Free SEO score for Chicago halal restaurants in 15 seconds. No sign-up.',
     url: URL_BASE,
     siteName: 'Chicago Halal Restaurants',
-    images: [{ url: 'https://www.chicagohalalrestaurants.com/logo.png', width: 800, height: 800, alt: 'Chicago Halal Restaurants' }],
+    images: [{ url: 'https://www.chicagohalalrestaurants.com/og-image.png', width: 1200, height: 630, alt: 'Chicago Halal Restaurants' }],
     type: 'website',
   },
 };

@@ -16,22 +16,22 @@ export const metadata = {
     description: 'Find halal restaurants across Chicago and suburbs.',
     url: 'https://www.chicagohalalrestaurants.com',
     siteName: 'Chicago Halal Restaurants',
-    images: [{ url: 'https://www.chicagohalalrestaurants.com/logo.png', width: 800, height: 800, alt: 'Chicago Halal Restaurants' }],
+    images: [{ url: 'https://www.chicagohalalrestaurants.com/og-image.png', width: 1200, height: 630, alt: 'Chicago Halal Restaurants' }],
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
-    card: 'summary',
+    card: 'summary_large_image',
     title: 'Chicago Halal Restaurants',
     description: 'Find halal restaurants across Chicago and suburbs.',
-    images: ['https://www.chicagohalalrestaurants.com/logo.png'],
+    images: ['https://www.chicagohalalrestaurants.com/og-image.png'],
   },
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
-      { url: '/logo.png', type: 'image/png' },
+      { url: '/icon-192.png', type: 'image/png', sizes: '192x192' },
     ],
-    apple: '/logo.png',
+    apple: '/apple-touch-icon.png',
     shortcut: '/favicon.ico',
   },
 }
@@ -40,8 +40,8 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="icon" href="/logo.png" type="image/png" />
-        <link rel="apple-touch-icon" href="/logo.png" />
+        <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
       </head>
@@ -72,8 +72,7 @@ export default function RootLayout({ children }) {
               fontWeight: '700',
               fontSize: '15px',
             }}>
-              <img src="/logo.png" alt="Chicago Halal Restaurants logo" style={{ width: '40px', height: '40px', objectFit: 'contain' }} />
-              <span className="nav-wordmark">Chicago Halal Restaurants</span>
+              <img src="/logo-wordmark.png" alt="Chicago Halal Restaurants" className="nav-logo" width="1351" height="345" />
             </a>
             <div className="nav-links">
               <a href="https://deals.chicagohalalrestaurants.com/?utm_source=chicagohalalrestaurants&utm_medium=nav&utm_campaign=deals" className="nav-btn nav-deals">
