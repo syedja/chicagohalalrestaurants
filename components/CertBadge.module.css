@@ -35,3 +35,11 @@
 .unverified .sub {
   color: #4A5A51;
 }
+.rechecking {
+  background: #FFF8E6;
+  color: #6B4A00;
+  border: 1px solid #C99A2E;
+}
+.rechecking .sub {
+  color: #6B4A00;
+}

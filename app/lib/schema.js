@@ -192,7 +192,7 @@ export function homepageSchema({ totalRestaurants }) {
         // Add your Facebook, Instagram URLs here when ready
         // 'https://www.facebook.com/chicagohalalrestaurants',
       ],
-      description: `Chicago's largest directory of halal restaurants. ${totalRestaurants}+ listings across Chicago and suburbs.`,
+      description: `Zabihah-certified halal restaurant directory for Chicago and suburbs: ${totalRestaurants} listings, each matched to a current HMS or HFSAA certificate.`,
     },
   ]
 }
