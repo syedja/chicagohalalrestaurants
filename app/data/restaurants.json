@@ -41,7 +41,27 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #4",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/bundoo-khan-restaurant",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #4, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Ghareeb Nawaz Restaurant",
@@ -53,7 +73,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Usmania Fine Dining",
@@ -65,7 +97,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Ali's Nihari & BBQ",
@@ -77,7 +121,27 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #97",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/ali-nihari",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #97, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Serena Restaurant",
@@ -89,7 +153,26 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #21",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/serena-restaurant",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #21, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Naan On Devon & Grill",
@@ -101,7 +184,27 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #2",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/new-naan-on-devon",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #2, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Pak Sweets",
@@ -151,7 +254,27 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #494",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/kabab-king-grill-1",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #494, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Delhi Darbar Chicago Restaurant",
@@ -163,7 +286,27 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #143",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/delhi-darbar",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #143, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Ajwaah Sweets",
@@ -222,14 +365,34 @@
   {
     "name": "Tabaq Restaurant",
     "address": "1245 N Clybourn Ave, Chicago, IL 60610, USA",
-    "neighborhood": "devon-ave",
+    "neighborhood": "chicago",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 4,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #15",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/tabaq-restaurant",
+    "town": "Chicago",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #15, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Khan B.B.Q. Restaurant",
@@ -241,7 +404,27 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #18",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/khan-bbq",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #18, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Halal Smash Burger and Phillies",
@@ -253,19 +436,57 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #479",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/halal-smash-burger-phillies-1",
+    "town": "Chicago",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #479, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "OMG Nafisa's Kitchen",
     "address": "6027 Dempster St, Morton Grove, IL 60053, USA",
-    "neighborhood": "devon-ave",
+    "neighborhood": "skokie",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #95",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/omg-nafisas-kitchen",
+    "town": "Morton Grove",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #95, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Awami Bazaar",
@@ -282,7 +503,7 @@
   {
     "name": "Addah",
     "address": "1300 S Main St U, Lombard, IL 60148, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "lombard",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 4.3,
@@ -306,19 +527,39 @@
   {
     "name": "Zahid Nihari",
     "address": "948 S Barrington Rd, Streamwood, IL 60107, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "schaumburg",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #130",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/zahid-nihari",
+    "town": "Streamwood",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #130, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Kabab Mahal",
     "address": "1023 W North Ave, Villa Park, IL 60181, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "lombard",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 4.8,
@@ -348,7 +589,7 @@
   {
     "name": "Tandoori AlBadia Dallah",
     "address": "234 Roosevelt Rd, Villa Park, IL 60181, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "lombard",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 4,
@@ -387,43 +628,107 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #105",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/al-halal-zaiqa",
+    "town": "Chicago",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #105, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Shahi Nihari and Chopsticks",
     "address": "541 W North Ave, Villa Park, IL 60181, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "lombard",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 3.7,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Villa Park",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Tandoori Restaurant",
     "address": "9344 Ballard Rd, Des Plaines, IL 60016, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "skokie",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 4.1,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #133",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/tandoori-restaurant",
+    "town": "Des Plaines",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #133, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Niwaala Street Food",
     "address": "95 E Roosevelt Rd, Lombard, IL 60148, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "lombard",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Lombard",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Shan Restaurant and Grocery",
@@ -483,7 +788,27 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #493",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/hyderabad-house-devon",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #493, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Mehrab Restaurant",
@@ -519,7 +844,25 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #106",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/nyc-halal-eats",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #106, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Thali Corner",
@@ -543,7 +886,27 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #60",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/hyderabad-kitchen",
+    "town": "Chicago",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #60, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Usmania Chinese Restaurant",
@@ -555,7 +918,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "The Charcoal Grill",
@@ -579,7 +954,26 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #3217",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/pita-kabobz",
+    "town": "Schaumburg",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #3217, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Desi Tadka",
@@ -591,7 +985,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Schaumburg",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Bawarchi Biryanis Schaumburg",
@@ -663,7 +1069,27 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #1",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/hyderabad-house",
+    "town": "Schaumburg",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #1, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Bikanervala Schaumburg",
@@ -711,7 +1137,27 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #3218",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/deccani-zaiqah",
+    "town": "Hoffman Estates",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #3218, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Kolachi Tandoori Grill express",
@@ -723,7 +1169,27 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #3146",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/kolachi-tandoori-grill",
+    "town": "Schaumburg",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #3146, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "New Delhi Restaurant of India",
@@ -796,7 +1262,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Schaumburg",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Al Bawadi Grill",
@@ -1123,26 +1601,64 @@
   {
     "name": "Kabul House Restaurant",
     "address": "2424 Dempster St, Evanston, IL 60202, USA",
-    "neighborhood": "skokie",
+    "neighborhood": "evanston",
     "zip": "",
     "cuisine": "mediterranean",
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #3351",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/kabul-house",
+    "town": "Evanston",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #3351, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Al Safa Mandi House",
     "address": "3146 W Touhy Ave, Chicago, IL 60645, USA",
-    "neighborhood": "skokie",
+    "neighborhood": "devon-ave",
     "zip": "",
     "cuisine": "mediterranean",
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #79",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/al-safa-restaurant",
+    "town": "Chicago",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #79, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Hello Shawarma",
@@ -1154,7 +1670,25 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #3281",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/hello-shawarma-niles",
+    "town": "Niles",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #3281, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Ya Hala Food Catering",
@@ -1336,7 +1870,26 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #84",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/hadramout-restaurant-bakery",
+    "town": "Chicago (Devon Ave)",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #84, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Nineveh Kebob Express",
@@ -1581,14 +2134,26 @@
   {
     "name": "Kebab House",
     "address": "229 W Grand Ave, Bensenville, IL 60106, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "glendale-heights",
     "zip": "",
     "cuisine": "turkish",
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Bensenville",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Cafe Istanbul",
@@ -1792,7 +2357,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Naperville",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Hungry Belly",
@@ -1860,7 +2437,27 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #3173",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/mediterranean-oasis-food-take-out",
+    "town": "Naperville",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #3173, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Pita Inn",
@@ -1968,14 +2565,26 @@
   {
     "name": "Jerusalem Cafe - Restaurant and Grill - Lombard",
     "address": "300 W Roosevelt Rd, Lombard, IL 60148, USA",
-    "neighborhood": "naperville",
+    "neighborhood": "lombard",
     "zip": "",
     "cuisine": "turkish",
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Lombard",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Suda's",
@@ -2091,14 +2700,30 @@
   {
     "name": "Holy Buckets Halal Chicken & Pizza",
     "address": "7150 N McCormick Blvd, Lincolnwood, IL 60712, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "skokie",
     "zip": "",
     "cuisine": "fried-chicken",
     "rating": 4.5,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #72",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/holy-buckets",
+    "town": "Lincolnwood",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #72, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Halal Inn",
@@ -2139,14 +2764,26 @@
   {
     "name": "Nash Bros",
     "address": "9353 N Milwaukee Ave, Niles, IL 60714, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "skokie",
     "zip": "",
     "cuisine": "fried-chicken",
     "rating": 4.4,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Niles",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Holy Buckets Halal Chicken & Pizza",
@@ -2204,14 +2841,26 @@
   {
     "name": "MR BROAST LOMBARD \"HOME OF THE ZINGER BURGER\"",
     "address": "820 E Roosevelt Rd, Lombard, IL 60148, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "lombard",
     "zip": "",
     "cuisine": "fried-chicken",
     "rating": 3.9,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Lombard",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Krispy's Halal",
@@ -2241,7 +2890,7 @@
   {
     "name": "Student Burger",
     "address": "2110 E Army Trail Rd, Addison, IL 60101, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "glendale-heights",
     "zip": "",
     "cuisine": "fried-chicken",
     "rating": 4.5,
@@ -2282,14 +2931,31 @@
   {
     "name": "The Halal Burger",
     "address": "6234 N California Ave, Chicago, IL 60659, USA",
-    "neighborhood": "chicago",
+    "neighborhood": "devon-ave",
     "zip": "",
     "cuisine": "fried-chicken",
     "rating": 4.2,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #474",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/the-halal-burger-1",
+    "town": "Chicago",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #474, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Firefly Burger",
@@ -2319,7 +2985,7 @@
   {
     "name": "Halal Express Cuisine",
     "address": "17W731 Roosevelt Rd, Oakbrook Terrace, IL 60181, USA",
-    "neighborhood": "oak-lawn",
+    "neighborhood": "lombard",
     "zip": "",
     "cuisine": "fried-chicken",
     "rating": 4.4,
@@ -2643,14 +3309,34 @@
   {
     "name": "Halal Food Studio",
     "address": "6405 N Bell Ave, Chicago, IL 60645, USA",
-    "neighborhood": "evanston",
+    "neighborhood": "devon-ave",
     "zip": "",
     "cuisine": "middle-eastern",
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #940",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/halal-food-studio",
+    "town": "Chicago",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #940, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Crave Cookies - Evanston",
@@ -2782,7 +3468,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Naperville",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Fusion Social",
@@ -2794,7 +3492,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Warrenville",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Nawabi Hyderabad House",
@@ -2850,7 +3560,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Naperville",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Sorry Mommy Restaurant",
@@ -2862,7 +3584,25 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #155",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/sorry-mommy",
+    "town": "Rolling Meadows",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #155, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Falafill",
@@ -2886,7 +3626,26 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #3410",
+    "certValidThrough": "2027-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/chicago-pros",
+    "town": "Hanover Park",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #3410, valid through 2027-12-31"
+      }
+    ]
   },
   {
     "name": "Shawarma stop",
@@ -2922,7 +3681,25 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #141",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/lazzat-uzbek-restaurant",
+    "town": "Hanover Park",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #141, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "MazMez Middle Eastern Grill",
@@ -2946,7 +3723,25 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #90",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/la-charanga-mexican-halal",
+    "town": "Rolling Meadows",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #90, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Vasco's Peri Peri SCHAUMBURG",
@@ -2958,7 +3753,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Schaumburg",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "The Halal Steakhouse",
@@ -2970,7 +3777,26 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #2893",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/the-halal-steakhouse",
+    "town": "Hanover Park",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #2893, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Flaming Wings",
@@ -2987,14 +3813,26 @@
   {
     "name": "Naz's Halal Food - Lakeview",
     "address": "907 W Belmont Ave, Chicago, IL 60657, USA",
-    "neighborhood": "logan-square",
+    "neighborhood": "chicago",
     "zip": "",
     "cuisine": "middle-eastern",
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Chicago",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Mirra",
@@ -3260,7 +4098,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Tinley Park",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Char & Coal Mediterranean",
@@ -3350,7 +4200,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Lombard",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "ANJIR UZBEK HALAL CUISINE",
@@ -3403,7 +4265,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Lombard",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Señor Jalalpeño",
@@ -3415,7 +4289,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Lombard",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Original Shawarma",
@@ -3504,7 +4390,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Lombard",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Buns On Fire - Glendale Heights",
@@ -3516,7 +4414,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Glendale Heights",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Chai Chaat",
@@ -3645,26 +4555,50 @@
   {
     "name": "Vasco's Peri Peri",
     "address": "440 E Roosevelt Rd, Lombard, IL 60148, USA",
-    "neighborhood": "glendale-heights",
+    "neighborhood": "lombard",
     "zip": "",
     "cuisine": "middle-eastern",
     "rating": 4.9,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Lombard",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Halaleez Chicken and Gyro",
     "address": "2770 S Highland Ave #80, Lombard, IL 60148, USA",
-    "neighborhood": "glendale-heights",
+    "neighborhood": "lombard",
     "zip": "",
     "cuisine": "middle-eastern",
     "rating": 4.8,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Lombard",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "J Beez Grill & Catering",
@@ -3701,14 +4635,34 @@
   {
     "name": "Wah Taj Indo-Pak Fusion Food",
     "address": "1014 Elmhurst Rd, Mt Prospect, IL 60056, USA",
-    "neighborhood": "glendale-heights",
+    "neighborhood": "schaumburg",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 4.7,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #257",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/wah-taj",
+    "town": "Mount Prospect",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #257, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "BBQLand Restaurant",
@@ -3720,7 +4674,26 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #3238",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/bbqland-restaurant-",
+    "town": "Hanover Park",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #3238, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Shaahi Biryani",
@@ -3749,14 +4722,26 @@
   {
     "name": "Karachi chatkhara",
     "address": "1746 W Golf Rd, Mt Prospect, IL 60056, USA",
-    "neighborhood": "glendale-heights",
+    "neighborhood": "schaumburg",
     "zip": "",
     "cuisine": "pakistani",
     "rating": 4.6,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Mount Prospect",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Curry à la Flambè",
@@ -3785,14 +4770,34 @@
   {
     "name": "HUSSAIN CATERING & CARRY OUT",
     "address": "1214 S Highland Ave, Lombard, IL 60148, USA",
-    "neighborhood": "glendale-heights",
+    "neighborhood": "lombard",
     "zip": "",
     "cuisine": "indian",
     "rating": 4.3,
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HMS",
+    "certNumber": "HMS #36",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/hussain-catering",
+    "town": "Lombard",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HMS list as HMS #36, valid through 2026-12-31"
+      }
+    ]
   },
   {
     "name": "Pita Zone Mediterranean Grill",
@@ -3804,7 +4809,19 @@
     "certified_halal": true,
     "family_friendly": true,
     "delivery_available": true,
-    "certStatus": "unverified"
+    "certStatus": "certified",
+    "listingStatus": "listed",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-18",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Wheaton",
+    "statusLog": [
+      {
+        "date": "2026-12-18",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   },
   {
     "name": "Amy's Kebab",

@@ -3,7 +3,11 @@ import {
   STRIPE_FEATURED_URL, STRIPE_PREMIUM_URL, PRICE_FEATURED, PRICE_PREMIUM,
   FOUNDING_PARTNER_NOTE, linkOrMailto, mailtoContact, splitPrice,
 } from '@/lib/siteConfig'
-import { CERT_BODIES } from '@/lib/restaurants'
+import { CERT_BODIES, directoryStats } from '@/lib/restaurants'
+import allRestaurants from '../data/restaurants.json'
+
+// Counts come from the data and refresh daily.
+export const revalidate = 86400
 
 export const metadata = {
   title: 'List Your Restaurant | Chicago Halal Restaurants',
@@ -77,6 +81,7 @@ const faqs = [
 ]
 
 export default function Advertise() {
+  const stats = directoryStats(allRestaurants)
   return (
     <main style={{ maxWidth: '860px', margin: '0 auto', padding: '2rem 1rem 4rem', fontFamily: "'Inter', system-ui, sans-serif", color: '#1d221f' }}>
       <Link href="/" style={{ color: FOREST, textDecoration: 'none', fontSize: '0.9rem', fontWeight: 600 }}>← Back to Directory</Link>
@@ -105,9 +110,9 @@ export default function Advertise() {
       {/* Stats */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', marginBottom: '3rem', textAlign: 'center' }}>
         {[
-          { number: '280+', label: 'Halal Listings' },
-          { number: '13', label: 'Neighborhoods' },
-          { number: '14', label: 'Cuisine Categories' },
+          { number: String(stats.listed), label: 'Certified Listings' },
+          { number: String(stats.areas), label: 'Areas' },
+          { number: String(stats.cuisines), label: 'Cuisine Categories' },
         ].map((stat, i) => (
           <div key={i} style={{ background: '#fff', border: '1px solid #e6dfc9', borderRadius: '12px', padding: '1.25rem' }}>
             <div style={{ fontSize: '1.8rem', fontWeight: 800, color: FOREST }}>{stat.number}</div>
