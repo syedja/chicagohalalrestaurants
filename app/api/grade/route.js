@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import restaurantsData from '../../data/restaurants.json';
 import aiVisibility from '../../data/ai-visibility.json';
-import { isCertified } from '@/lib/restaurants';
+import { directoryStats, isCertified, listingState, todayInChicago } from '@/lib/restaurants';
 import { scoreRestaurant as scoreAi } from '@/lib/aiVisibility.mjs';
 
 const WEIGHTS = {
@@ -13,9 +13,11 @@ const WEIGHTS = {
   description: 5,
 };
 
-function scoreRestaurant(r) {
+function scoreRestaurant(r, state) {
   return {
-    listed:      true,
+    // Passes only for restaurants shown publicly (a current HMS or HFSAA
+    // certificate, or one being rechecked). Places we track but do not list fail.
+    listed:      state !== 'not_listed',
     // Passes only when we confirmed the certificate (certifier + check date on file).
     verified:    isCertified(r),
     phone:       !!(r.phone && r.phone.trim()),
@@ -71,12 +73,16 @@ export async function GET(request) {
     .sort((a, b) => b.match - a.match)
     .slice(0, 3);
 
+  const today = todayInChicago();
+  const listedCount = directoryStats(restaurantsData, today).listed;
+
   if (!scored.length) {
-    return NextResponse.json({ found: false, query });
+    return NextResponse.json({ found: false, query, listedCount });
   }
 
   const best = scored[0].r;
-  const checks = scoreRestaurant(best);
+  const state = listingState(best, today);
+  const checks = scoreRestaurant(best, state);
   const listingScore = calcScore(checks);
 
   return NextResponse.json({
@@ -92,6 +98,8 @@ export async function GET(request) {
       family_friendly: best.family_friendly || false,
       delivery_available: best.delivery_available || false,
     },
+    listingState: state,
+    listedCount,
     checks,
     score: listingScore,
     ai: scoreAi(best, aiVisibility, restaurantsData),

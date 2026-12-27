@@ -1,6 +1,11 @@
 import { blogPostSchema } from '@/app/lib/schema'
 import Link from 'next/link'
 import { PRICE_FEATURED, PRICE_PREMIUM } from '@/lib/siteConfig'
+import allRestaurants from '../../data/restaurants.json'
+import { directoryStats } from '@/lib/restaurants'
+
+// The listed count comes from the data and refreshes daily.
+export const revalidate = 86400
 
 export const metadata = {
   title: 'How to Get Your Halal Restaurant Found Online in Chicago',
@@ -150,7 +155,7 @@ export default function BlogPost() {
           General platforms like Google and Yelp are important but they serve every restaurant. A verified listing on a halal-specific directory like Chicago Halal Restaurants puts you in front of diners who are specifically looking for halal food and are already in the right mindset to visit.
         </p>
         <p style={{ color: '#444', lineHeight: 1.75, marginBottom: '1rem' }}>
-          The key difference between being listed and being <em>verified</em> is trust. Our directory currently includes over 280 restaurants sourced from public data. A verified listing means:
+          The key difference between being listed and being <em>verified</em> is trust. Our directory currently lists {directoryStats(allRestaurants).listed} restaurants, and every one is matched to a current HMS or HFSAA Zabihah certificate. A listing means:
         </p>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: '1rem', marginBottom: '1.5rem' }}>
           {[

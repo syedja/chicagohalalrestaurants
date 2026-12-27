@@ -1,12 +1,22 @@
 import { formatCheckedDate, isCertified } from '@/lib/restaurants';
 import styles from './CertBadge.module.css';
 
-// Two badges that differ in fill AND lightness, not colour alone.
-// Certified: dark green fill, gold text. Unverified: light outline, grey text.
-export default function CertBadge({ r, compact = false, certified, body, checkedAt }) {
+// Badges differ in fill AND lightness, not colour alone.
+// Certified: dark green fill, gold text. Rechecking: amber outline.
+// Unverified: light outline, grey text (used only on the "Not listed yet" page).
+export default function CertBadge({ r, compact = false, certified, rechecking = false, body, checkedAt }) {
   const ok = certified ?? isCertified(r);
   const certBody = body ?? r?.certBody;
   const checked = formatCheckedDate(checkedAt ?? r?.certCheckedAt);
+
+  if (ok && rechecking) {
+    return (
+      <span className={`${styles.badge} ${styles.rechecking}`}>
+        <span className={styles.main}>Certification being rechecked · {certBody}</span>
+        {!compact && checked && <span className={styles.sub}>Last confirmed {checked}</span>}
+      </span>
+    );
+  }
 
   if (ok) {
     return (
@@ -24,8 +34,7 @@ export default function CertBadge({ r, compact = false, certified, body, checked
 
   return (
     <span className={`${styles.badge} ${styles.unverified}`}>
-      <span className={styles.main}>Halal · not yet verified</span>
-      {!compact && <span className={styles.sub}>Ask the restaurant before ordering</span>}
+      <span className={styles.main}>No certificate confirmed yet</span>
     </span>
   );
 }

@@ -1,5 +1,10 @@
 import { MetadataRoute } from 'next'
-import restaurants from '@/app/data/restaurants.json'
+import allRestaurants from '@/app/data/restaurants.json'
+import { publicRestaurants } from '@/lib/restaurants'
+
+// Only certified (HMS or HFSAA) listings generate pages.
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const restaurants: any[] = publicRestaurants(allRestaurants as any[])
 
 const BASE_URL = 'https://www.chicagohalalrestaurants.com'
 

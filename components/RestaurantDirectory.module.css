@@ -79,7 +79,7 @@
 }
 .heroDisclaimer {
   font-size: 0.74rem;
-  color: rgba(247, 243, 232, 0.45);
+  color: rgba(247, 243, 232, 0.72);
   margin: 0 auto 2.25rem;
   max-width: 42rem;
 }
@@ -302,6 +302,12 @@
 .emptyHint {
   color: var(--chd-mute);
   margin: 0 0 1.5rem;
+}
+.emptyHint a,
+.heroDisclaimer a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 .emptyReset {
   border: 1.5px solid var(--chd-forest);

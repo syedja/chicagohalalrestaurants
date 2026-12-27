@@ -3,7 +3,11 @@ import {
   STRIPE_FEATURED_URL, STRIPE_PREMIUM_URL, PRICE_FEATURED, PRICE_PREMIUM,
   FOUNDING_PARTNER_NOTE, linkOrMailto, mailtoContact, splitPrice,
 } from '@/lib/siteConfig'
-import { CERT_BODIES } from '@/lib/restaurants'
+import { CERT_BODIES, directoryStats } from '@/lib/restaurants'
+import allRestaurants from '../data/restaurants.json'
+
+// Counts come from the data and refresh daily.
+export const revalidate = 86400
 
 export const metadata = {
   title: 'List Your Restaurant | Chicago Halal Restaurants',
@@ -77,6 +81,7 @@ const faqs = [
 ]
 
 export default function Advertise() {
+  const stats = directoryStats(allRestaurants)
   return (
     <main style={{ maxWidth: '860px', margin: '0 auto', padding: '2rem 1rem 4rem', fontFamily: "'Inter', system-ui, sans-serif", color: '#1d221f' }}>
       <Link href="/" style={{ color: FOREST, textDecoration: 'none', fontSize: '0.9rem', fontWeight: 600 }}>← Back to Directory</Link>
@@ -94,20 +99,20 @@ export default function Advertise() {
           Get your restaurant found.
         </h1>
         <p style={{ fontSize: '1.05rem', color: '#555', maxWidth: '560px', margin: '0 auto 1rem', lineHeight: 1.6 }}>
-          Every halal restaurant in Chicagoland can be listed, and Zabihah-verified, for free.
-          Featured and Premium tiers get you more visibility, billed once a year. They never buy the badge.
+          Every restaurant certified by HMS or HFSAA can be listed for free.
+          Featured and Premium tiers get you more visibility, billed once a year. They never buy a place on the list.
         </p>
         <div style={{ display: 'inline-block', background: '#fef3c7', border: '1px solid #fde68a', borderRadius: '8px', padding: '0.5rem 1.25rem', fontSize: '0.88rem', color: '#92400e', fontWeight: 600 }}>
-          We aim to list only halal restaurants, and verify Zabihah certification with owners.
+          We list only restaurants with a current HMS or HFSAA Zabihah certificate, matched to the certifier&apos;s record.
         </div>
       </div>
 
       {/* Stats */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', marginBottom: '3rem', textAlign: 'center' }}>
         {[
-          { number: '280+', label: 'Halal Listings' },
-          { number: '13', label: 'Neighborhoods' },
-          { number: '14', label: 'Cuisine Categories' },
+          { number: String(stats.listed), label: 'Certified Listings' },
+          { number: String(stats.areas), label: 'Areas' },
+          { number: String(stats.cuisines), label: 'Cuisine Categories' },
         ].map((stat, i) => (
           <div key={i} style={{ background: '#fff', border: '1px solid #e6dfc9', borderRadius: '12px', padding: '1.25rem' }}>
             <div style={{ fontSize: '1.8rem', fontWeight: 800, color: FOREST }}>{stat.number}</div>
@@ -168,7 +173,7 @@ export default function Advertise() {
       <div style={{ background: '#fff', border: '1px solid #e6dfc9', borderRadius: '16px', padding: '1.75rem', marginBottom: '2rem' }}>
         <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '1.2rem', fontWeight: 600, color: '#111', margin: '0 0 1rem' }}>Accepted Halal Certifications</h2>
         <p style={{ color: '#555', fontSize: '0.9rem', margin: '0 0 1rem' }}>
-          We list restaurants certified by credible Islamic halal organizations, including:
+          We list restaurants certified by these Zabihah (hand-slaughter) certifiers:
         </p>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: '0.75rem' }}>
           {certifications.map((cert, i) => (

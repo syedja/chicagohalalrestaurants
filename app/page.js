@@ -1,13 +1,26 @@
 import restaurants from './data/restaurants.json'
 import RestaurantDirectory from '@/components/RestaurantDirectory'
+import { listingState, publicRestaurants, todayInChicago } from '@/lib/restaurants'
+
+// Rebuild once a day so a certificate whose valid-through date has passed
+// moves to "Certification being rechecked" without a code change.
+export const revalidate = 86400
+
+const listedCount = publicRestaurants(restaurants).length
 
 export const metadata = {
-  title: 'Chicago Halal Restaurants | Zabihah-certified and halal food in Chicagoland',
-  description: `Search ${restaurants.length} halal restaurants across Chicagoland by name, cuisine or area. Zabihah badges appear only after we confirm the certificate with the certifier.`,
+  title: 'Chicago Halal Restaurants | Zabihah-certified (HMS and HFSAA) restaurants in Chicagoland',
+  description: `${listedCount} Zabihah-certified halal restaurants across Chicagoland, each matched to the HMS or HFSAA certifier record with the date we checked.`,
   alternates: { canonical: 'https://www.chicagohalalrestaurants.com/' },
 }
 
 export default function Home() {
+  const today = todayInChicago()
+  const listed = publicRestaurants(restaurants, today).map((r) => ({
+    ...r,
+    listingState: listingState(r, today),
+  }))
+
   return (
     <>
       <a
@@ -17,7 +30,7 @@ export default function Home() {
         <strong>New:</strong> this week's deals at halal restaurants near you
         <span>See the deals →</span>
       </a>
-      <RestaurantDirectory restaurants={restaurants} />
+      <RestaurantDirectory restaurants={listed} />
     </>
   )
 }

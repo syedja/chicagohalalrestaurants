@@ -19,6 +19,14 @@ const FORMS = {
     detailsRequired: false,
     subject: 'Suggest a restaurant',
   },
+  certificate: {
+    title: 'Send a certificate',
+    intro: 'We list restaurants certified by HMS or HFSAA. Tell us which certifier and, if you have it, the certificate number. We match it to the certifier\'s own record, and listing is free.',
+    restaurantLabel: 'Restaurant name and address',
+    detailsLabel: 'Certifier (HMS or HFSAA) and certificate number',
+    detailsRequired: true,
+    subject: 'Certificate for listing',
+  },
   report: {
     title: 'Report a listing',
     intro: 'Spotted something wrong? Closed, wrong address, not halal, wrong certifier. Tell us and we will fix it.',
@@ -50,7 +58,7 @@ export default function FeedbackForms() {
 
   useEffect(() => {
     const onOpen = (e) => {
-      setKind(e.detail?.kind === 'report' ? 'report' : 'suggest');
+      setKind(FORMS[e.detail?.kind] ? e.detail.kind : 'suggest');
       setRestaurant(e.detail?.restaurant || '');
       setState('idle');
       dialogRef.current?.showModal();
@@ -85,7 +93,7 @@ export default function FeedbackForms() {
       const json = await res.json().catch(() => ({}));
       if (!res.ok || json.success === 'false' || json.success === false) throw new Error('send failed');
       setState('sent');
-      trackEvent(kind === 'report' ? 'report_listing_submit' : 'suggest_restaurant_submit', {
+      trackEvent(kind === 'report' ? 'report_listing_submit' : kind === 'certificate' ? 'certificate_submit' : 'suggest_restaurant_submit', {
         restaurant_name: fd.get('restaurant') || '',
       });
     } catch {

@@ -18,14 +18,20 @@ const WEIGHTS = {
   description: 5,
 };
 
+// "Listed" only means shown publicly on the site. Counts come from the API.
+function listedCopy(count, state) {
+  return {
+    pass: state === 'rechecking'
+      ? 'Listed on the site, with the certificate date passed and being rechecked'
+      : `Listed among our ${count != null ? `${count} ` : ''}Zabihah-certified Chicago halal restaurants`,
+    fail: 'Not listed yet. We list only restaurants with a current HMS or HFSAA certificate',
+  };
+}
+
 const CHECK_COPY = {
-  listed: {
-    pass: 'Listed in our directory of 280+ Chicago halal restaurants',
-    fail: "Not in our directory — you're invisible to halal food seekers",
-  },
   verified: {
     pass: 'Zabihah certificate confirmed with the certifier',
-    warn: 'Zabihah not yet verified. Send us your HFSAA, HMS or IFANCA certificate, it is free',
+    warn: 'Zabihah certificate not confirmed yet. Send us your HMS or HFSAA certificate, it is free',
   },
   phone: {
     pass: 'Phone number listed',
@@ -71,8 +77,8 @@ function ScoreRing({ score }) {
   );
 }
 
-function CheckItem({ type, passes, isWarn }) {
-  const copy = CHECK_COPY[type];
+function CheckItem({ type, passes, isWarn, copyOverride }) {
+  const copy = copyOverride || CHECK_COPY[type];
   const text = passes ? copy.pass : (isWarn ? copy.warn : copy.fail);
   const cls = passes ? styles.checkPass : isWarn ? styles.checkWarn : styles.checkFail;
   const icon = passes ? '✓' : isWarn ? '!' : '✕';
@@ -187,6 +193,7 @@ function PricingTiers({ needsFeatured, needsPremium, heading, ctaHref, ctaLabel 
 
 function ReportCard({ data, onReset }) {
   const { restaurant, checks, score, alternatives } = data;
+  const isListed = Boolean(checks.listed);
   const needsFeatured = !checks.verified || !checks.phone || !checks.hours;
   const needsPremium = !checks.photo || !checks.description;
 
@@ -230,11 +237,14 @@ function ReportCard({ data, onReset }) {
             type={key}
             passes={val}
             isWarn={!val && key === 'verified'}
+            copyOverride={key === 'listed' ? listedCopy(data.listedCount, data.listingState) : undefined}
           />
         ))}
       </ul>
 
-      {(needsFeatured || needsPremium) && (
+      {!isListed && <CertificateBox name={restaurant.name} />}
+
+      {isListed && (needsFeatured || needsPremium) && (
         <PricingTiers
           needsFeatured={needsFeatured}
           needsPremium={needsPremium}
@@ -267,7 +277,25 @@ function ReportCard({ data, onReset }) {
   );
 }
 
-function NotFoundCard({ query }) {
+// Paying never gets a restaurant listed, so unlisted places see the free
+// certificate route instead of paid tiers.
+function CertificateBox({ name }) {
+  return (
+    <div className={styles.upsellBox}>
+      <p className={styles.upsellHeading}>Get listed for free</p>
+      <p className={styles.restaurantMeta}>
+        We list every restaurant with a current HMS or HFSAA Zabihah certificate, at no cost. Send us the certificate and we match it to the certifier&apos;s record.
+      </p>
+      <a
+        href="/not-listed-yet"
+        className={styles.ctaBtn}
+        onClick={() => track('grade_certificate_cta', { restaurant_name: name || '' })}
+      >Send my certificate →</a>
+    </div>
+  );
+}
+
+function NotFoundCard({ query, listedCount }) {
   return (
     <div className={styles.resultCard}>
       <div className={styles.reportHeader}>
@@ -277,7 +305,7 @@ function NotFoundCard({ query }) {
         "{query}" not found
       </h2>
       <p className={styles.restaurantMeta} style={{ marginBottom: '1rem' }}>
-        We searched our directory of 280+ Chicago halal restaurants and couldn't find a match.
+        We couldn&apos;t find a match. Our directory lists {listedCount ?? 'only'} Zabihah-certified Chicago halal restaurants, each with a current HMS or HFSAA certificate.
       </p>
       <ul className={styles.checkList}>
         <li className={`${styles.checkItem} ${styles.checkFail}`}>
@@ -290,13 +318,7 @@ function NotFoundCard({ query }) {
         </li>
       </ul>
 
-      <PricingTiers
-        needsFeatured
-        needsPremium
-        heading="Get listed and start getting found"
-        ctaHref={query ? claimHref(query) : '/advertise'}
-        ctaLabel="Get my restaurant listed →"
-      />
+      <CertificateBox name={query} />
     </div>
   );
 }
@@ -370,7 +392,7 @@ export default function VisibilityReportClient({ initialQuery }) {
       {result && !loading && (
         result.found
           ? <ReportCard data={result} onReset={handleReset} />
-          : <NotFoundCard query={result.query} />
+          : <NotFoundCard query={result.query} listedCount={result.listedCount} />
       )}
 
       {!result && !loading && (

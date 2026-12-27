@@ -1,9 +1,20 @@
-import { notFound } from 'next/navigation'
+import { notFound, permanentRedirect } from 'next/navigation'
 import { restaurantPageSchema } from '@/app/lib/schema'
-import restaurants from '../../data/restaurants.json'
+import allRestaurants from '../../data/restaurants.json'
 import content from '../../data/content.json'
 import Link from 'next/link'
 import { claimHref } from '@/lib/siteConfig'
+import CertBadge from '@/components/CertBadge'
+import { formatMeats, listingState, publicRestaurants, todayInChicago } from '@/lib/restaurants'
+import { cuisineRedirectPath } from '@/lib/areas'
+
+// Only certified (HMS or HFSAA) listings appear. Rebuilt daily so expiry dates
+// apply: the list and the "being rechecked" note use today's Chicago date at
+// render time, not the date the server started.
+export const revalidate = 86400
+
+// Every cuisine the data has ever named, so old cuisine pages can redirect.
+const KNOWN_CUISINES = [...new Set(allRestaurants.map(r => r.cuisine))]
 
 const metaMap = {
   'pakistani|devon-ave':       { title: 'Best Halal Pakistani Restaurants on Devon Ave, Chicago', desc: "Discover the top halal Pakistani restaurants on Devon Ave — karahi, nihari, biryani, and fresh naan from Chicago's most authentic desi food street." },
@@ -139,7 +150,8 @@ const metaMap = {
 }
 
 export async function generateStaticParams() {
-  const reservedRoutes = ['blog', 'neighborhood', 'advertise', 'grade', 'about', 'api', 'claim']
+  const reservedRoutes = ['blog', 'neighborhood', 'advertise', 'grade', 'about', 'api', 'claim', 'data', 'not-listed-yet', 'how-we-verify']
+  const restaurants = publicRestaurants(allRestaurants)
   const combinations = []
   const cuisines = [...new Set(restaurants.map(r => r.cuisine))]
   cuisines.forEach(c => {
@@ -177,7 +189,7 @@ export async function generateMetadata({ params }) {
   const n = neighborhood.replace(/-/g, ' ').replace(/\b\w/g, x => x.toUpperCase())
   return {
     title: `Best Halal ${c} Restaurants in ${n}, Chicago`,
-    description: `Find the top halal ${c} restaurants in ${n}, Chicago. Halal options with ratings and addresses.`,
+    description: `Zabihah-certified halal ${c} restaurants in ${n}, Chicago area, each matched to the HMS or HFSAA record.`,
     alternates: { canonical: canonicalUrl },
     openGraph: { url: canonicalUrl },
   }
@@ -186,16 +198,25 @@ export async function generateMetadata({ params }) {
 export default async function Page({ params }) {
   const { cuisine, neighborhood } = await params
 
-  const reservedRoutes = ['blog', 'neighborhood', 'advertise', 'grade', 'about', 'api', 'claim']
+  const reservedRoutes = ['blog', 'neighborhood', 'advertise', 'grade', 'about', 'api', 'claim', 'data', 'not-listed-yet', 'how-we-verify']
   if (reservedRoutes.includes(cuisine)) {
     notFound()
   }
 
   const c = cuisine.replace(/-/g, ' ').replace(/\b\w/g, x => x.toUpperCase())
  const n = neighborhood.replace(/-/g, ' ').replace(/\b\w/g, x => x.toUpperCase())
+  const today = todayInChicago()
+  const restaurants = publicRestaurants(allRestaurants, today)
   const pageRestaurants = neighborhood === "chicago"
     ? restaurants.filter(r => r.cuisine === cuisine)
     : restaurants.filter(r => r.cuisine === cuisine && r.neighborhood === neighborhood)
+
+  if (pageRestaurants.length === 0) {
+    // A page that lost its last listing sends visitors to the closest live page.
+    const to = cuisineRedirectPath(cuisine, neighborhood, restaurants, KNOWN_CUISINES)
+    if (to) permanentRedirect(to)
+    notFound()
+  }
 
   const intro = content[`${cuisine}|${neighborhood}`] || ''
 
@@ -231,11 +252,11 @@ export default async function Page({ params }) {
               padding: '1.25rem', boxShadow: '0 1px 3px rgba(0,0,0,0.04)'
             }}>
               <h2 style={{ margin: '0 0 0.35rem', fontSize: '1.1rem', fontWeight: '700', color: '#111' }}>{r.name}</h2>
-              <p style={{ margin: '0 0 0.25rem', color: '#555', fontSize: '0.9rem' }}>📍 {r.address}</p>
-              <p style={{ margin: '0 0 0.5rem', color: '#f59e0b', fontWeight: '600', fontSize: '0.9rem' }}>★ {r.rating} / 5</p>
-              <p style={{ margin: 0, fontSize: '0.82rem', color: '#888' }}>
-                {r.zabihah_confirmed ? '✅ Zabihah Halal Certified' : r.certified_halal ? '✅ Halal' : ''} {r.family_friendly ? '· 👨‍👩‍👧 Family Friendly' : ''} {r.delivery_available ? '· 🚗 Delivery Available' : ''}
-              </p>
+              <p style={{ margin: '0 0 0.4rem', color: '#555', fontSize: '0.9rem' }}>📍 {r.address}</p>
+              <CertBadge r={r} rechecking={listingState(r, today) === 'rechecking'} />
+              {formatMeats(r.certMeats) && (
+                <p style={{ margin: '0.35rem 0 0', color: '#555', fontSize: '0.8rem' }}>Certified meats: {formatMeats(r.certMeats)}</p>
+              )}
               <a href={claimHref(r.name)} style={{ display: 'inline-block', marginTop: '0.5rem', fontSize: '0.75rem', color: '#888', textDecoration: 'none' }}>Own this place? Claim or fix it</a>
             </div>
           ))}

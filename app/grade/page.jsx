@@ -1,5 +1,7 @@
 import VisibilityReportClient from './VisibilityReportClient';
 import aiVisibility from '../data/ai-visibility.json';
+import allRestaurants from '../data/restaurants.json';
+import { directoryStats } from '@/lib/restaurants';
 
 // The AI part only shows once a real batch of AI answers exists.
 const HAS_AI = (aiVisibility.questions || []).length > 0;
@@ -18,6 +20,7 @@ export default async function VisibilityReportPage({ searchParams }) {
   const params = await searchParams;
   const q = Array.isArray(params?.q) ? params.q[0] : params?.q;
   const initialQuery = (q || '').trim().slice(0, 120);
+  const stats = directoryStats(allRestaurants);
 
   return (
     <main style={{ paddingTop: '2rem' }}>
@@ -77,8 +80,8 @@ export default async function VisibilityReportPage({ searchParams }) {
         borderTop: '1px solid #f3f4f6',
       }}>
         {[
-          { num: '280+', label: 'Restaurants listed' },
-          { num: '13', label: 'Chicago neighborhoods' },
+          { num: String(stats.listed), label: 'Certified restaurants listed' },
+          { num: String(stats.areas), label: 'Chicagoland areas' },
           { num: 'Free', label: 'Visibility report' },
         ].map(({ num, label }) => (
           <div key={label} style={{ textAlign: 'center' }}>
