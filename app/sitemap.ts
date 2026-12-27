@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next'
 import allRestaurants from '@/app/data/restaurants.json'
 import { publicRestaurants } from '@/lib/restaurants'
+import { verifyIndex } from '@/lib/verify'
 
 // Only certified (HMS or HFSAA) listings generate pages.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -48,6 +49,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: 'monthly',
       priority: 0.6,
+    },
+    {
+      url: `${BASE_URL}/ramadan`,
+      lastModified,
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/badge-kit`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.5,
+    },
+    {
+      url: `${BASE_URL}/renew`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.4,
     },
     {
       url: `${BASE_URL}/blog`,
@@ -130,8 +149,18 @@ const uniqueCombos = [...new Map(
     priority: 0.9,
   }))
 
+  // /verify/[slug] — one certificate check page per listed restaurant
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const verifyRoutes: MetadataRoute.Sitemap = [...verifyIndex(allRestaurants as any[]).keys()].map((slug) => ({
+    url: `${BASE_URL}/verify/${slug}`,
+    lastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.5,
+  }))
+
   const allRoutes = [
     ...staticRoutes,
+    ...verifyRoutes,
     ...blogRoutes,
     ...neighborhoodRoutes,
     ...cuisineNeighborhoodRoutes,

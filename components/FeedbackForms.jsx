@@ -27,6 +27,14 @@ const FORMS = {
     detailsRequired: true,
     subject: 'Certificate for listing',
   },
+  renewal: {
+    title: 'Send your new certificate',
+    intro: 'Got your 2027 certificate from HMS or HFSAA? Tell us the new certificate number and valid-through date. We match it to the certifier\'s own record and restore your badge. This is free.',
+    restaurantLabel: 'Restaurant name and address',
+    detailsLabel: 'Certifier, certificate number and new valid-through date',
+    detailsRequired: true,
+    subject: 'Certificate renewal',
+  },
   report: {
     title: 'Report a listing',
     intro: 'Spotted something wrong? Closed, wrong address, not halal, wrong certifier. Tell us and we will fix it.',
@@ -93,7 +101,7 @@ export default function FeedbackForms() {
       const json = await res.json().catch(() => ({}));
       if (!res.ok || json.success === 'false' || json.success === false) throw new Error('send failed');
       setState('sent');
-      trackEvent(kind === 'report' ? 'report_listing_submit' : kind === 'certificate' ? 'certificate_submit' : 'suggest_restaurant_submit', {
+      trackEvent(kind === 'report' ? 'report_listing_submit' : kind === 'certificate' ? 'certificate_submit' : kind === 'renewal' ? 'renewal_submit' : 'suggest_restaurant_submit', {
         restaurant_name: fd.get('restaurant') || '',
       });
     } catch {

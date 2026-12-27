@@ -150,7 +150,7 @@ const metaMap = {
 }
 
 export async function generateStaticParams() {
-  const reservedRoutes = ['blog', 'neighborhood', 'advertise', 'grade', 'about', 'api', 'claim', 'data', 'not-listed-yet', 'how-we-verify']
+  const reservedRoutes = ['blog', 'neighborhood', 'advertise', 'grade', 'about', 'api', 'claim', 'data', 'not-listed-yet', 'how-we-verify', 'verify', 'badge-kit', 'renew', 'ramadan']
   const restaurants = publicRestaurants(allRestaurants)
   const combinations = []
   const cuisines = [...new Set(restaurants.map(r => r.cuisine))]
@@ -198,7 +198,7 @@ export async function generateMetadata({ params }) {
 export default async function Page({ params }) {
   const { cuisine, neighborhood } = await params
 
-  const reservedRoutes = ['blog', 'neighborhood', 'advertise', 'grade', 'about', 'api', 'claim', 'data', 'not-listed-yet', 'how-we-verify']
+  const reservedRoutes = ['blog', 'neighborhood', 'advertise', 'grade', 'about', 'api', 'claim', 'data', 'not-listed-yet', 'how-we-verify', 'verify', 'badge-kit', 'renew', 'ramadan']
   if (reservedRoutes.includes(cuisine)) {
     notFound()
   }

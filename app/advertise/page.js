@@ -2,8 +2,9 @@ import Link from 'next/link'
 import {
   STRIPE_FEATURED_URL, STRIPE_PREMIUM_URL, PRICE_FEATURED, PRICE_PREMIUM,
   FOUNDING_PARTNER_NOTE, linkOrMailto, mailtoContact, splitPrice,
+  RAMADAN, STRIPE_RAMADAN_URL, POSTING_MONTH,
 } from '@/lib/siteConfig'
-import { CERT_BODIES, directoryStats } from '@/lib/restaurants'
+import { CERT_BODIES, directoryStats, formatCheckedDate } from '@/lib/restaurants'
 import allRestaurants from '../data/restaurants.json'
 
 // Counts come from the data and refresh daily.
@@ -168,6 +169,65 @@ export default function Advertise() {
         Prefer to pay by Zelle instead of card?{' '}
         <a href="https://wa.me/16302104365" style={{ color: FOREST, fontWeight: 600 }}>Message us on WhatsApp</a> and we'll set you up directly.
       </p>
+
+      {/* Free badge kit */}
+      <div style={{ background: '#fff', border: '1px solid #e6dfc9', borderRadius: '16px', padding: '1.75rem', marginBottom: '2rem' }}>
+        <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '1.2rem', fontWeight: 600, color: '#111', margin: '0 0 0.5rem' }}>Free for every listed restaurant: the certified badge kit</h2>
+        <p style={{ color: '#555', fontSize: '0.9rem', margin: '0 0 0.75rem', lineHeight: 1.6 }}>
+          Your own certificate check page, a website badge that updates itself, and a window sticker with a QR code.
+          Diners can check your certificate in one tap. Renewing? Send us your new certificate and we restore your badge.
+        </p>
+        <Link href="/badge-kit" style={{ color: FOREST, fontWeight: 700, fontSize: '0.92rem' }}>Get your free badge kit →</Link>
+      </div>
+
+      {/* Seasonal and marketing offers */}
+      <h2 id="ramadan" style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '1.4rem', fontWeight: 600, color: '#111', margin: '0 0 0.5rem', textAlign: 'center' }}>
+        Ramadan {RAMADAN.year} offers
+      </h2>
+      <p style={{ textAlign: 'center', color: '#555', fontSize: '0.92rem', margin: '0 auto 1.25rem', maxWidth: '600px', lineHeight: 1.6 }}>
+        Ramadan is expected to begin around {formatCheckedDate(RAMADAN.expectedStart)}, depending on moon sighting.
+        Both offers are optional and never change your badge, your listing, or your place in the directory.
+      </p>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1.25rem', marginBottom: '3rem' }}>
+        <div style={{ background: '#fff', border: `2px solid ${GOLD}`, borderRadius: '16px', padding: '1.75rem 1.5rem' }}>
+          <h3 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '1.15rem', fontWeight: 600, color: FOREST, margin: '0 0 0.4rem' }}>Ramadan sponsor</h3>
+          <div style={{ marginBottom: '0.9rem' }}>
+            <span style={{ fontSize: '2rem', fontWeight: 800, color: '#111' }}>{RAMADAN.price}</span>
+            <span style={{ color: '#888', fontSize: '0.85rem' }}> for the month · {RAMADAN.slots} spots</span>
+          </div>
+          <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 1.25rem', lineHeight: 1.8, fontSize: '0.86rem', color: '#333' }}>
+            <li><span style={{ color: GOLD }}>✓</span> Your name in the labeled Sponsored box at the top of our <Link href="/ramadan" style={{ color: FOREST }}>Ramadan guide</Link></li>
+            <li><span style={{ color: GOLD }}>✓</span> A pinned deal on our deals page for the month</li>
+            {RAMADAN.newsletterIncluded && <li><span style={{ color: GOLD }}>✓</span> A mention in our Ramadan newsletter</li>}
+            <li><span style={{ color: GOLD }}>✓</span> Open only to certified restaurants listed in the directory</li>
+          </ul>
+          <a href={linkOrMailto(STRIPE_RAMADAN_URL, `Ramadan ${RAMADAN.year} sponsor`)} data-track="ramadan_sponsor_click" {...(STRIPE_RAMADAN_URL ? { target: '_blank', rel: 'noopener noreferrer' } : {})} style={{
+            display: 'block', textAlign: 'center', background: FOREST, color: '#fff', padding: '0.75rem',
+            borderRadius: '8px', textDecoration: 'none', fontWeight: 700, fontSize: '0.92rem',
+          }}>
+            Reserve a sponsor spot
+          </a>
+        </div>
+        <div style={{ background: '#fff', border: `2px solid ${GOLD}`, borderRadius: '16px', padding: '1.75rem 1.5rem' }}>
+          <h3 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: '1.15rem', fontWeight: 600, color: FOREST, margin: '0 0 0.4rem' }}>Ramadan &amp; Eid posting month</h3>
+          <div style={{ marginBottom: '0.9rem' }}>
+            <span style={{ fontSize: '2rem', fontWeight: 800, color: '#111' }}>{POSTING_MONTH.price}</span>
+            <span style={{ color: '#888', fontSize: '0.85rem' }}> for the month</span>
+          </div>
+          <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 1.25rem', lineHeight: 1.8, fontSize: '0.86rem', color: '#333' }}>
+            <li><span style={{ color: GOLD }}>✓</span> {POSTING_MONTH.posts} posts with branded graphics for Instagram, Facebook and WhatsApp</li>
+            <li><span style={{ color: GOLD }}>✓</span> Iftar, Jummah, Eid and catering campaigns using your own dishes</li>
+            <li><span style={{ color: GOLD }}>✓</span> You approve every post before it goes out</li>
+            <li><span style={{ color: GOLD }}>✓</span> Done for you by <a href={POSTING_MONTH.providerUrl} target="_blank" rel="noopener noreferrer" style={{ color: FOREST }}>{POSTING_MONTH.provider}</a>, our sister agency</li>
+          </ul>
+          <a href={mailtoContact(`Ramadan posting month (${POSTING_MONTH.provider})`)} data-track="posting_month_click" style={{
+            display: 'block', textAlign: 'center', background: FOREST, color: '#fff', padding: '0.75rem',
+            borderRadius: '8px', textDecoration: 'none', fontWeight: 700, fontSize: '0.92rem',
+          }}>
+            Ask about the posting month
+          </a>
+        </div>
+      </div>
 
       {/* Accepted Certifications */}
       <div style={{ background: '#fff', border: '1px solid #e6dfc9', borderRadius: '16px', padding: '1.75rem', marginBottom: '2rem' }}>
