@@ -6,7 +6,8 @@
 //   import { restaurantPageSchema, blogPostSchema, homepageSchema } from '@/app/lib/schema'
 // ============================================================
 
-const SITE_URL  = 'https://chicagohalalrestaurants.com'
+// Use the www host: the bare domain 308-redirects here, and canonicals use it.
+const SITE_URL  = 'https://www.chicagohalalrestaurants.com'
 const SITE_NAME = 'Chicago Halal Restaurants'
 const LOGO_URL  = `${SITE_URL}/logo.png`
 
@@ -74,7 +75,7 @@ export function restaurantPageSchema({ cuisine, neighborhood, restaurants }) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home',                              item: SITE_URL },
-      { '@type': 'ListItem', position: 2, name: `${cuisineLabel} Restaurants`,       item: `${SITE_URL}/${cuisine}` },
+      { '@type': 'ListItem', position: 2, name: `${cuisineLabel} Restaurants`,       item: `${SITE_URL}/${cuisine}/chicago` },
       { '@type': 'ListItem', position: 3, name: `${cuisineLabel} in ${neighborLabel}`, item: pageUrl },
     ],
   }
@@ -174,13 +175,8 @@ export function homepageSchema({ totalRestaurants }) {
       name: SITE_NAME,
       url: SITE_URL,
       description:
-        'Find halal restaurants across Chicago and suburbs. Browse by cuisine or neighborhood.',
+        'Zabihah-certified halal restaurants across Chicago and suburbs, each matched to a current HMS or HFSAA certificate.',
       publisher,
-      potentialAction: {
-        '@type': 'SearchAction',
-        target: { '@type': 'EntryPoint', urlTemplate: `${SITE_URL}/search?q={search_term_string}` },
-        'query-input': 'required name=search_term_string',
-      },
     },
     {
       '@context': 'https://schema.org',

@@ -4,6 +4,7 @@ import Link from 'next/link'
 export const metadata = {
   title: 'Halal Restaurants on Devon Avenue, Chicago: The Complete Guide',
   description: 'A guide to halal restaurants on Devon Avenue, Chicago — Pakistani, Indian, Middle Eastern, and Nepali spots along the city\'s historic South Asian food corridor. Biryani, nihari, karahi, kebabs, and sweets.',
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/blog/halal-restaurants-devon-avenue-chicago' },
 }
 
 const faqs = [

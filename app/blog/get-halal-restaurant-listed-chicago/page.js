@@ -10,6 +10,7 @@ export const revalidate = 86400
 export const metadata = {
   title: 'How to Get Your Halal Restaurant Found Online in Chicago',
   description: 'A practical guide for halal restaurant owners in Chicago on how to improve online visibility, attract more customers, and get listed on halal directories. Includes tips on Google, Yelp, and verified halal listings.',
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/blog/get-halal-restaurant-listed-chicago' },
 }
 
 const faqs = [

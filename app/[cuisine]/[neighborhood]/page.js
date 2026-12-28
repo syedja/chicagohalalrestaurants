@@ -175,23 +175,28 @@ export async function generateMetadata({ params }) {
   const key = `${cuisine}|${neighborhood}`
   const meta = metaMap[key]
   const canonicalUrl = `https://www.chicagohalalrestaurants.com/${cuisine}/${neighborhood}`
+  // A page-level openGraph replaces the layout's, so repeat the share image.
+  const ogImages = [{ url: 'https://www.chicagohalalrestaurants.com/og-image.png', width: 1200, height: 630, alt: 'Chicago Halal Restaurants' }]
 
   if (meta) {
     return {
       title: meta.title,
       description: meta.desc,
       alternates: { canonical: canonicalUrl },
-      openGraph: { url: canonicalUrl },
+      openGraph: { url: canonicalUrl, images: ogImages },
     }
   }
 
   const c = cuisine.replace(/-/g, ' ').replace(/\b\w/g, x => x.toUpperCase())
   const n = neighborhood.replace(/-/g, ' ').replace(/\b\w/g, x => x.toUpperCase())
+  // Avoid "in Chicago, Chicago" on the city-wide pages.
+  const place = neighborhood === 'chicago' ? 'Chicago, IL' : `${n}, Chicago`
+  const area = neighborhood === 'chicago' ? 'Chicago and suburbs' : `${n}, Chicago area`
   return {
-    title: `Best Halal ${c} Restaurants in ${n}, Chicago`,
-    description: `Zabihah-certified halal ${c} restaurants in ${n}, Chicago area, each matched to the HMS or HFSAA record.`,
+    title: `Best Halal ${c} Restaurants in ${place}`,
+    description: `Zabihah-certified halal ${c} restaurants in ${area}, each matched to the HMS or HFSAA record.`,
     alternates: { canonical: canonicalUrl },
-    openGraph: { url: canonicalUrl },
+    openGraph: { url: canonicalUrl, images: ogImages },
   }
 }
 
@@ -233,7 +238,7 @@ export default async function Page({ params }) {
       <Link href="/" style={{ color: '#16a34a', textDecoration: 'none', fontSize: '0.9rem' }}>← Back to Home</Link>
 
       <h1 style={{ fontSize: '2rem', fontWeight: '800', color: '#111', margin: '1rem 0 0.5rem' }}>
-        Best Halal {c} Restaurants in {n}, Chicago
+        Best Halal {c} Restaurants in {neighborhood === 'chicago' ? 'Chicago' : `${n}, Chicago`}
       </h1>
 
       {intro && (

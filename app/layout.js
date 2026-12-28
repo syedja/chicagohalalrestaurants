@@ -11,10 +11,9 @@ export const metadata = {
   metadataBase: new URL('https://www.chicagohalalrestaurants.com'),
   title: 'Chicago Halal Restaurants | Zabihah-certified and halal food in Chicagoland',
   description: 'Find halal restaurants across Chicago and the suburbs. Zabihah badges appear only after we confirm the certificate with the certifier.',
+  // No title, description or url here: each page's own title and address
+  // must show when it is shared, not the homepage's.
   openGraph: {
-    title: 'Chicago Halal Restaurants | Zabihah-certified and halal food in Chicagoland',
-    description: 'Find halal restaurants across Chicago and suburbs.',
-    url: 'https://www.chicagohalalrestaurants.com',
     siteName: 'Chicago Halal Restaurants',
     images: [{ url: 'https://www.chicagohalalrestaurants.com/og-image.png', width: 1200, height: 630, alt: 'Chicago Halal Restaurants' }],
     locale: 'en_US',
@@ -22,8 +21,6 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Chicago Halal Restaurants',
-    description: 'Find halal restaurants across Chicago and suburbs.',
     images: ['https://www.chicagohalalrestaurants.com/og-image.png'],
   },
   icons: {

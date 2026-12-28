@@ -12,6 +12,7 @@ export const revalidate = 86400
 export const metadata = {
   title: 'List Your Restaurant | Chicago Halal Restaurants',
   description: 'Free listing and free Zabihah verification for every halal restaurant in Chicagoland. Featured and Premium tiers buy visibility, never the badge.',
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/advertise' },
 }
 
 const FOREST = '#14352a';

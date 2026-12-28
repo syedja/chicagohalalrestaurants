@@ -1,5 +1,6 @@
 import restaurants from './data/restaurants.json'
 import RestaurantDirectory from '@/components/RestaurantDirectory'
+import { homepageSchema } from '@/app/lib/schema'
 import { listingState, publicRestaurants, todayInChicago } from '@/lib/restaurants'
 
 // Rebuild once a day so a certificate whose valid-through date has passed
@@ -20,9 +21,14 @@ export default function Home() {
     ...r,
     listingState: listingState(r, today),
   }))
+  const schemas = homepageSchema({ totalRestaurants: listed.length })
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }}
+      />
       <a
         className="deals-banner"
         href="https://deals.chicagohalalrestaurants.com/?utm_source=chicagohalalrestaurants&utm_medium=home_banner&utm_campaign=deals"
