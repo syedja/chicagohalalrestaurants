@@ -4643,7 +4643,7 @@
     "family_friendly": true,
     "delivery_available": true,
     "certStatus": "certified",
-    "listingStatus": "listed",
+    "listingStatus": "rechecking",
     "certBody": "HMS",
     "certNumber": "HMS #257",
     "certValidThrough": "2026-12-31",
@@ -4661,8 +4661,13 @@
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #257, valid through 2026-12-31"
+      },
+      {
+        "date": "2026-12-28",
+        "note": "Rechecking: no longer on the HMS certified list; HMS page for HMS #257 shows status Closed"
       }
-    ]
+    ],
+    "reviewNote": "Missing from the HMS certified list on Dec 28, 2026; HMS detail page shows Certification Status: Closed. Confirm with HMS before removing."
   },
   {
     "name": "BBQLand Restaurant",
