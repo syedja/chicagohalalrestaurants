@@ -5,8 +5,11 @@ import {
 
 export const metadata = {
   title: 'Claim Your Restaurant Listing | Chicago Halal Restaurants',
-  description: 'Own a halal restaurant in Chicagoland? Claim your free listing on Chicago Halal Restaurants or correct your details. We check every claim before changing a listing.',
+  description: 'Own a halal restaurant in Chicagoland? Claim your free listing or correct your details. We check every claim before changing a listing.',
   alternates: { canonical: 'https://www.chicagohalalrestaurants.com/claim' },
+  // A form page with one copy per restaurant (?restaurant=...). Keep it out of
+  // search results; links on it are still followed.
+  robots: { index: false, follow: true },
 }
 
 const FOREST = '#14352a'

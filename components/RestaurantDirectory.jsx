@@ -80,7 +80,7 @@ function mapsUrl(address) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
 }
 
-export default function RestaurantDirectory({ restaurants = [] }) {
+export default function RestaurantDirectory({ restaurants = [], areas = [] }) {
   const [query, setQuery] = useState('');
   const [cuisineFilter, setCuisineFilter] = useState('All');
   const [certFilter, setCertFilter] = useState('All');
@@ -333,6 +333,20 @@ export default function RestaurantDirectory({ restaurants = [] }) {
           ))
         )}
       </main>
+
+      {/* ============ BROWSE BY AREA ============ */}
+      {areas.length > 0 && (
+        <nav className={styles.badgeKey} aria-label="Browse by area">
+          <div className={styles.badgeKeyInner}>
+            <strong>Browse by area:</strong>
+            {areas.map((a) => (
+              <a key={a.slug} href={`/neighborhood/${a.slug}`}>
+                {a.label} ({a.count})
+              </a>
+            ))}
+          </div>
+        </nav>
+      )}
 
       {/* ============ FOOTER ============ */}
       <footer className={styles.foot}>
