@@ -22,7 +22,9 @@ const WEIGHTS = {
 function listedCopy(count, state) {
   return {
     pass: state === 'rechecking'
-      ? 'Listed on the site, with the certificate date passed and being rechecked'
+      ? 'Listed on the site, with the certification being rechecked'
+      : state === 'renewal_pending'
+      ? 'Listed on the site, with the certificate renewal pending'
       : `Listed among our ${count != null ? `${count} ` : ''}Zabihah-certified Chicago halal restaurants`,
     fail: 'Not listed yet. We list only restaurants with a current HMS or HFSAA certificate',
   };

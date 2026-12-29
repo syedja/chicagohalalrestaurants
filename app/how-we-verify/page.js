@@ -79,11 +79,19 @@ export default function HowWeVerify() {
             </p>
           </div>
           <div className={styles.badgeRow}>
+            <CertBadge certified renewalPending body="HMS" compact />
+            <p>
+              <strong>Renewal pending.</strong> The certificate&apos;s end date has passed and the certifier hasn&apos;t
+              posted the renewal yet. HMS renews certificates every January, so this is common early in the year. We
+              don&apos;t call these restaurants certified until the renewal shows on the certifier list.
+            </p>
+          </div>
+          <div className={styles.badgeRow}>
             <CertBadge certified rechecking body="HMS" compact />
             <p>
-              <strong>Certification being rechecked.</strong> The certificate&apos;s valid-through date has passed or
-              the restaurant dropped off the certifier list. It stays visible with this note while we check, and is
-              removed only after a person reviews it.
+              <strong>Certification being rechecked.</strong> The restaurant dropped off the certifier list or is
+              marked closed there. It stays visible with this note while we check, and is removed only after a person
+              reviews it.
             </p>
           </div>
           <p>

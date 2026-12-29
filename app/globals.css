@@ -51,3 +51,15 @@
 .deals-banner span { text-decoration: underline; text-underline-offset: 3px; margin-left: 6px; white-space: nowrap; }
 .deals-banner:hover span { color: #f5d76e; }
 @media (max-width: 480px) { .deals-banner { font-size: 13.5px; padding: 10px 0.75rem; } }
+
+/* HMS renewal notice (shown around Jan 1 while certificates renew) */
+.renewal-notice {
+  margin: 0;
+  background: #FFF8E6;
+  color: #6B4A00;
+  border-bottom: 1px solid #C99A2E;
+  font: 500 14px/1.4 Inter, system-ui, sans-serif;
+  padding: 10px 1rem;
+  text-align: center;
+}
+.renewal-notice a { color: #6B4A00; text-decoration: underline; text-underline-offset: 3px; margin-left: 4px; }

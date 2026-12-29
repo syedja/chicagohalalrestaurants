@@ -1,9 +1,10 @@
 import restaurants from './data/restaurants.json'
 import RestaurantDirectory from '@/components/RestaurantDirectory'
+import RenewalNotice from '@/components/RenewalNotice'
 import { listingState, publicRestaurants, todayInChicago } from '@/lib/restaurants'
 
 // Rebuild once a day so a certificate whose valid-through date has passed
-// moves to "Certification being rechecked" without a code change.
+// moves to "Renewal pending" without a code change.
 export const revalidate = 86400
 
 const listedCount = publicRestaurants(restaurants).length
@@ -30,6 +31,7 @@ export default function Home() {
         <strong>New:</strong> this week's deals at halal restaurants near you
         <span>See the deals →</span>
       </a>
+      <RenewalNotice />
       <RestaurantDirectory restaurants={listed} />
     </>
   )

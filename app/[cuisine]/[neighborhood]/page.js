@@ -253,7 +253,7 @@ export default async function Page({ params }) {
             }}>
               <h2 style={{ margin: '0 0 0.35rem', fontSize: '1.1rem', fontWeight: '700', color: '#111' }}>{r.name}</h2>
               <p style={{ margin: '0 0 0.4rem', color: '#555', fontSize: '0.9rem' }}>📍 {r.address}</p>
-              <CertBadge r={r} rechecking={listingState(r, today) === 'rechecking'} />
+              <CertBadge r={r} rechecking={listingState(r, today) === 'rechecking'} renewalPending={listingState(r, today) === 'renewal_pending'} />
               {formatMeats(r.certMeats) && (
                 <p style={{ margin: '0.35rem 0 0', color: '#555', fontSize: '0.8rem' }}>Certified meats: {formatMeats(r.certMeats)}</p>
               )}
