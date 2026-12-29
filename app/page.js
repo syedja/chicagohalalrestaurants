@@ -11,7 +11,7 @@ const listedCount = publicRestaurants(restaurants).length
 
 export const metadata = {
   title: 'Chicago Halal Restaurants | Zabihah-certified (HMS and HFSAA) restaurants in Chicagoland',
-  description: `${listedCount} Zabihah-certified halal restaurants across Chicagoland, each matched to the HMS or HFSAA certifier record with the date we checked.`,
+  description: `${listedCount} halal restaurants across Chicagoland, each checked against the HMS or HFSAA Zabihah certified list, with the date we checked.`,
   alternates: { canonical: 'https://www.chicagohalalrestaurants.com/' },
 }
 

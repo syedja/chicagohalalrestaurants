@@ -80,7 +80,7 @@ export default async function VisibilityReportPage({ searchParams }) {
         borderTop: '1px solid #f3f4f6',
       }}>
         {[
-          { num: String(stats.listed), label: 'Certified restaurants listed' },
+          { num: String(stats.listed), label: 'Restaurants checked with HMS/HFSAA' },
           { num: String(stats.areas), label: 'Chicagoland areas' },
           { num: 'Free', label: 'Visibility report' },
         ].map(({ num, label }) => (

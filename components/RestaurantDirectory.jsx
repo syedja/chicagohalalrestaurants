@@ -89,6 +89,7 @@ export default function RestaurantDirectory({ restaurants = [] }) {
   const mainRef = useRef(null);
 
   const data = useMemo(() => restaurants.map(normalize), [restaurants]);
+  const notCurrent = useMemo(() => data.filter((r) => r.rechecking || r.renewalPending).length, [data]);
   const areaCount = useMemo(() => new Set(data.map((r) => r.town).filter(Boolean)).size, [data]);
   const certNames = CERT_BODIES.map((c) => c.name).join(', ').replace(/, ([^,]*)$/, ' or $1');
   const bodyCounts = useMemo(() => {
@@ -161,8 +162,8 @@ export default function RestaurantDirectory({ restaurants = [] }) {
             Zabihah halal in Chicagoland, <em>checked before it&apos;s listed.</em>
           </h1>
           <p className={styles.heroSub}>
-            {`${data.length} Zabihah-certified restaurants across ${areaCount} towns and neighborhoods. `}Every listing is
-            matched to the {certNames} record and shows the date we checked. Listing is free, and it is never for sale.
+            {`${data.length} restaurants across ${areaCount} towns and neighborhoods, checked against the ${certNames} Zabihah lists. `}Every listing
+            shows the date we checked{notCurrent > 0 ? `, and ${notCurrent} ${notCurrent === 1 ? 'is' : 'are'} marked while we recheck a certificate` : ''}. Listing is free, and it is never for sale.
           </p>
           <p className={styles.heroDisclaimer}>
             We list only restaurants certified by {certNames}, which both require hand-slaughtered meat.{' '}
