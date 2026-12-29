@@ -4643,7 +4643,7 @@
     "family_friendly": true,
     "delivery_available": true,
     "certStatus": "certified",
-    "listingStatus": "listed",
+    "listingStatus": "rechecking",
     "certBody": "HMS",
     "certNumber": "HMS #257",
     "certValidThrough": "2026-12-31",
@@ -4661,8 +4661,13 @@
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #257, valid through 2026-12-31"
+      },
+      {
+        "date": "2026-12-28",
+        "note": "Rechecking: no longer on the HMS certified list; HMS page for HMS #257 shows status Closed"
       }
-    ]
+    ],
+    "reviewNote": "Missing from the HMS certified list on Dec 28, 2026; HMS detail page shows Certification Status: Closed. Confirm with HMS before removing."
   },
   {
     "name": "BBQLand Restaurant",
@@ -4834,5 +4839,210 @@
     "family_friendly": true,
     "delivery_available": true,
     "certStatus": "unverified"
+  },
+  {
+    "name": "Brown's Chicken (Bolingbrook only)",
+    "address": "595 N Pinecrest Rd, Bolingbrook, IL 60440, USA",
+    "neighborhood": "naperville",
+    "zip": "",
+    "cuisine": "fried-chicken",
+    "rating": null,
+    "certified_halal": true,
+    "family_friendly": false,
+    "delivery_available": false,
+    "listingStatus": "listed",
+    "certStatus": "certified",
+    "certBody": "HMS",
+    "certNumber": "HMS #1993",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-29",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/browns-chicken-only-this-location",
+    "town": "Bolingbrook",
+    "statusLog": [
+      {
+        "date": "2026-12-29",
+        "note": "Listed: on the HMS list as HMS #1993, valid through 2026-12-31"
+      }
+    ]
+  },
+  {
+    "name": "Taj Restaurant and Banquet",
+    "address": "247 S Bolingbrook Dr, Bolingbrook, IL 60440, USA",
+    "neighborhood": "naperville",
+    "zip": "",
+    "cuisine": "indian",
+    "rating": null,
+    "certified_halal": true,
+    "family_friendly": false,
+    "delivery_available": false,
+    "listingStatus": "listed",
+    "certStatus": "certified",
+    "certBody": "HMS",
+    "certNumber": "HMS #3395",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-29",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/taj-restaurant-and-banquet",
+    "town": "Bolingbrook",
+    "statusLog": [
+      {
+        "date": "2026-12-29",
+        "note": "Listed: on the HMS list as HMS #3395, valid through 2026-12-31"
+      }
+    ]
+  },
+  {
+    "name": "Anmol South Asian Kitchen",
+    "address": "1550 Rt 59, Ste 168-170, Naperville, IL 60563, USA",
+    "neighborhood": "naperville",
+    "zip": "",
+    "cuisine": "indian",
+    "rating": null,
+    "certified_halal": true,
+    "family_friendly": false,
+    "delivery_available": false,
+    "listingStatus": "listed",
+    "certStatus": "certified",
+    "certBody": "HMS",
+    "certNumber": "HMS #28",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-29",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/anmol-south-asian-kitchen",
+    "town": "Naperville",
+    "statusLog": [
+      {
+        "date": "2026-12-29",
+        "note": "Listed: on the HMS list as HMS #28, valid through 2026-12-31"
+      }
+    ]
+  },
+  {
+    "name": "3 Chef's Persian Cuisine",
+    "address": "1521 Ogden Ave, Aurora, IL 60503, USA",
+    "neighborhood": "naperville",
+    "zip": "",
+    "cuisine": "middle-eastern",
+    "rating": null,
+    "certified_halal": true,
+    "family_friendly": false,
+    "delivery_available": false,
+    "listingStatus": "listed",
+    "certStatus": "certified",
+    "certBody": "HMS",
+    "certNumber": "HMS #259",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Veal",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-29",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/3-chefs-persian-cuisine",
+    "town": "Aurora",
+    "statusLog": [
+      {
+        "date": "2026-12-29",
+        "note": "Listed: on the HMS list as HMS #259, valid through 2026-12-31"
+      }
+    ]
+  },
+  {
+    "name": "JJ Fish & Chicken",
+    "address": "184 S Bolingbrook Dr, Bolingbrook, IL 60440, USA",
+    "neighborhood": "naperville",
+    "zip": "",
+    "cuisine": "fried-chicken",
+    "rating": null,
+    "certified_halal": true,
+    "family_friendly": false,
+    "delivery_available": false,
+    "listingStatus": "listed",
+    "certStatus": "certified",
+    "certBody": "HMS",
+    "certNumber": "HMS #3256",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken"
+    ],
+    "certCheckedAt": "2026-12-29",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/jj-fish-chicken",
+    "town": "Bolingbrook",
+    "statusLog": [
+      {
+        "date": "2026-12-29",
+        "note": "Listed: on the HMS list as HMS #3256, valid through 2026-12-31"
+      }
+    ]
+  },
+  {
+    "name": "Hangry Joe's Hot Chicken",
+    "address": "1025 N Elmhurst Rd, Mt Prospect, IL 60056, USA",
+    "neighborhood": "schaumburg",
+    "zip": "",
+    "cuisine": "fried-chicken",
+    "rating": null,
+    "certified_halal": true,
+    "family_friendly": false,
+    "delivery_available": false,
+    "listingStatus": "listed",
+    "certStatus": "certified",
+    "certBody": "HMS",
+    "certNumber": "HMS #477",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken"
+    ],
+    "certCheckedAt": "2026-12-29",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/hangry-joes-hot-chicken-1",
+    "town": "Mount Prospect",
+    "statusLog": [
+      {
+        "date": "2026-12-29",
+        "note": "Listed: on the HMS list as HMS #477, valid through 2026-12-31"
+      }
+    ]
+  },
+  {
+    "name": "Falafil Hut",
+    "address": "1027 W Golf Rd, Hoffman Estates, IL 60169, USA",
+    "neighborhood": "schaumburg",
+    "zip": "",
+    "cuisine": "middle-eastern",
+    "rating": null,
+    "certified_halal": true,
+    "family_friendly": false,
+    "delivery_available": false,
+    "listingStatus": "listed",
+    "certStatus": "certified",
+    "certBody": "HFSAA",
+    "certMeats": null,
+    "certCheckedAt": "2026-12-29",
+    "certEvidenceUrl": "https://www.hfsaa.org/chicago",
+    "town": "Hoffman Estates",
+    "statusLog": [
+      {
+        "date": "2026-12-29",
+        "note": "Listed: on the HFSAA Chicago certified store directory"
+      }
+    ]
   }
 ]

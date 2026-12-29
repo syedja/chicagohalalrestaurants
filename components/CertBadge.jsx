@@ -2,12 +2,23 @@ import { formatCheckedDate, isCertified } from '@/lib/restaurants';
 import styles from './CertBadge.module.css';
 
 // Badges differ in fill AND lightness, not colour alone.
-// Certified: dark green fill, gold text. Rechecking: amber outline.
+// Certified: dark green fill, gold text. Rechecking and renewal pending: amber outline.
+// Renewal pending never says "certified": the valid-through date has passed.
 // Unverified: light outline, grey text (used only on the "Not listed yet" page).
-export default function CertBadge({ r, compact = false, certified, rechecking = false, body, checkedAt }) {
+export default function CertBadge({ r, compact = false, certified, rechecking = false, renewalPending = false, body, checkedAt, validThrough }) {
   const ok = certified ?? isCertified(r);
   const certBody = body ?? r?.certBody;
   const checked = formatCheckedDate(checkedAt ?? r?.certCheckedAt);
+  const until = formatCheckedDate(validThrough ?? r?.certValidThrough);
+
+  if (ok && renewalPending) {
+    return (
+      <span className={`${styles.badge} ${styles.rechecking}`}>
+        <span className={styles.main}>{certBody} renewal pending</span>
+        {!compact && until && <span className={styles.sub}>Certificate ended {until} · rechecking</span>}
+      </span>
+    );
+  }
 
   if (ok && rechecking) {
     return (

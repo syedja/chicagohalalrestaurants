@@ -65,7 +65,7 @@ export default async function NeighborhoodPage({ params }) {
               <div key={i} style={{ background: '#fff', border: '1px solid #e5e7eb', borderRadius: '10px', padding: '1rem 1.25rem', boxShadow: '0 1px 3px rgba(0,0,0,0.04)' }}>
                 <h3 style={{ margin: '0 0 0.25rem', fontSize: '1rem', fontWeight: '600', color: '#111' }}>{r.name}</h3>
                 <p style={{ margin: '0 0 0.4rem', color: '#555', fontSize: '0.85rem' }}>📍 {r.address}</p>
-                <CertBadge r={r} rechecking={listingState(r, today) === 'rechecking'} />
+                <CertBadge r={r} rechecking={listingState(r, today) === 'rechecking'} renewalPending={listingState(r, today) === 'renewal_pending'} />
                 {formatMeats(r.certMeats) && (
                   <p style={{ margin: '0.35rem 0 0', color: '#555', fontSize: '0.8rem' }}>Certified meats: {formatMeats(r.certMeats)}</p>
                 )}

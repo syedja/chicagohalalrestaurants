@@ -58,6 +58,7 @@ function normalize(r, i) {
     certified: isCertified(r),
     // Worked out on the server (app/page.js) so the date check matches the build.
     rechecking: r.listingState === 'rechecking',
+    renewalPending: r.listingState === 'renewal_pending',
     certBody: r.certBody ?? '',
     certNumber: r.certNumber ?? '',
     certValidThrough: r.certValidThrough ?? '',
@@ -245,8 +246,12 @@ export default function RestaurantDirectory({ restaurants = [] }) {
             <p>We matched this restaurant to the certifier&apos;s own list and recorded the date. Open a listing to see which meats the certificate covers.</p>
           </div>
           <div className={styles.badgeKeyItem}>
+            <CertBadge certified renewalPending body="HMS" compact />
+            <p>The certificate&apos;s end date has passed and HMS hasn&apos;t posted the renewal yet. We&apos;re rechecking. Ask the restaurant before ordering.</p>
+          </div>
+          <div className={styles.badgeKeyItem}>
             <CertBadge certified rechecking body="HMS" compact />
-            <p>The certificate&apos;s valid-through date has passed and we&apos;re checking it again. Ask the restaurant before ordering.</p>
+            <p>The restaurant dropped off the certifier list or is marked closed there, and we&apos;re checking it again. Ask the restaurant before ordering.</p>
           </div>
           <a className={styles.badgeKeyLink} href="/how-we-verify">How we verify →</a>
         </div>
@@ -392,7 +397,7 @@ function Card({ r, open, onToggle }) {
           {r.town ? ` · ${r.town}` : ''}
         </span>
         <span className={styles.badges}>
-          <CertBadge certified={r.certified} rechecking={r.rechecking} body={r.certBody} checkedAt={r.certCheckedAt} />
+          <CertBadge certified={r.certified} rechecking={r.rechecking} renewalPending={r.renewalPending} body={r.certBody} checkedAt={r.certCheckedAt} validThrough={r.certValidThrough} />
           {isPremium && <span className={`${styles.badge} ${styles.badgePrem}`}>Sponsored · Premium</span>}
           {isFeatured && !isPremium && <span className={`${styles.badge} ${styles.badgeFeat}`}>Sponsored · Featured</span>}
         </span>
@@ -415,9 +420,15 @@ function Card({ r, open, onToggle }) {
               {formatMeats(a.certMeats) ? `: ${formatMeats(a.certMeats)}` : ''}.
             </p>
           ))}
+          {r.renewalPending && (
+            <p className={styles.addr}>
+              This {r.certBody} certificate ended {validThrough}. {r.certBody} hasn&apos;t posted the renewal yet, so we&apos;re
+              rechecking. Ask the restaurant before ordering.
+            </p>
+          )}
           {r.rechecking && (
             <p className={styles.addr}>
-              This certificate&apos;s valid-through date has passed. We&apos;re checking it with {r.certBody} again.
+              This restaurant is no longer shown as certified on the {r.certBody} list. We&apos;re checking it with {r.certBody} again.
             </p>
           )}
           <div className={styles.detailActions}>
