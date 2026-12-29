@@ -1,6 +1,7 @@
 import restaurants from './data/restaurants.json'
 import RestaurantDirectory from '@/components/RestaurantDirectory'
 import RenewalNotice from '@/components/RenewalNotice'
+import NewsletterSignup from '@/components/NewsletterSignup'
 import { listingState, publicRestaurants, todayInChicago } from '@/lib/restaurants'
 
 // Rebuild once a day so a certificate whose valid-through date has passed
@@ -33,6 +34,7 @@ export default function Home() {
       </a>
       <RenewalNotice />
       <RestaurantDirectory restaurants={listed} />
+      <NewsletterSignup source="home_signup" />
     </>
   )
 }
