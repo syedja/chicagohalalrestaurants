@@ -1,6 +1,6 @@
 import { blogPostSchema } from '@/app/lib/schema'
 import Link from 'next/link'
-import { PRICE_FEATURED, PRICE_PREMIUM } from '@/lib/siteConfig'
+import { PRICE_FEATURED, PRICE_FEATURED_MONTHLY } from '@/lib/siteConfig'
 import allRestaurants from '../../data/restaurants.json'
 import { directoryStats } from '@/lib/restaurants'
 
@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     question: 'What listing options are there?',
-    answer: `Every halal restaurant can be listed for free. Featured (${PRICE_FEATURED}) adds a verified halal badge, highlighted styling and priority placement. Premium (${PRICE_PREMIUM}) adds a dedicated page for your restaurant with your menu, photos and hours. See the For Restaurant Owners page for full details.`,
+    answer: `Every halal restaurant can be listed for free. Featured (${PRICE_FEATURED} or ${PRICE_FEATURED_MONTHLY}) adds a verified halal badge, highlighted styling and priority placement. See the For Restaurant Owners page for full details.`,
   },
   {
     question: 'What is AEO and why does it matter for halal restaurants?',
@@ -31,11 +31,11 @@ const faqs = [
   },
   {
     question: 'Do I need to be HFSAA or HMS certified to get listed?',
-    answer: 'No. Any halal restaurant can claim a Free, Featured or Premium listing. However, if you are HFSAA or HMS certified, your certification badge will be displayed prominently on your listing — which significantly increases trust with observant Muslim diners who specifically look for third-party certification. Uncertified listings are labeled accordingly.',
+    answer: 'No. Any halal restaurant can claim a Free or Featured listing. However, if you are HFSAA or HMS certified, your certification badge will be displayed prominently on your listing — which significantly increases trust with observant Muslim diners who specifically look for third-party certification. Uncertified listings are labeled accordingly.',
   },
   {
     question: 'What information do I need to provide for a listing?',
-    answer: 'For a listing: restaurant name, address, phone number, hours of operation, cuisine type, a brief description, and halal certification details if applicable. For a Premium listing, we also gather additional details about your menu, specialties, and certification documentation to build out the full structured data markup.',
+    answer: 'For a listing: restaurant name, address, phone number, hours of operation, cuisine type, a brief description, and halal certification details if applicable.',
   },
   {
     question: 'Can I update my listing after it goes live?',
@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     question: 'How is billing handled?',
-    answer: 'The Free listing costs nothing. Featured and Premium are billed once a year. Questions about billing? Contact us any time.',
+    answer: 'The Free listing costs nothing. Featured can be paid monthly or yearly; yearly saves about 2 months. Questions about billing? Contact us any time.',
   },
 ]
 
@@ -186,7 +186,7 @@ export default function BlogPost() {
         <div style={{ background: '#eff6ff', border: '1px solid #bfdbfe', borderRadius: '10px', padding: '1.25rem', marginBottom: '1.5rem' }}>
           <p style={{ margin: '0 0 0.5rem', fontWeight: '700', color: '#1d4ed8' }}>What is AEO?</p>
           <p style={{ margin: 0, color: '#444', fontSize: '0.9rem', lineHeight: 1.7 }}>
-            AEO (Answer Engine Optimization) is the practice of structuring your online presence so that AI answer engines can accurately understand and cite your business. For restaurants, this means adding structured JSON-LD markup that tells AI systems your name, location, cuisine type, halal certification status, hours, and specialties in a machine-readable format. Our Premium listing tier includes full AEO implementation for your listing.
+            AEO (Answer Engine Optimization) is the practice of structuring your online presence so that AI answer engines can accurately understand and cite your business. For restaurants, this means adding structured JSON-LD markup that tells AI systems your name, location, cuisine type, halal certification status, hours, and specialties in a machine-readable format.
           </p>
         </div>
 
@@ -225,12 +225,11 @@ export default function BlogPost() {
           Listing Options and Pricing
         </h2>
         <p style={{ color: '#444', lineHeight: 1.75, marginBottom: '1.5rem' }}>
-          Chicago Halal Restaurants offers a free listing and two paid tiers, billed once a year:
+          Chicago Halal Restaurants offers a free listing and one paid tier, Featured, paid monthly or yearly:
         </p>
         <ul style={{ color: '#444', lineHeight: 1.75, marginBottom: '1.5rem', paddingLeft: '1.25rem' }}>
           <li><strong>Free</strong> — listed in the searchable directory with your name, cuisine and neighborhood.</li>
-          <li><strong>Featured ({PRICE_FEATURED})</strong> — verified halal badge, highlighted styling and priority placement.</li>
-          <li><strong>Premium ({PRICE_PREMIUM})</strong> — everything in Featured, plus a dedicated page with your menu, photos and hours.</li>
+          <li><strong>Featured ({PRICE_FEATURED} or {PRICE_FEATURED_MONTHLY})</strong> — verified halal badge, highlighted styling and priority placement.</li>
         </ul>
         <div style={{ textAlign: 'center' }}>
           <Link href="/advertise" style={{

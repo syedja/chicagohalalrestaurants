@@ -99,7 +99,7 @@ export default async function ClaimPage({ searchParams }) {
       )}
 
       <p style={{ textAlign: 'center', color: '#888', fontSize: '0.85rem', marginTop: '2rem' }}>
-        Want more visibility? <Link href="/advertise" style={{ color: FOREST, fontWeight: 600 }}>See Featured &amp; Premium options →</Link>
+        Want more visibility? <Link href="/advertise" style={{ color: FOREST, fontWeight: 600 }}>See Featured options →</Link>
       </p>
     </main>
   )

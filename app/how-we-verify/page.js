@@ -137,7 +137,7 @@ export default function HowWeVerify() {
         <section className={styles.card}>
           <h2 className={styles.h2}>Free, and never for sale</h2>
           <p>
-            Listing a certified restaurant costs nothing. Paid Featured and Premium plans buy visibility, like photos
+            Listing a certified restaurant costs nothing. The paid Featured plan buys visibility, like photos
             and placement, and are marked as sponsored. They never buy a place on the list or keep one there.
           </p>
         </section>
