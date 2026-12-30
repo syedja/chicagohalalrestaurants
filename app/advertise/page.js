@@ -110,7 +110,7 @@ export default function Advertise() {
       {/* Stats */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', marginBottom: '3rem', textAlign: 'center' }}>
         {[
-          { number: String(stats.listed), label: 'Certified Listings' },
+          { number: String(stats.listed), label: 'Listings checked with HMS/HFSAA' },
           { number: String(stats.areas), label: 'Areas' },
           { number: String(stats.cuisines), label: 'Cuisine Categories' },
         ].map((stat, i) => (

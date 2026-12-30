@@ -52,7 +52,7 @@ export default async function NeighborhoodPage({ params }) {
         Zabihah-Certified Halal Restaurants in and near {n}
       </h1>
       <p style={{ color: '#555', marginBottom: '2rem' }}>
-        {results.length} {results.length === 1 ? 'restaurant' : 'restaurants'} certified by HMS or HFSAA.{' '}
+        {results.length} {results.length === 1 ? 'restaurant' : 'restaurants'} checked against the HMS or HFSAA list.{' '}
         <Link href="/how-we-verify" style={{ color: '#16a34a' }}>How we verify</Link>
       </p>
       {Object.entries(byCuisine).map(([cuisine, list]) => (

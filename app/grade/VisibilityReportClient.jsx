@@ -25,7 +25,7 @@ function listedCopy(count, state) {
       ? 'Listed on the site, with the certification being rechecked'
       : state === 'renewal_pending'
       ? 'Listed on the site, with the certificate renewal pending'
-      : `Listed among our ${count != null ? `${count} ` : ''}Zabihah-certified Chicago halal restaurants`,
+      : `Listed among our ${count != null ? `${count} ` : ''}Chicago halal restaurants checked against HMS and HFSAA`,
     fail: 'Not listed yet. We list only restaurants with a current HMS or HFSAA certificate',
   };
 }
@@ -307,7 +307,7 @@ function NotFoundCard({ query, listedCount }) {
         "{query}" not found
       </h2>
       <p className={styles.restaurantMeta} style={{ marginBottom: '1rem' }}>
-        We couldn&apos;t find a match. Our directory lists {listedCount ?? 'only'} Zabihah-certified Chicago halal restaurants, each with a current HMS or HFSAA certificate.
+        We couldn&apos;t find a match. Our directory lists {listedCount ?? 'only'} Chicago halal restaurants, each checked against the HMS or HFSAA Zabihah certified list.
       </p>
       <ul className={styles.checkList}>
         <li className={`${styles.checkItem} ${styles.checkFail}`}>
