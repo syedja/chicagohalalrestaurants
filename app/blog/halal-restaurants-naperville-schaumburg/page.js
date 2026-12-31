@@ -2,6 +2,7 @@ import { blogPostSchema } from '@/app/lib/schema'
 import Link from 'next/link'
 
 export const metadata = {
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/blog/halal-restaurants-naperville-schaumburg' },
   title: 'Best Halal Restaurants in Naperville & Schaumburg, IL',
   description: 'Find the best halal restaurants in Naperville and Schaumburg. Indian, Pakistani, Mediterranean, Afghan, and Turkish halal dining in the western and northwest suburbs of Chicago.',
 }

@@ -1,6 +1,7 @@
 import restaurants from './data/restaurants.json'
 import RestaurantDirectory from '@/components/RestaurantDirectory'
 import RenewalNotice from '@/components/RenewalNotice'
+import { homepageSchema, jsonLd } from '@/app/lib/schema'
 import { listingState, publicRestaurants, todayInChicago } from '@/lib/restaurants'
 
 // Rebuild once a day so a certificate whose valid-through date has passed
@@ -24,6 +25,7 @@ export default function Home() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(homepageSchema({ restaurants: listed })) }} />
       <a
         className="deals-banner"
         href="https://deals.chicagohalalrestaurants.com/?utm_source=chicagohalalrestaurants&utm_medium=home_banner&utm_campaign=deals"

@@ -7,6 +7,7 @@ import { directoryStats } from '@/lib/restaurants';
 const HAS_AI = (aiVisibility.questions || []).length > 0;
 
 export const metadata = {
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/grade' },
   title: HAS_AI
     ? 'Free AI Visibility Report for Halal Restaurants | Chicago Halal Restaurants'
     : 'Free Restaurant Visibility Report | Chicago Halal Restaurants',

@@ -46,6 +46,7 @@ const blogPosts = [
 ]
 
 export const metadata = {
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/blog' },
   title: 'Halal Food Blog | Chicago Halal Restaurants',
   description: 'Guides, tips, and neighborhood spotlights for halal diners in Chicago and suburbs. Find Zabihah-certified restaurants, certification guides, and more.',
 }

@@ -2,6 +2,7 @@ import { blogPostSchema } from '@/app/lib/schema'
 import Link from 'next/link'
 
 export const metadata = {
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/blog/zabihah-halal-indian-pakistani-lombard-glendale-heights-devon-ave' },
   title: 'Best Zabihah Halal Indian & Pakistani Restaurants in Lombard, Glendale Heights & Devon Ave',
   description: 'Find HFSAA and HMS-certified Zabihah halal Indian and Pakistani restaurants in Lombard, Glendale Heights, and Devon Ave. Biryani, karahi, and desi food you can trust.',
 }

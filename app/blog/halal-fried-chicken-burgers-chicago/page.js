@@ -2,6 +2,7 @@ import { blogPostSchema } from '@/app/lib/schema'
 import Link from 'next/link'
 
 export const metadata = {
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/blog/halal-fried-chicken-burgers-chicago' },
   title: 'Best Halal Fried Chicken & Burgers in Chicago',
   description: 'Find the best halal fried chicken and burger restaurants in Chicago and suburbs. Zabihah halal smash burgers, hot chicken, wings, and broast across Chicagoland.',
 }

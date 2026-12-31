@@ -23,6 +23,7 @@ export async function generateMetadata({ params }) {
   return {
     title: `Halal Restaurants in and near ${n} | Chicago Halal Restaurants`,
     description: `Zabihah-certified halal restaurants in and near ${n}, each matched to the HMS or HFSAA record.`,
+    alternates: { canonical: `https://www.chicagohalalrestaurants.com/neighborhood/${neighborhood}` },
   }
 }
 

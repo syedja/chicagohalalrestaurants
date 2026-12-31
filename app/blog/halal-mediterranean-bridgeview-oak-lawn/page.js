@@ -2,6 +2,7 @@ import { blogPostSchema } from '@/app/lib/schema'
 import Link from 'next/link'
 
 export const metadata = {
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/blog/halal-mediterranean-bridgeview-oak-lawn' },
   title: 'Best Halal Mediterranean & Middle Eastern Restaurants in Bridgeview & Oak Lawn',
   description: 'Discover the best halal Mediterranean and Middle Eastern restaurants in Bridgeview, Oak Lawn, and the southwest Chicago suburbs. Shawarma, kabob, mandi, and more.',
 }
