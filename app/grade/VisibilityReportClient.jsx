@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react';
 import styles from './report.module.css';
-import { PRICE_FEATURED, PRICE_PREMIUM, claimHref, splitPrice, mailtoContact } from '@/lib/siteConfig';
+import { PRICE_FEATURED, PRICE_FEATURED_MONTHLY, claimHref, splitPrice, mailtoContact } from '@/lib/siteConfig';
 
 const WHATSAPP = 'https://wa.me/16302104365';
 function track(name, params) {
@@ -45,7 +45,7 @@ const CHECK_COPY = {
   },
   photo: {
     pass: 'Photo uploaded — listings with photos get more clicks',
-    fail: 'No photo — Premium listing includes a featured photo',
+    fail: 'No photo yet — send us one and we\'ll add it to your listing',
   },
   description: {
     pass: 'Custom description live — helps customers learn what makes you special',
@@ -158,35 +158,21 @@ function AiPanel({ ai, name }) {
   );
 }
 
-// Shared pricing block — Featured / Premium, prices from lib/siteConfig.js
-function PricingTiers({ needsFeatured, needsPremium, heading, ctaHref, ctaLabel }) {
+// Shared pricing block — Featured, prices from lib/siteConfig.js
+function PricingTiers({ heading, ctaHref, ctaLabel }) {
   return (
     <div className={styles.upsellBox}>
       <p className={styles.upsellHeading}>{heading}</p>
       <div className={styles.tierRow}>
-        {needsFeatured && (
-          <div className={styles.tierCard}>
-            <span className={styles.tierLabel}>Featured</span>
-            <span className={styles.tierPrice}>{splitPrice(PRICE_FEATURED).amount}<span>{splitPrice(PRICE_FEATURED).period}</span></span>
-            <ul className={styles.tierFeatures}>
-              <li>Everything in Free</li>
-              <li>Highlighted card styling</li>
-              <li>Priority placement within your cuisine</li>
-            </ul>
-          </div>
-        )}
-        {needsPremium && (
-          <div className={`${styles.tierCard} ${styles.tierCardPremium}`}>
-            <span className={styles.tierLabel}>Premium</span>
-            <span className={styles.tierPrice}>{splitPrice(PRICE_PREMIUM).amount}<span>{splitPrice(PRICE_PREMIUM).period}</span></span>
-            <ul className={styles.tierFeatures}>
-              <li>Everything in Featured</li>
-              <li>Dedicated restaurant page</li>
-              <li>Full menu &amp; photo gallery</li>
-              <li>Hours, socials &amp; more</li>
-            </ul>
-          </div>
-        )}
+        <div className={styles.tierCard}>
+          <span className={styles.tierLabel}>Featured</span>
+          <span className={styles.tierPrice}>{splitPrice(PRICE_FEATURED).amount}<span>{splitPrice(PRICE_FEATURED).period} or {PRICE_FEATURED_MONTHLY}</span></span>
+          <ul className={styles.tierFeatures}>
+            <li>Everything in Free</li>
+            <li>Highlighted card styling</li>
+            <li>Priority placement within your cuisine</li>
+          </ul>
+        </div>
       </div>
       <a href={ctaHref} className={styles.ctaBtn}>{ctaLabel}</a>
     </div>
@@ -197,7 +183,7 @@ function ReportCard({ data, onReset }) {
   const { restaurant, checks, score, alternatives } = data;
   const isListed = Boolean(checks.listed);
   const needsFeatured = !checks.verified || !checks.phone || !checks.hours;
-  const needsPremium = !checks.photo || !checks.description;
+  const needsMore = !checks.photo || !checks.description;
 
   return (
     <div className={styles.resultCard}>
@@ -246,10 +232,8 @@ function ReportCard({ data, onReset }) {
 
       {!isListed && <CertificateBox name={restaurant.name} />}
 
-      {isListed && (needsFeatured || needsPremium) && (
+      {isListed && (needsFeatured || needsMore) && (
         <PricingTiers
-          needsFeatured={needsFeatured}
-          needsPremium={needsPremium}
           heading="Fix these issues and get more customers"
           ctaHref={restaurant.name ? claimHref(restaurant.name) : '/advertise'}
           ctaLabel="Claim my listing →"
