@@ -45,7 +45,7 @@ const CHECK_COPY = {
   },
   photo: {
     pass: 'Photo uploaded — listings with photos get more clicks',
-    fail: 'No photo yet — send us one and we\'ll add it to your listing',
+    fail: 'No photo — Featured listings get their own page with photos and your menu',
   },
   description: {
     pass: 'Custom description live — helps customers learn what makes you special',
@@ -171,6 +171,7 @@ function PricingTiers({ heading, ctaHref, ctaLabel }) {
             <li>Everything in Free</li>
             <li>Highlighted card styling</li>
             <li>Priority placement within your cuisine</li>
+            <li>Your own page with menu &amp; photos</li>
           </ul>
         </div>
       </div>
