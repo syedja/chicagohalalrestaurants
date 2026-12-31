@@ -5,7 +5,7 @@ import content from '../../data/content.json'
 import Link from 'next/link'
 import { claimHref } from '@/lib/siteConfig'
 import CertBadge from '@/components/CertBadge'
-import { formatMeats, listingState, publicRestaurants, todayInChicago } from '@/lib/restaurants'
+import { formatCheckedDate, formatMeats, listingState, publicRestaurants, todayInChicago } from '@/lib/restaurants'
 import { cuisineRedirectPath } from '@/lib/areas'
 
 // Only certified (HMS or HFSAA) listings appear. Rebuilt daily so expiry dates
@@ -175,23 +175,28 @@ export async function generateMetadata({ params }) {
   const key = `${cuisine}|${neighborhood}`
   const meta = metaMap[key]
   const canonicalUrl = `https://www.chicagohalalrestaurants.com/${cuisine}/${neighborhood}`
+  // A page-level openGraph replaces the layout's, so repeat the share image.
+  const ogImages = [{ url: 'https://www.chicagohalalrestaurants.com/og-image.png', width: 1200, height: 630, alt: 'Chicago Halal Restaurants' }]
 
   if (meta) {
     return {
       title: meta.title,
       description: meta.desc,
       alternates: { canonical: canonicalUrl },
-      openGraph: { url: canonicalUrl },
+      openGraph: { url: canonicalUrl, images: ogImages },
     }
   }
 
   const c = cuisine.replace(/-/g, ' ').replace(/\b\w/g, x => x.toUpperCase())
   const n = neighborhood.replace(/-/g, ' ').replace(/\b\w/g, x => x.toUpperCase())
+  // Avoid "in Chicago, Chicago" on the city-wide pages.
+  const place = neighborhood === 'chicago' ? 'Chicago, IL' : `${n}, Chicago`
+  const area = neighborhood === 'chicago' ? 'Chicago and suburbs' : `${n}, Chicago area`
   return {
-    title: `Best Halal ${c} Restaurants in ${n}, Chicago`,
-    description: `Zabihah-certified halal ${c} restaurants in ${n}, Chicago area, each matched to the HMS or HFSAA record.`,
+    title: `Best Halal ${c} Restaurants in ${place}`,
+    description: `Zabihah-certified halal ${c} restaurants in ${area}, each matched to the HMS or HFSAA record.`,
     alternates: { canonical: canonicalUrl },
-    openGraph: { url: canonicalUrl },
+    openGraph: { url: canonicalUrl, images: ogImages },
   }
 }
 
@@ -220,6 +225,19 @@ export default async function Page({ params }) {
 
   const intro = content[`${cuisine}|${neighborhood}`] || ''
 
+  // Pages without a written intro get a short one built from the listing data,
+  // so every fact on the page can be checked against the certifier record.
+  const towns = [...new Set(pageRestaurants.map(r => r.town).filter(Boolean))].sort()
+  const certNames = [...new Set(pageRestaurants.map(r => r.certBody))].sort().join(' and ')
+  const lastChecked = pageRestaurants.map(r => r.certCheckedAt).filter(Boolean).sort().pop()
+  const count = pageRestaurants.filter(r => listingState(r, today) === 'listed').length
+  const recheckCount = pageRestaurants.length - count
+  const factIntro = (count === 0 ? '' : `${count} halal ${c} ${count === 1 ? 'restaurant' : 'restaurants'} ${neighborhood === 'chicago' ? 'across Chicagoland' : `in and near ${n}`} ${count === 1 ? 'holds' : 'hold'} a current Zabihah certificate from ${certNames}`
+    + (towns.length > 0 ? `, in ${towns.length === 1 ? towns[0] : `${towns.slice(0, -1).join(', ')} and ${towns[towns.length - 1]}`}` : '')
+    + '.')
+    + (recheckCount > 0 ? ` ${recheckCount} ${recheckCount === 1 ? 'listing is' : 'listings are'} marked while we recheck the certificate.` : '')
+    + (lastChecked ? ` We matched ${pageRestaurants.length === 1 ? 'it' : 'each one'} to the certifier\'s own record, last checked ${formatCheckedDate(lastChecked)}.` : '')
+
   const schemas = restaurantPageSchema({ cuisine, neighborhood, restaurants: pageRestaurants })
 
   return (
@@ -233,14 +251,15 @@ export default async function Page({ params }) {
       <Link href="/" style={{ color: '#16a34a', textDecoration: 'none', fontSize: '0.9rem' }}>← Back to Home</Link>
 
       <h1 style={{ fontSize: '2rem', fontWeight: '800', color: '#111', margin: '1rem 0 0.5rem' }}>
-        Best Halal {c} Restaurants in {n}, Chicago
+        Best Halal {c} Restaurants in {neighborhood === 'chicago' ? 'Chicago' : `${n}, Chicago`}
       </h1>
 
-      {intro && (
-        <p style={{ fontSize: '1.05rem', lineHeight: '1.7', color: '#444', marginBottom: '2rem', padding: '1rem', background: '#f9fafb', borderRadius: '8px', borderLeft: '4px solid #16a34a' }}>
-          {intro}
-        </p>
-      )}
+      <p style={{ fontSize: '1.05rem', lineHeight: '1.7', color: '#444', marginBottom: '2rem', padding: '1rem', background: '#f9fafb', borderRadius: '8px', borderLeft: '4px solid #16a34a' }}>
+        {intro || factIntro.trim()}{' '}
+        {neighborhood !== 'chicago' && (
+          <Link href={`/neighborhood/${neighborhood}`} style={{ color: '#16a34a' }}>All halal restaurants in {n}</Link>
+        )}
+      </p>
 
       {pageRestaurants.length === 0 ? (
         <p style={{ color: '#888' }}>No listings yet for this area — check back soon!</p>

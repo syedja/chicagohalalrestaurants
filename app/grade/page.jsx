@@ -9,7 +9,7 @@ const HAS_AI = (aiVisibility.questions || []).length > 0;
 export const metadata = {
   alternates: { canonical: 'https://www.chicagohalalrestaurants.com/grade' },
   title: HAS_AI
-    ? 'Free AI Visibility Report for Halal Restaurants | Chicago Halal Restaurants'
+    ? 'Free AI Visibility Report for Halal Restaurants'
     : 'Free Restaurant Visibility Report | Chicago Halal Restaurants',
   description: HAS_AI
     ? `Does AI recommend your halal restaurant? See how often AI names you, who it names instead, and how complete your listing is. Free for Chicagoland restaurants.`

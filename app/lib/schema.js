@@ -8,6 +8,7 @@
 
 import { CONTACT_EMAIL } from '@/lib/siteConfig'
 
+// Use the www host: the bare domain 308-redirects here, and canonicals use it.
 const SITE_URL  = 'https://www.chicagohalalrestaurants.com'
 const SITE_NAME = 'Chicago Halal Restaurants'
 const LOGO_URL  = `${SITE_URL}/logo.png`

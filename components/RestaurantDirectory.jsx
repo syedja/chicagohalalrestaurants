@@ -82,7 +82,7 @@ function mapsUrl(address) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
 }
 
-export default function RestaurantDirectory({ restaurants = [] }) {
+export default function RestaurantDirectory({ restaurants = [], areas = [] }) {
   const [query, setQuery] = useState('');
   const [cuisineFilter, setCuisineFilter] = useState('All');
   const [certFilter, setCertFilter] = useState('All');
@@ -111,13 +111,6 @@ export default function RestaurantDirectory({ restaurants = [] }) {
     return Array.from(map, ([value, { label, count }]) => ({ value, label, count }))
       .sort((a, b) => a.label.localeCompare(b.label));
   }, [data]);
-
-  // Plain links to every area and cuisine page, so visitors and crawlers can
-  // reach them from the homepage.
-  const areaPages = useMemo(() => {
-    const map = new Map(restaurants.map((r) => [r.neighborhood, prettify(r.neighborhood)]));
-    return Array.from(map, ([slug, label]) => ({ slug, label })).sort((a, b) => a.label.localeCompare(b.label));
-  }, [restaurants]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -352,8 +345,8 @@ export default function RestaurantDirectory({ restaurants = [] }) {
       <nav className={styles.browse} aria-label="Browse by area and cuisine">
         <h2 className={styles.browseTitle}>Browse by area</h2>
         <ul className={styles.browseList}>
-          {areaPages.map((a) => (
-            <li key={a.slug}><a href={`/neighborhood/${a.slug}`}>Halal in {a.label}</a></li>
+          {areas.map((a) => (
+            <li key={a.slug}><a href={`/neighborhood/${a.slug}`}>Halal in {a.label} ({a.count})</a></li>
           ))}
         </ul>
         <h2 className={styles.browseTitle}>Browse by cuisine</h2>

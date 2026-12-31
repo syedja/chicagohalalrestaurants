@@ -2,7 +2,7 @@ import restaurants from './data/restaurants.json'
 import RestaurantDirectory from '@/components/RestaurantDirectory'
 import RenewalNotice from '@/components/RenewalNotice'
 import { homepageSchema, jsonLd } from '@/app/lib/schema'
-import { listingState, publicRestaurants, todayInChicago } from '@/lib/restaurants'
+import { listingState, prettify, publicRestaurants, todayInChicago } from '@/lib/restaurants'
 
 // Rebuild once a day so a certificate whose valid-through date has passed
 // moves to "Renewal pending" without a code change.
@@ -11,7 +11,8 @@ export const revalidate = 86400
 const listedCount = publicRestaurants(restaurants).length
 
 export const metadata = {
-  title: 'Chicago Halal Restaurants | Zabihah-certified (HMS and HFSAA) restaurants in Chicagoland',
+  // Under 60 characters and led by the main search words.
+  title: 'Halal Restaurants in Chicago | HMS & HFSAA Certified',
   description: `${listedCount} halal restaurants across Chicagoland, each checked against the HMS or HFSAA Zabihah certified list, with the date we checked.`,
   alternates: { canonical: 'https://www.chicagohalalrestaurants.com/' },
 }
@@ -22,6 +23,13 @@ export default function Home() {
     ...r,
     listingState: listingState(r, today),
   }))
+  // Links to every area page, biggest first, so visitors and search engines
+  // can reach them from the homepage.
+  const areaCounts = {}
+  for (const r of listed) areaCounts[r.neighborhood] = (areaCounts[r.neighborhood] || 0) + 1
+  const areas = Object.entries(areaCounts)
+    .sort((a, b) => b[1] - a[1])
+    .map(([slug, count]) => ({ slug, count, label: slug === 'chicago' ? 'Chicago (other)' : prettify(slug) }))
 
   return (
     <>
@@ -34,7 +42,7 @@ export default function Home() {
         <span>See the deals →</span>
       </a>
       <RenewalNotice />
-      <RestaurantDirectory restaurants={listed} />
+      <RestaurantDirectory restaurants={listed} areas={areas} />
     </>
   )
 }

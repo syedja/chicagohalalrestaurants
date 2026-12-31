@@ -2,9 +2,9 @@ import { blogPostSchema } from '@/app/lib/schema'
 import Link from 'next/link'
 
 export const metadata = {
-  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/blog/halal-restaurants-devon-avenue-chicago' },
   title: 'Halal Restaurants on Devon Avenue, Chicago: The Complete Guide',
-  description: 'A guide to halal restaurants on Devon Avenue, Chicago — Pakistani, Indian, Middle Eastern, and Nepali spots along the city\'s historic South Asian food corridor. Biryani, nihari, karahi, kebabs, and sweets.',
+  description: 'A guide to halal restaurants on Devon Avenue, Chicago: Pakistani, Indian, Middle Eastern and Nepali spots on the city\'s South Asian food corridor.',
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/blog/halal-restaurants-devon-avenue-chicago' },
 }
 
 const faqs = [
@@ -121,6 +121,10 @@ export default function BlogPost() {
           Devon Avenue is one of the great halal food destinations in the United States. Along a single corridor on Chicago's Far North Side, you'll find Pakistani nihari houses, Hyderabadi biryani, Middle Eastern kebab grills, Nepali momos, and South Asian sweet shops — most of them halal, many within a short walk of one another. This guide covers the halal restaurants on Devon Avenue in our directory, grouped by cuisine so you can plan your visit.
         </p>
       </div>
+
+      <p style={{ margin: '0 0 1.5rem', padding: '0.9rem 1.1rem', background: '#f0fdf4', border: '1px solid #bbf7d0', borderRadius: '10px', color: '#15803d', fontWeight: '600' }}>
+        Want only certified places? <Link href="/neighborhood/devon-ave" style={{ color: '#15803d' }}>See every Devon Avenue restaurant with a current HMS or HFSAA certificate →</Link>
+      </p>
 
       <nav style={{ background: '#f9fafb', border: '1px solid #e5e7eb', borderRadius: '10px', padding: '1rem 1.25rem', marginBottom: '2.5rem' }}>
         <p style={{ margin: '0 0 0.5rem', fontSize: '0.82rem', fontWeight: '700', color: '#888', textTransform: 'uppercase', letterSpacing: '0.05em' }}>In this guide</p>

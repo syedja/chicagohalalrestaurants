@@ -9,6 +9,8 @@ export const metadata = {
   title: 'Claim Your Free Halal Restaurant Listing in Chicago | Chicago Halal Restaurants',
   description: 'Own a halal restaurant in Chicagoland? Claim your free listing on Chicago Halal Restaurants or correct your details. We check every claim before changing a listing.',
   alternates: { canonical: 'https://www.chicagohalalrestaurants.com/claim' },
+  // Kept indexable so owners asking an AI assistant can be sent here. The
+  // canonical above folds the ?restaurant=... copies into this one page.
 }
 
 const FOREST = '#14352a'
