@@ -42,6 +42,7 @@ const plans = [
       'Everything in Free',
       'Highlighted card styling in the directory',
       'Priority placement within your cuisine',
+      'Your own page at chicagohalalrestaurants.com/yourrestaurant with your menu, photos, hours and links',
     ],
     cta: 'Get Featured',
     href: linkOrMailto(STRIPE_FEATURED_URL, 'Featured Listing Request'),
@@ -64,6 +65,7 @@ const faqs = [
   { q: 'Is the Free tier really free, forever?', a: 'Yes. Every halal restaurant can be listed in our directory at no cost, and Zabihah verification is free too. Featured only adds visibility.' },
   { q: 'Can I pay monthly?', a: `Yes. Featured is ${PRICE_FEATURED_MONTHLY.replace('/mo', ' a month')}, month to month. Message us to cancel anytime. Paying yearly (${PRICE_FEATURED.replace('/yr', '')}) saves about 2 months.` },
   { q: 'Can I pay by Zelle instead of card?', a: "Yes — message us on WhatsApp and we'll set that up directly, no online payment required." },
+  { q: 'Do I need to build my own page?', a: "No. Send us your menu, photos and details, and we'll build and publish your Featured page for you." },
   { q: 'Can I upgrade later?', a: 'Yes — start on Free and move up to Featured whenever you\'re ready.' },
   { q: 'What if my certification isn\'t on your list?', a: 'Email us and we\'ll review it. We accept all credible Islamic halal certification bodies.' },
 ]
