@@ -83,7 +83,7 @@ export default function About() {
       <section style={card}>
         <h2 style={h2}>How paid listings work</h2>
         <p style={{ ...p, margin: 0 }}>
-          Restaurants can pay for a Featured or Premium listing. That changes where a restaurant
+          Restaurants can pay for a Featured listing. That changes where a restaurant
           appears and how its listing looks. <strong>Paying never changes a restaurant&apos;s halal label.</strong>
         </p>
       </section>
@@ -99,7 +99,7 @@ export default function About() {
 
       <div style={{ textAlign: 'center', background: '#0b1f18', borderRadius: '16px', padding: '2.25rem 1.5rem' }}>
         <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", color: IVORY, margin: '0 0 0.5rem', fontWeight: 600 }}>Own a halal restaurant?</h2>
-        <p style={{ color: 'rgba(247,243,232,0.7)', margin: '0 0 1.25rem' }}>Listings are free. Featured and Premium are optional.</p>
+        <p style={{ color: 'rgba(247,243,232,0.7)', margin: '0 0 1.25rem' }}>Listings are free. Featured is optional.</p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', justifyContent: 'center', marginBottom: '1rem' }}>
           <Link href="/claim" style={{
             display: 'inline-block', background: GOLD, color: '#0b1f18',
@@ -111,7 +111,7 @@ export default function About() {
             display: 'inline-block', background: 'transparent', color: IVORY, border: '1.5px solid rgba(229,205,125,0.5)',
             padding: '0.8rem 2rem', borderRadius: '8px', textDecoration: 'none', fontWeight: 700, fontSize: '0.95rem',
           }}>
-            See Featured &amp; Premium
+            See Featured
           </Link>
         </div>
         <p style={{ color: 'rgba(247,243,232,0.7)', fontSize: '0.88rem', margin: 0 }}>

@@ -64,7 +64,7 @@ export function GET() {
               type: 'array',
               items: {
                 type: 'object',
-                properties: { name: str, price: str, billing: str, note: { type: ['string', 'null'] }, features: strList },
+                properties: { name: str, price: str, monthly_price: { type: ['string', 'null'] }, note: { type: ['string', 'null'] }, features: strList },
               },
             },
             how_to_claim: {

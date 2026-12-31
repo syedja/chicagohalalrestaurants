@@ -3,7 +3,7 @@
 import { useMemo, useRef, useState, Fragment } from 'react';
 import Link from 'next/link';
 import styles from './RestaurantDirectory.module.css';
-import { CONTACT_EMAIL, PRICE_FEATURED, PRICE_PREMIUM, claimHref, mailtoContact } from '@/lib/siteConfig';
+import { CONTACT_EMAIL, PRICE_FEATURED, PRICE_FEATURED_MONTHLY, claimHref, mailtoContact } from '@/lib/siteConfig';
 import { trackEvent } from '@/components/AnalyticsTracker';
 import { CERT_BODIES, formatCheckedDate, formatMeats, isCertified } from '@/lib/restaurants';
 import CertBadge from '@/components/CertBadge';
@@ -373,7 +373,7 @@ export default function RestaurantDirectory({ restaurants = [] }) {
             Listing is free for every restaurant certified by {certNames}. Send us your certificate and
             we&apos;ll match it to the certifier&apos;s record. Paying buys visibility, never a place on the list.
           </p>
-          <p className={styles.footTiers}>Featured {PRICE_FEATURED} and Premium {PRICE_PREMIUM} available. Accepted certifiers: {CERT_BODIES.map((c) => c.name).join(', ')}.</p>
+          <p className={styles.footTiers}>Featured {PRICE_FEATURED} (or {PRICE_FEATURED_MONTHLY}) available. Accepted certifiers: {CERT_BODIES.map((c) => c.name).join(', ')}.</p>
           <div className={styles.footActions}>
             <Link className={styles.footBtn} href="/claim">
               List or claim your restaurant free
@@ -386,7 +386,7 @@ export default function RestaurantDirectory({ restaurants = [] }) {
             </a>
           </div>
           <a className={styles.footPricingLink} href="/advertise">
-            See Featured &amp; Premium pricing →
+            See Featured pricing →
           </a>
         </div>
         <p className={styles.footLegal}>

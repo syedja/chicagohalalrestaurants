@@ -8,8 +8,8 @@ export function GET() {
   return Response.json({
     source: `${SITE_ORIGIN}/advertise`,
     eligibility: ELIGIBILITY,
-    plans: PLANS.map(({ name, price, note, features }) => ({
-      name, price, billing: name === 'Free' ? 'free' : 'annual', note: note ?? null, features,
+    plans: PLANS.map(({ name, price, monthlyPrice, note, features }) => ({
+      name, price, monthly_price: monthlyPrice ?? null, note: note ?? null, features,
     })),
     how_to_claim: {
       url: `${SITE_ORIGIN}/claim`,

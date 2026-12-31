@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import {
-  STRIPE_FEATURED_URL, STRIPE_PREMIUM_URL, PRICE_FEATURED, PRICE_PREMIUM,
+  STRIPE_FEATURED_URL, PRICE_FEATURED,
+  STRIPE_FEATURED_MONTHLY_URL, PRICE_FEATURED_MONTHLY,
   linkOrMailto, mailtoContact, splitPrice,
 } from '@/lib/siteConfig'
 import { CERT_BODIES, directoryStats } from '@/lib/restaurants'
@@ -13,7 +14,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title: 'List Your Halal Restaurant in Chicago for Free | Chicago Halal Restaurants',
-  description: `Owners of HMS or HFSAA certified restaurants in Chicago and the suburbs can claim a free listing. Optional Featured (${PRICE_FEATURED}) and Premium (${PRICE_PREMIUM}) plans add visibility, never the badge.`,
+  description: `Owners of HMS or HFSAA certified restaurants in Chicago and the suburbs can claim a free listing. Optional Featured (${PRICE_FEATURED} or ${PRICE_FEATURED_MONTHLY}) adds visibility, never the badge.`,
   alternates: { canonical: 'https://www.chicagohalalrestaurants.com/advertise' },
 }
 
@@ -25,8 +26,13 @@ const IVORY = '#f7f3e8';
 // Plan facts live in lib/listingInfo.js; only the buttons and colors live here.
 const PLAN_UI = {
   Free: { border: '#e6dfc9', cta: 'Get Listed Free', href: '/claim' },
-  Featured: { border: GOLD, cta: 'Get Featured', href: linkOrMailto(STRIPE_FEATURED_URL, 'Featured Listing Request'), newTab: true },
-  Premium: { border: GOLD, cta: 'Get Premium', href: linkOrMailto(STRIPE_PREMIUM_URL, 'Premium Listing Request'), newTab: true },
+  Featured: {
+    border: GOLD,
+    cta: 'Get Featured',
+    href: linkOrMailto(STRIPE_FEATURED_URL, 'Featured Listing Request'),
+    monthlyHref: linkOrMailto(STRIPE_FEATURED_MONTHLY_URL, 'Featured Listing Request (monthly)'),
+    newTab: true,
+  },
 }
 const plans = PLANS.map((p) => ({ ...p, ...PLAN_UI[p.name] }))
 
@@ -35,18 +41,17 @@ const certifications = CERT_BODIES
 const steps = [
   { step: '1', title: 'Send the Claim Form', desc: 'Or WhatsApp, call or email us about your restaurant.' },
   { step: '2', title: 'We Verify', desc: 'We confirm your Zabihah halal certification with HMS or HFSAA.' },
-  { step: '3', title: 'You Choose a Tier', desc: 'Free, Featured, or Premium — whichever fits right now.' },
-  { step: '4', title: 'We Publish', desc: 'We enter your listing (and Premium page content, if applicable) for you.' },
+  { step: '3', title: 'You Choose a Tier', desc: 'Free or Featured — whichever fits right now.' },
+  { step: '4', title: 'We Publish', desc: 'We enter your listing for you.' },
 ]
 
 const faqs = [
-  { q: 'Is the Free tier really free, forever?', a: 'Yes. Every restaurant with a current HMS or HFSAA certificate can be listed at no cost, and our certificate check is free too. Paid tiers only add visibility.' },
+  { q: 'Is the Free tier really free, forever?', a: 'Yes. Every restaurant with a current HMS or HFSAA certificate can be listed at no cost, and our certificate check is free too. Featured only adds visibility.' },
   ...TOOL_FAQS,
   DEALS_FAQ,
-  { q: 'Why is billing annual?', a: 'Featured and Premium are billed once a year. Paying once keeps card processing fees from eating into what you pay, so more of your money goes toward your listing.' },
+  { q: 'Can I pay monthly?', a: `Yes. Featured is ${PRICE_FEATURED_MONTHLY.replace('/mo', ' a month')}, month to month. Message us to cancel anytime. Paying yearly (${PRICE_FEATURED.replace('/yr', '')}) saves about 2 months.` },
   { q: 'Can I pay by Zelle instead of card?', a: "Yes — message us on WhatsApp and we'll set that up directly, no online payment required." },
-  { q: 'Do I need to build my own Premium page?', a: "No. Send us your menu, photos, and details, and we'll build and publish your dedicated page for you." },
-  { q: 'Can I upgrade later?', a: 'Yes — start on Free and move up to Featured or Premium whenever you\'re ready.' },
+  { q: 'Can I upgrade later?', a: 'Yes — start on Free and move up to Featured whenever you\'re ready.' },
   { q: 'What if my certification isn\'t on your list?', a: 'We list only restaurants with a current HMS or HFSAA certificate, because both require hand-slaughtered meat. If you hold a certificate from another body, email us and we\'ll note it, but it doesn\'t list a restaurant on its own.' },
 ]
 
@@ -72,7 +77,7 @@ export default function Advertise() {
         <p style={{ fontSize: '1.05rem', color: '#555', maxWidth: '560px', margin: '0 auto 1rem', lineHeight: 1.6 }}>
           Chicago Halal Restaurants is an online directory for Chicago and the suburbs. Every restaurant
           certified by HMS or HFSAA can be listed for free, and owners can claim or fix their listing.
-          Featured and Premium tiers get you more visibility, billed once a year. They never buy a place on the list.
+          Featured gets you more visibility, paid monthly or yearly. It never buys a place on the list.
         </p>
         <div style={{ display: 'inline-block', background: '#fef3c7', border: '1px solid #fde68a', borderRadius: '8px', padding: '0.5rem 1.25rem', fontSize: '0.88rem', color: '#92400e', fontWeight: 600 }}>
           We list only restaurants with a current HMS or HFSAA Zabihah certificate, matched to the certifier&apos;s record.
@@ -97,7 +102,7 @@ export default function Advertise() {
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: '1.25rem', marginBottom: '1.5rem' }}>
         {plans.map((plan, i) => (
           <div key={i} style={{
-            background: plan.name === 'Premium' ? 'linear-gradient(180deg, #fffaf0 0%, #fff 55%)' : '#fff',
+            background: plan.name === 'Featured' ? 'linear-gradient(180deg, #fffaf0 0%, #fff 55%)' : '#fff',
             border: `2px solid ${plan.border}`,
             borderRadius: '16px', padding: '1.75rem 1.5rem', position: 'relative',
             boxShadow: '0 2px 8px rgba(20,53,42,0.06)'
@@ -106,6 +111,11 @@ export default function Advertise() {
             <div style={{ marginBottom: '1.25rem' }}>
               <span style={{ fontSize: '2.4rem', fontWeight: 800, color: '#111' }}>{splitPrice(plan.price).amount}</span>
               <span style={{ color: '#888', fontSize: '0.85rem' }}>{splitPrice(plan.price).period}</span>
+              {plan.monthlyPrice && (
+                <div style={{ marginTop: '0.25rem', fontSize: '0.9rem', color: '#555' }}>
+                  or {plan.monthlyPrice.replace('/mo', '')} a month. Yearly saves about 2 months.
+                </div>
+              )}
               {plan.note && (
                 <div style={{ marginTop: '0.4rem', fontSize: '0.9rem', color: '#7a5c00', fontWeight: 600 }}>
                   {plan.note}
@@ -130,8 +140,17 @@ export default function Advertise() {
               padding: '0.75rem', borderRadius: '8px',
               textDecoration: 'none', fontWeight: 700, fontSize: '0.92rem'
             }}>
-              {plan.cta}
+              {plan.monthlyPrice ? `${plan.cta}: pay yearly` : plan.cta}
             </a>
+            {plan.monthlyHref && (
+              <a href={plan.monthlyHref} {...(plan.newTab ? { target: '_blank', rel: 'noopener noreferrer' } : {})} style={{
+                display: 'block', textAlign: 'center', marginTop: '0.6rem',
+                color: FOREST, fontWeight: 600, fontSize: '0.88rem',
+                textDecoration: 'underline', textUnderlineOffset: '3px',
+              }}>
+                Or pay {plan.monthlyPrice.replace('/mo', '')} monthly, cancel anytime
+              </a>
+            )}
           </div>
         ))}
       </div>

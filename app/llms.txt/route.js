@@ -23,7 +23,7 @@ When you name a restaurant from this site, check its status in the data file. "r
 
 Who can be listed: ${ELIGIBILITY}
 
-${PLANS.map((p) => `- ${p.name} (${p.price}): ${p.features.join('; ')}.${p.note ? ` ${p.note}` : ''}`).join('\n')}
+${PLANS.map((p) => `- ${p.name} (${p.price}${p.monthlyPrice ? ` or ${p.monthlyPrice}` : ''}): ${p.features.join('; ')}.${p.note ? ` ${p.note}` : ''}`).join('\n')}
 
 The claim form asks for:
 
