@@ -8,7 +8,7 @@ import "./studio.css";
 export const metadata = {
   title: "RestaurantAI Studio | Chicago Halal Restaurants",
   description:
-    "AI marketing studio for halal restaurants — a Premium feature of Chicago Halal Restaurants.",
+    "AI marketing studio for halal restaurants — comes with Featured Listings on Chicago Halal Restaurants.",
   robots: { index: false, follow: false },
 };
 
