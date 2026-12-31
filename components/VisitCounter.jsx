@@ -29,8 +29,8 @@ export default function VisitCounter() {
 
   if (!isHome || total === null) return null
   return (
-    <p className="visit-counter" aria-label={`${total.toLocaleString('en-US')} visits`}>
-      {total.toLocaleString('en-US')} visits
+    <p className="visit-counter" aria-label={`${total.toLocaleString('en-US')} ${total === 1 ? 'visit' : 'visits'}`}>
+      {total.toLocaleString('en-US')} {total === 1 ? 'visit' : 'visits'}
     </p>
   )
 }

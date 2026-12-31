@@ -72,9 +72,9 @@ export default function StudioNav() {
         })}
       </div>
       <div className="studio-nav-foot">
-        <span className="studio-premium-badge">Premium</span>
+        <span className="studio-premium-badge">Featured</span>
         <div style={{ marginBottom: 10 }}>
-          {user?.restaurantName || user?.email || "Included with your Premium listing"}
+          {user?.restaurantName || user?.email || "Included with your Featured Listing"}
         </div>
         <button
           type="button"

@@ -36,7 +36,7 @@ export default function StudioPromo() {
           marginBottom: 12,
         }}
       >
-        New · Premium feature
+        New · Comes with Featured Listings
       </div>
       <h2
         style={{
@@ -58,8 +58,8 @@ export default function StudioPromo() {
         }}
       >
         One-click Ramadan, Eid, Jummah, and catering campaigns — posts and branded
-        promo graphics written in your restaurant&apos;s voice. Included with Premium
-        listings.
+        promo graphics written in your restaurant&apos;s voice. Comes with Featured
+        Listings.
       </p>
       <Link
         href="/marketing-studio"

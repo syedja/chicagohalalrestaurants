@@ -8,7 +8,7 @@ import "./marketing-studio.css";
 export const metadata = {
   title: "AI Marketing Studio for Halal Restaurants | Chicago Halal Restaurants",
   description:
-    "RestaurantAI Studio writes your Instagram, Facebook, Google Business, and WhatsApp marketing — plus branded promo graphics — built for halal restaurants. Included with Premium listings on Chicago Halal Restaurants.",
+    "RestaurantAI Studio writes your Instagram, Facebook, Google Business, and WhatsApp marketing — plus branded promo graphics — built for halal restaurants. Comes with Featured Listings on Chicago Halal Restaurants.",
   alternates: {
     canonical: "https://www.chicagohalalrestaurants.com/marketing-studio",
   },
@@ -24,7 +24,7 @@ export const metadata = {
 const FAQS = [
   {
     q: "What is RestaurantAI Studio?",
-    a: "RestaurantAI Studio is an AI marketing tool for halal restaurants, included with Premium listings on ChicagoHalalRestaurants.com. It learns your restaurant from your website or profile, then writes ready-to-post Instagram captions, Facebook posts, Google Business updates, WhatsApp messages, and SMS — and creates branded promo graphics with your real details.",
+    a: "RestaurantAI Studio is an AI marketing tool for halal restaurants, and it comes with Featured Listings on ChicagoHalalRestaurants.com. It learns your restaurant from your website or profile, then writes ready-to-post Instagram captions, Facebook posts, Google Business updates, WhatsApp messages, and SMS — and creates branded promo graphics with your real details.",
   },
   {
     q: "How is it different from using ChatGPT or other AI tools?",
@@ -36,7 +36,7 @@ const FAQS = [
   },
   {
     q: "How do I get access?",
-    a: "The Studio is included with a Premium listing on ChicagoHalalRestaurants.com. Visit the Advertise page to see plans, or start with the free Restaurant Visibility Report to see how your listing performs today.",
+    a: "The Studio comes with Featured Listings on ChicagoHalalRestaurants.com. Visit the Advertise page to see plans, or start with the free Restaurant Visibility Report to see how your listing performs today.",
   },
 ];
 
@@ -59,7 +59,7 @@ function jsonLd() {
           audienceType: "Halal restaurant owners",
         },
         description:
-          "AI-written social posts, WhatsApp messages, review replies, and branded promo graphics for halal restaurants, included with Premium directory listings.",
+          "AI-written social posts, WhatsApp messages, review replies, and branded promo graphics for halal restaurants, comes with Featured directory listings.",
         url: "https://www.chicagohalalrestaurants.com/marketing-studio",
       },
       {
@@ -83,7 +83,7 @@ export default function MarketingStudioPage() {
       />
 
       <section className="ms-hero">
-        <div className="ms-badge">Included with Premium listings</div>
+        <div className="ms-badge">Comes with Featured Listings</div>
         <h1>Your restaurant&apos;s marketing, written for you</h1>
         <p>
           RestaurantAI Studio learns your restaurant — menu, story, voice — and writes
@@ -93,7 +93,7 @@ export default function MarketingStudioPage() {
         </p>
         <div className="ms-row">
           <Link href="/advertise" className="ms-btn primary">
-            See Premium plans
+            See Featured Listings
           </Link>
           <Link href="/grade" className="ms-btn ghost">
             Start with a free visibility report
@@ -174,7 +174,7 @@ export default function MarketingStudioPage() {
       <section className="ms-cta">
         <h2>Own a halal restaurant?</h2>
         <p>
-          The Studio is included with Premium listings on ChicagoHalalRestaurants.com.
+          The Studio comes with Featured Listings on ChicagoHalalRestaurants.com.
         </p>
         <div className="ms-row">
           <Link href="/advertise" className="ms-btn primary">
