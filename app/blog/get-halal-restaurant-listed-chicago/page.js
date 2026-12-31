@@ -20,7 +20,7 @@ const faqs = [
   },
   {
     question: 'What listing options are there?',
-    answer: `Every restaurant with a current HMS or HFSAA Zabihah certificate can be listed for free, badge included. Featured (${PRICE_FEATURED} or ${PRICE_FEATURED_MONTHLY}) adds highlighted styling and priority placement. See the For Restaurant Owners page for full details.`,
+    answer: `Every restaurant with a current HMS or HFSAA Zabihah certificate can be listed for free, badge included. Featured (${PRICE_FEATURED} or ${PRICE_FEATURED_MONTHLY}) adds highlighted styling, priority placement and your own page with your menu, photos and hours. See the For Restaurant Owners page for full details.`,
   },
   {
     question: 'What is AEO and why does it matter for halal restaurants?',
@@ -229,7 +229,7 @@ export default function BlogPost() {
         </p>
         <ul style={{ color: '#444', lineHeight: 1.75, marginBottom: '1.5rem', paddingLeft: '1.25rem' }}>
           <li><strong>Free</strong> — listed in the searchable directory with your name, cuisine and neighborhood.</li>
-          <li><strong>Featured ({PRICE_FEATURED} or {PRICE_FEATURED_MONTHLY})</strong> — everything in Free, plus highlighted styling and priority placement.</li>
+          <li><strong>Featured ({PRICE_FEATURED} or {PRICE_FEATURED_MONTHLY})</strong> — everything in Free, plus highlighted styling, priority placement and your own page with your menu, photos and hours.</li>
         </ul>
         <div style={{ textAlign: 'center' }}>
           <Link href="/advertise" style={{

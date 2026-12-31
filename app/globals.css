@@ -63,3 +63,12 @@
   text-align: center;
 }
 .renewal-notice a { color: #6B4A00; text-decoration: underline; text-underline-offset: 3px; margin-left: 4px; }
+
+/* Subtle homepage visit counter (bottom left) */
+.visit-counter {
+  margin: 1rem 0 0;
+  text-align: left;
+  font: 400 12px/1.4 Inter, system-ui, sans-serif;
+  color: #9ca3af;
+  font-variant-numeric: tabular-nums;
+}

@@ -51,6 +51,7 @@ const faqs = [
   DEALS_FAQ,
   { q: 'Can I pay monthly?', a: `Yes. Featured is ${PRICE_FEATURED_MONTHLY.replace('/mo', ' a month')}, month to month. Message us to cancel anytime. Paying yearly (${PRICE_FEATURED.replace('/yr', '')}) saves about 2 months.` },
   { q: 'Can I pay by Zelle instead of card?', a: "Yes — message us on WhatsApp and we'll set that up directly, no online payment required." },
+  { q: 'Do I need to build my own page?', a: "No. Send us your menu, photos and details, and we'll build and publish your Featured page for you." },
   { q: 'Can I upgrade later?', a: 'Yes — start on Free and move up to Featured whenever you\'re ready.' },
   { q: 'What if my certification isn\'t on your list?', a: 'We list only restaurants with a current HMS or HFSAA certificate, because both require hand-slaughtered meat. If you hold a certificate from another body, email us and we\'ll note it, but it doesn\'t list a restaurant on its own.' },
 ]

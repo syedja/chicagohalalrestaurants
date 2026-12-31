@@ -5045,5 +5045,35 @@
         "note": "Listed: on the HFSAA Chicago certified store directory"
       }
     ]
+  },
+  {
+    "name": "Villa Palermo Halal Pizza",
+    "address": "2154 W Devon Ave, Chicago, IL 60659, USA",
+    "neighborhood": "devon-ave",
+    "zip": "60659",
+    "cuisine": "american",
+    "rating": null,
+    "certified_halal": true,
+    "family_friendly": false,
+    "delivery_available": true,
+    "listingStatus": "listed",
+    "certStatus": "certified",
+    "certBody": "HMS",
+    "certNumber": "HMS #3333",
+    "certValidThrough": "2026-12-31",
+    "certMeats": [
+      "Chicken",
+      "Beef"
+    ],
+    "certCheckedAt": "2026-12-30",
+    "certEvidenceUrl": "https://hmsusa.org/certified-detail/villa-palermo",
+    "town": "Chicago (Devon Ave)",
+    "reviewNote": "Owner asked to be listed (email, Dec 5, 2026). Listing decided by the HMS record only. HMS certifies Chicken and Beef; the owner's 'all meats' is not used.",
+    "statusLog": [
+      {
+        "date": "2026-12-30",
+        "note": "Listed: on the HMS list as HMS #3333, valid through 2026-12-31 (Chicken, Beef)"
+      }
+    ]
   }
 ]

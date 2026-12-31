@@ -2,6 +2,7 @@ import { Analytics } from '@vercel/analytics/next';
 import Link from 'next/link';
 import Script from 'next/script';
 import AnalyticsTracker from '@/components/AnalyticsTracker';
+import VisitCounter from '@/components/VisitCounter';
 import { FeedbackBand } from '@/components/FeedbackForms';
 import './globals.css';
 
@@ -108,6 +109,7 @@ export default function RootLayout({ children }) {
           <Link href="/advertise" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
             For restaurant owners: claim or fix your listing →
           </Link>
+          <VisitCounter />
         </footer>
         <Analytics />
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
