@@ -3,8 +3,8 @@ import SeoCheckupClient from './SeoCheckupClient';
 const URL_BASE = 'https://www.chicagohalalrestaurants.com/seo';
 
 export const metadata = {
-  title: 'Free Halal Restaurant SEO Checkup | Chicago Halal Restaurants',
-  description: 'Is Google sending hungry customers to your halal restaurant? Enter your website and get a free SEO score in 15 seconds, with simple fixes for Google search and Maps.',
+  title: 'Free SEO Checkup for Halal Restaurants in Chicago',
+  description: 'Is Google sending customers to your halal restaurant? Get a free SEO score in 15 seconds, with simple fixes for Google search and Maps.',
   alternates: { canonical: URL_BASE },
   openGraph: {
     title: 'Is Google sending you hungry customers? Free Halal SEO Checkup',

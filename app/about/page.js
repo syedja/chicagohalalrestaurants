@@ -51,8 +51,9 @@ export default function About() {
       <section style={card}>
         <h2 style={h2}>Where our listings come from</h2>
         <p style={{ ...p, margin: 0 }}>
-          The directory was built from public listings of halal restaurants in Chicago and the
-          suburbs. Restaurant owners can claim their listing or correct their details at any time.
+          We start from the HMS and HFSAA lists of certified Chicagoland restaurants and list a restaurant only
+          after its name and address match the certifier&apos;s record. Owners can claim their listing or
+          correct their details at any time.
         </p>
       </section>
 
@@ -68,7 +69,8 @@ export default function About() {
           <div style={{ display: 'flex', gap: '0.9rem', alignItems: 'flex-start', flexWrap: 'wrap' }}>
             <CertBadge certified={false} compact />
             <div style={{ color: '#4A5A51', fontSize: '0.92rem', lineHeight: 1.6, flex: '1 1 240px' }}>
-              Listed as halal, but we haven&apos;t seen a certificate yet. Please confirm with the restaurant.
+              We haven&apos;t confirmed a certificate, so the restaurant is not in the directory. It may be on the{' '}
+              <Link href="/not-listed-yet" style={{ color: FOREST, fontWeight: 600 }}>not listed yet</Link> page.
             </div>
           </div>
         </div>

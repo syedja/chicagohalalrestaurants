@@ -9,7 +9,8 @@ export const revalidate = 86400
 
 export const metadata = {
   title: 'How to Get Your Halal Restaurant Found Online in Chicago',
-  description: 'A practical guide for halal restaurant owners in Chicago on how to improve online visibility, attract more customers, and get listed on halal directories. Includes tips on Google, Yelp, and verified halal listings.',
+  description: 'How halal restaurant owners in Chicago can show up on Google and Yelp, reach more customers and get listed on verified halal directories.',
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/blog/get-halal-restaurant-listed-chicago' },
 }
 
 const faqs = [
@@ -19,19 +20,19 @@ const faqs = [
   },
   {
     question: 'What listing options are there?',
-    answer: `Every halal restaurant can be listed for free. Featured (${PRICE_FEATURED} or ${PRICE_FEATURED_MONTHLY}) adds highlighted styling, priority placement and your own page with your menu, photos and hours. See the For Restaurant Owners page for full details.`,
+    answer: `Every restaurant with a current HMS or HFSAA Zabihah certificate can be listed for free, badge included. Featured (${PRICE_FEATURED} or ${PRICE_FEATURED_MONTHLY}) adds highlighted styling, priority placement and your own page with your menu, photos and hours. See the For Restaurant Owners page for full details.`,
   },
   {
     question: 'What is AEO and why does it matter for halal restaurants?',
-    answer: 'AEO stands for Answer Engine Optimization. As more diners use AI tools like ChatGPT, Perplexity, and Google\'s AI Overview to find restaurant recommendations, the restaurants that appear in those AI-generated answers get significant traffic. AEO involves adding structured data markup (JSON-LD) to your listing that signals to AI systems exactly what your restaurant is, where it is, and what certifications it holds — making it far more likely to be cited in an AI answer.',
+    answer: 'AEO stands for Answer Engine Optimization. As more diners use AI tools like ChatGPT, Perplexity, and Google\'s AI Overview to find restaurant recommendations, the restaurants that appear in those AI-generated answers get significant traffic. AEO involves adding structured data markup (JSON-LD) to your listing that signals to AI systems exactly what your restaurant is, where it is, and what certifications it holds, which makes your details easier to read correctly. It does not guarantee that an AI tool will name you.',
   },
   {
     question: 'How long does it take to see results from a verified listing?',
-    answer: 'You should see your listing live on the site within 24-48 hours of signing up. Search engine indexing typically takes 1-2 weeks. For AI Answer Engine results, timing varies — Google AI Overview and Perplexity typically surface structured data within 2-4 weeks of indexing. Most restaurant owners report noticeably more calls and walk-ins referencing the directory within the first month.',
+    answer: 'You should see your listing live on the site within 24-48 hours of signing up. Search engines and AI tools pick up new pages on their own schedule, and none of them promises a date or a result.',
   },
   {
     question: 'Do I need to be HFSAA or HMS certified to get listed?',
-    answer: 'No. Any halal restaurant can claim a Free or Featured listing. However, if you are HFSAA or HMS certified, your certification badge will be displayed prominently on your listing — which significantly increases trust with observant Muslim diners who specifically look for third-party certification. Uncertified listings are labeled accordingly.',
+    answer: 'Yes. We list only restaurants with a current HMS or HFSAA certificate, and we match it to the certifier\'s own record first. Paying for Featured does not change that.',
   },
   {
     question: 'What information do I need to provide for a listing?',
@@ -159,10 +160,9 @@ export default function BlogPost() {
         </p>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: '1rem', marginBottom: '1.5rem' }}>
           {[
-            ['✓ Certification badge displayed', 'Your HFSAA or HMS certification is shown prominently on your listing, distinguishing you from unverified listings.'],
-            ['✓ Complete contact information', 'Phone number, hours, and address verified and kept current — reducing the friction between a diner finding you and walking in.'],
-            ['✓ Restaurant description', 'A detailed description of your cuisine, specialties, and what makes your restaurant worth visiting.'],
-            ['✓ Priority placement', 'Verified listings appear above unverified listings in search results within the directory.'],
+            ['✓ Certification badge displayed', 'Your HFSAA or HMS certification is shown prominently on your listing, with the date we checked it.'],
+            ['✓ Address and directions', 'Your address, with a link to directions, so a diner can go straight from the listing to your door.'],
+            ['✓ Meats covered', 'Which meats your certificate covers, when the certifier publishes it, with a link to the certifier record.'],
           ].map(([title, text]) => (
             <div key={title} style={{ background: '#f0fdf4', border: '1px solid #bbf7d0', borderRadius: '10px', padding: '1.25rem' }}>
               <p style={{ margin: '0 0 0.4rem', fontWeight: '700', color: '#15803d', fontSize: '0.9rem' }}>{title}</p>
@@ -191,7 +191,7 @@ export default function BlogPost() {
         </div>
 
         <p style={{ color: '#444', lineHeight: 1.75 }}>
-          This is an early-mover advantage. Most halal restaurants in Chicago have no AEO in place at all. The first restaurants to implement it will dominate AI search results for halal food queries in their area for years to come.
+          No one can promise a place in AI answers. Clear, accurate and consistent details on your own website, your Google Business Profile and the directories you appear in give these tools the best chance of getting your restaurant right.
         </p>
       </section>
 
@@ -229,7 +229,7 @@ export default function BlogPost() {
         </p>
         <ul style={{ color: '#444', lineHeight: 1.75, marginBottom: '1.5rem', paddingLeft: '1.25rem' }}>
           <li><strong>Free</strong> — listed in the searchable directory with your name, cuisine and neighborhood.</li>
-          <li><strong>Featured ({PRICE_FEATURED} or {PRICE_FEATURED_MONTHLY})</strong> — highlighted styling, priority placement and your own page with your menu, photos and hours.</li>
+          <li><strong>Featured ({PRICE_FEATURED} or {PRICE_FEATURED_MONTHLY})</strong> — everything in Free, plus highlighted styling, priority placement and your own page with your menu, photos and hours.</li>
         </ul>
         <div style={{ textAlign: 'center' }}>
           <Link href="/advertise" style={{
@@ -260,7 +260,7 @@ export default function BlogPost() {
       </section>
 
       <p style={{ fontSize: '0.8rem', color: '#aaa', lineHeight: 1.6, borderTop: '1px solid #eee', paddingTop: '1.5rem' }}>
-        Chicago Halal Restaurants is an independent halal restaurant directory serving the Chicagoland area. Listing prices and features are subject to change. Halal certification verification is the responsibility of the restaurant owner — we display certification information as provided by the listing holder.
+        Chicago Halal Restaurants is an independent halal restaurant directory serving the Chicagoland area. Listing prices and features are subject to change. We match each listing to the HMS or HFSAA record and show the date we checked.
       </p>
 
       <footer style={{ textAlign: 'center', color: '#aaa', fontSize: '0.82rem', paddingTop: '1rem', borderTop: '1px solid #eee' }}>

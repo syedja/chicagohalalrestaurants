@@ -4,6 +4,7 @@ import Link from 'next/link'
 export const metadata = {
   title: 'Best Halal Fried Chicken & Burgers in Chicago',
   description: 'Find the best halal fried chicken and burger restaurants in Chicago and suburbs. Zabihah halal smash burgers, hot chicken, wings, and broast across Chicagoland.',
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/blog/halal-fried-chicken-burgers-chicago' },
 }
 
 const faqs = [

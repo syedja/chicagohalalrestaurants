@@ -3,10 +3,14 @@ import {
   CLAIM_FORM_URL, CLAIM_FORM_PREFILL_PARAM, isRealUrl, mailtoContact,
 } from '@/lib/siteConfig'
 
+import { CLAIM_CHECKLIST, TOOL_FAQS } from '@/lib/listingInfo'
+
 export const metadata = {
-  title: 'Claim Your Restaurant Listing | Chicago Halal Restaurants',
+  title: 'Claim Your Free Halal Restaurant Listing in Chicago | Chicago Halal Restaurants',
   description: 'Own a halal restaurant in Chicagoland? Claim your free listing on Chicago Halal Restaurants or correct your details. We check every claim before changing a listing.',
   alternates: { canonical: 'https://www.chicagohalalrestaurants.com/claim' },
+  // Kept indexable so owners asking an AI assistant can be sent here. The
+  // canonical above folds the ?restaurant=... copies into this one page.
 }
 
 const FOREST = '#14352a'
@@ -61,7 +65,7 @@ export default async function ClaimPage({ searchParams }) {
           Claim your listing
         </h1>
         <p style={{ fontSize: '1.05rem', color: '#555', maxWidth: '560px', margin: '0 auto', lineHeight: 1.6 }}>
-          Own a halal restaurant in Chicagoland? Claim your free listing or correct your details. We check every claim before changing a listing.
+          Own an HMS or HFSAA certified restaurant in Chicagoland? Claim your free listing or correct your details. We check every claim before changing a listing.
         </p>
       </div>
 
@@ -70,6 +74,18 @@ export default async function ClaimPage({ searchParams }) {
           Claiming: <strong style={{ color: FOREST }}>{restaurant}</strong>
         </div>
       )}
+
+      <section style={{ background: '#fff', border: '1px solid #e6dfc9', borderRadius: '12px', padding: '1.25rem 1.5rem', marginBottom: '1.25rem' }}>
+        <h2 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#111', margin: '0 0 0.5rem' }}>What the form asks for</h2>
+        <ul style={{ margin: 0, paddingLeft: '1.2rem', color: '#444', fontSize: '0.95rem', lineHeight: 1.7 }}>
+          {CLAIM_CHECKLIST.map((item) => <li key={item}>{item}</li>)}
+        </ul>
+        <p style={{ margin: '0.75rem 0 0', color: '#444', fontSize: '0.95rem', lineHeight: 1.6 }}>
+          Rather not use the form? Send the same details by{' '}
+          <a href={emailHref} style={{ color: FOREST, fontWeight: 600 }}>email</a> or{' '}
+          <a href="https://wa.me/16302104365" target="_blank" rel="noopener noreferrer" style={{ color: FOREST, fontWeight: 600 }}>WhatsApp (630) 210-4365</a>.
+        </p>
+      </section>
 
       {embedUrl ? (
         <>
@@ -97,6 +113,15 @@ export default async function ClaimPage({ searchParams }) {
           </a>
         </div>
       )}
+
+      <section style={{ marginTop: '2rem' }}>
+        {TOOL_FAQS.map((f) => (
+          <div key={f.q}>
+            <h2 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#111', margin: '0 0 0.35rem' }}>{f.q}</h2>
+            <p style={{ margin: 0, color: '#555', fontSize: '0.95rem', lineHeight: 1.6 }}>{f.a}</p>
+          </div>
+        ))}
+      </section>
 
       <p style={{ textAlign: 'center', color: '#888', fontSize: '0.85rem', marginTop: '2rem' }}>
         Want more visibility? <Link href="/advertise" style={{ color: FOREST, fontWeight: 600 }}>See Featured options →</Link>

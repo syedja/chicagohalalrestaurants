@@ -2,17 +2,20 @@ import Link from 'next/link'
 import {
   STRIPE_FEATURED_URL, PRICE_FEATURED,
   STRIPE_FEATURED_MONTHLY_URL, PRICE_FEATURED_MONTHLY,
-  FOUNDING_PARTNER_NOTE, linkOrMailto, mailtoContact, splitPrice,
+  linkOrMailto, mailtoContact, splitPrice,
 } from '@/lib/siteConfig'
 import { CERT_BODIES, directoryStats } from '@/lib/restaurants'
+import { DEALS_FAQ, PLANS, TOOL_FAQS } from '@/lib/listingInfo'
+import { faqSchema, jsonLd } from '@/app/lib/schema'
 import allRestaurants from '../data/restaurants.json'
 
 // Counts come from the data and refresh daily.
 export const revalidate = 86400
 
 export const metadata = {
-  title: 'List Your Restaurant | Chicago Halal Restaurants',
-  description: 'Free listing and free Zabihah verification for every halal restaurant in Chicagoland. Featured buys visibility, never the badge.',
+  title: 'List Your Halal Restaurant in Chicago for Free | Chicago Halal Restaurants',
+  description: `Owners of HMS or HFSAA certified restaurants in Chicago and the suburbs can claim a free listing. Optional Featured (${PRICE_FEATURED} or ${PRICE_FEATURED_MONTHLY}) adds visibility, never the badge.`,
+  alternates: { canonical: 'https://www.chicagohalalrestaurants.com/advertise' },
 }
 
 const FOREST = '#14352a';
@@ -20,60 +23,44 @@ const FOREST_DEEP = '#0b1f18';
 const GOLD = '#c9a227';
 const IVORY = '#f7f3e8';
 
-const plans = [
-  {
-    name: 'Free',
-    price: '$0',
-    border: '#e6dfc9',
-    features: [
-      'Zabihah certified badge once we confirm your certificate',
-      'Listed in the searchable directory',
-      'Name, cuisine & neighborhood shown',
-    ],
-    cta: 'Get Listed Free',
-    href: '/claim',
-  },
-  {
-    name: 'Featured',
-    price: PRICE_FEATURED,
-    note: FOUNDING_PARTNER_NOTE,
+// Plan facts live in lib/listingInfo.js; only the buttons and colors live here.
+const PLAN_UI = {
+  Free: { border: '#e6dfc9', cta: 'Get Listed Free', href: '/claim' },
+  Featured: {
     border: GOLD,
-    features: [
-      'Everything in Free',
-      'Highlighted card styling in the directory',
-      'Priority placement within your cuisine',
-      'Your own page at chicagohalalrestaurants.com/yourrestaurant with your menu, photos, hours and links',
-    ],
     cta: 'Get Featured',
     href: linkOrMailto(STRIPE_FEATURED_URL, 'Featured Listing Request'),
-    monthlyPrice: PRICE_FEATURED_MONTHLY,
     monthlyHref: linkOrMailto(STRIPE_FEATURED_MONTHLY_URL, 'Featured Listing Request (monthly)'),
     newTab: true,
   },
-]
+}
+const plans = PLANS.map((p) => ({ ...p, ...PLAN_UI[p.name] }))
 
 const certifications = CERT_BODIES
 
 const steps = [
-  { step: '1', title: 'Message Us', desc: 'WhatsApp, call, or email — tell us about your restaurant.' },
-  { step: '2', title: 'We Verify', desc: 'We confirm your Zabihah halal certification with one of our accepted bodies.' },
+  { step: '1', title: 'Send the Claim Form', desc: 'Or WhatsApp, call or email us about your restaurant.' },
+  { step: '2', title: 'We Verify', desc: 'We confirm your Zabihah halal certification with HMS or HFSAA.' },
   { step: '3', title: 'You Choose a Tier', desc: 'Free or Featured — whichever fits right now.' },
   { step: '4', title: 'We Publish', desc: 'We enter your listing for you.' },
 ]
 
 const faqs = [
-  { q: 'Is the Free tier really free, forever?', a: 'Yes. Every halal restaurant can be listed in our directory at no cost, and Zabihah verification is free too. Featured only adds visibility.' },
+  { q: 'Is the Free tier really free, forever?', a: 'Yes. Every restaurant with a current HMS or HFSAA certificate can be listed at no cost, and our certificate check is free too. Featured only adds visibility.' },
+  ...TOOL_FAQS,
+  DEALS_FAQ,
   { q: 'Can I pay monthly?', a: `Yes. Featured is ${PRICE_FEATURED_MONTHLY.replace('/mo', ' a month')}, month to month. Message us to cancel anytime. Paying yearly (${PRICE_FEATURED.replace('/yr', '')}) saves about 2 months.` },
   { q: 'Can I pay by Zelle instead of card?', a: "Yes — message us on WhatsApp and we'll set that up directly, no online payment required." },
   { q: 'Do I need to build my own page?', a: "No. Send us your menu, photos and details, and we'll build and publish your Featured page for you." },
   { q: 'Can I upgrade later?', a: 'Yes — start on Free and move up to Featured whenever you\'re ready.' },
-  { q: 'What if my certification isn\'t on your list?', a: 'Email us and we\'ll review it. We accept all credible Islamic halal certification bodies.' },
+  { q: 'What if my certification isn\'t on your list?', a: 'We list only restaurants with a current HMS or HFSAA certificate, because both require hand-slaughtered meat. If you hold a certificate from another body, email us and we\'ll note it, but it doesn\'t list a restaurant on its own.' },
 ]
 
 export default function Advertise() {
   const stats = directoryStats(allRestaurants)
   return (
     <main style={{ maxWidth: '860px', margin: '0 auto', padding: '2rem 1rem 4rem', fontFamily: "'Inter', system-ui, sans-serif", color: '#1d221f' }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(faqSchema(faqs)) }} />
       <Link href="/" style={{ color: FOREST, textDecoration: 'none', fontSize: '0.9rem', fontWeight: 600 }}>← Back to Directory</Link>
 
       {/* Hero */}
@@ -86,11 +73,12 @@ export default function Advertise() {
           For Restaurant Owners
         </p>
         <h1 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: 'clamp(1.9rem, 5vw, 2.6rem)', fontWeight: 600, color: '#111', margin: '0 0 0.75rem' }}>
-          Get your restaurant found.
+          List your halal restaurant in Chicago for free
         </h1>
         <p style={{ fontSize: '1.05rem', color: '#555', maxWidth: '560px', margin: '0 auto 1rem', lineHeight: 1.6 }}>
-          Every restaurant certified by HMS or HFSAA can be listed for free.
-          Featured gets you more visibility, paid monthly or yearly. They never buy a place on the list.
+          Chicago Halal Restaurants is an online directory for Chicago and the suburbs. Every restaurant
+          certified by HMS or HFSAA can be listed for free, and owners can claim or fix their listing.
+          Featured gets you more visibility, paid monthly or yearly. It never buys a place on the list.
         </p>
         <div style={{ display: 'inline-block', background: '#fef3c7', border: '1px solid #fde68a', borderRadius: '8px', padding: '0.5rem 1.25rem', fontSize: '0.88rem', color: '#92400e', fontWeight: 600 }}>
           We list only restaurants with a current HMS or HFSAA Zabihah certificate, matched to the certifier&apos;s record.
@@ -223,8 +211,15 @@ export default function Advertise() {
         <h2 style={{ fontFamily: "'Fraunces', Georgia, serif", color: IVORY, margin: '0 0 0.5rem', fontWeight: 600 }}>Ready to be found?</h2>
         <p style={{ color: 'rgba(247,243,232,0.7)', margin: '0 0 1.25rem' }}>Let's talk about your restaurant — no cost, no pressure.</p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', justifyContent: 'center', marginBottom: '1rem' }}>
-          <a href={mailtoContact()} style={{
+          <Link href="/claim" style={{
             display: 'inline-block', background: GOLD, color: FOREST_DEEP,
+            padding: '0.8rem 2rem', borderRadius: '8px', textDecoration: 'none',
+            fontWeight: 700, fontSize: '0.95rem'
+          }}>
+            Claim your free listing
+          </Link>
+          <a href={mailtoContact()} style={{
+            display: 'inline-block', background: 'transparent', color: IVORY, border: '1.5px solid rgba(229,205,125,0.5)',
             padding: '0.8rem 2rem', borderRadius: '8px', textDecoration: 'none',
             fontWeight: 700, fontSize: '0.95rem'
           }}>

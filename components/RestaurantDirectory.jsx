@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useRef, useState, Fragment } from 'react';
+import Link from 'next/link';
 import styles from './RestaurantDirectory.module.css';
 import { CONTACT_EMAIL, PRICE_FEATURED, PRICE_FEATURED_MONTHLY, claimHref, mailtoContact } from '@/lib/siteConfig';
 import { trackEvent } from '@/components/AnalyticsTracker';
@@ -81,7 +82,7 @@ function mapsUrl(address) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
 }
 
-export default function RestaurantDirectory({ restaurants = [] }) {
+export default function RestaurantDirectory({ restaurants = [], areas = [] }) {
   const [query, setQuery] = useState('');
   const [cuisineFilter, setCuisineFilter] = useState('All');
   const [certFilter, setCertFilter] = useState('All');
@@ -340,6 +341,22 @@ export default function RestaurantDirectory({ restaurants = [] }) {
         )}
       </main>
 
+      {/* ============ BROWSE LINKS ============ */}
+      <nav className={styles.browse} aria-label="Browse by area and cuisine">
+        <h2 className={styles.browseTitle}>Browse by area</h2>
+        <ul className={styles.browseList}>
+          {areas.map((a) => (
+            <li key={a.slug}><a href={`/neighborhood/${a.slug}`}>Halal in {a.label} ({a.count})</a></li>
+          ))}
+        </ul>
+        <h2 className={styles.browseTitle}>Browse by cuisine</h2>
+        <ul className={styles.browseList}>
+          {cuisines.map((c) => (
+            <li key={c.value}><a href={`/${c.value}/chicago`}>Halal {c.label}</a></li>
+          ))}
+        </ul>
+      </nav>
+
       {/* ============ FOOTER ============ */}
       <footer className={styles.foot}>
         <div className={styles.footCard}>
@@ -351,7 +368,10 @@ export default function RestaurantDirectory({ restaurants = [] }) {
           </p>
           <p className={styles.footTiers}>Featured {PRICE_FEATURED} (or {PRICE_FEATURED_MONTHLY}) available. Accepted certifiers: {CERT_BODIES.map((c) => c.name).join(', ')}.</p>
           <div className={styles.footActions}>
-            <a className={styles.footBtn} href="https://wa.me/16302104365" target="_blank" rel="noopener noreferrer">
+            <Link className={styles.footBtn} href="/claim">
+              List or claim your restaurant free
+            </Link>
+            <a className={`${styles.footBtn} ${styles.footBtnGhost}`} href="https://wa.me/16302104365" target="_blank" rel="noopener noreferrer">
               WhatsApp us · (630) 210-4365
             </a>
             <a className={`${styles.footBtn} ${styles.footBtnGhost}`} href={mailtoContact()}>
@@ -404,51 +424,50 @@ function Card({ r, open, onToggle }) {
         </span>
       </button>
 
-      {open && (
-        <div className={styles.detail}>
-          <p className={styles.addr}>{r.address}</p>
-          <p className={styles.addr}>{scopeLine(r)}</p>
-          <p className={styles.addr}>
-            {r.certNumber ? `${r.certNumber}. ` : ''}
-            {validThrough ? `Valid through ${validThrough}. ` : ''}
-            {checked ? `Checked on the ${r.certBody} list ${checked}.` : ''}
+      {/* Always in the HTML, so crawlers can read the address and certificate. */}
+      <div className={styles.detail} hidden={!open}>
+        <p className={styles.addr}>{r.address}</p>
+        <p className={styles.addr}>{scopeLine(r)}</p>
+        <p className={styles.addr}>
+          {r.certNumber ? `${r.certNumber}. ` : ''}
+          {validThrough ? `Valid through ${validThrough}. ` : ''}
+          {checked ? `Checked on the ${r.certBody} list ${checked}.` : ''}
+        </p>
+        {r.alsoCertifiedBy.map((a) => (
+          <p key={a.certBody} className={styles.addr}>
+            Also certified by {a.certBody}
+            {a.certNumber ? ` (${a.certNumber}` : ''}
+            {a.certNumber && a.certValidThrough ? `, valid through ${formatCheckedDate(a.certValidThrough)})` : a.certNumber ? ')' : ''}
+            {formatMeats(a.certMeats) ? `: ${formatMeats(a.certMeats)}` : ''}.
           </p>
-          {r.alsoCertifiedBy.map((a) => (
-            <p key={a.certBody} className={styles.addr}>
-              Also certified by {a.certBody}
-              {a.certNumber ? ` (${a.certNumber}` : ''}
-              {a.certNumber && a.certValidThrough ? `, valid through ${formatCheckedDate(a.certValidThrough)})` : a.certNumber ? ')' : ''}
-              {formatMeats(a.certMeats) ? `: ${formatMeats(a.certMeats)}` : ''}.
-            </p>
-          ))}
-          {r.renewalPending && (
-            <p className={styles.addr}>
-              This {r.certBody} certificate ended {validThrough}. {r.certBody} hasn&apos;t posted the renewal yet, so we&apos;re
-              rechecking. Ask the restaurant before ordering.
-            </p>
-          )}
-          {r.rechecking && (
-            <p className={styles.addr}>
-              This restaurant is no longer shown as certified on the {r.certBody} list. We&apos;re checking it with {r.certBody} again.
-            </p>
-          )}
-          <div className={styles.detailActions}>
-            <a href={mapsUrl(r.address)} target="_blank" rel="noopener noreferrer" className={styles.dir}>
-              Directions →
+        ))}
+        {r.renewalPending && (
+          <p className={styles.addr}>
+            This {r.certBody} certificate ended {validThrough}. {r.certBody} hasn&apos;t posted the renewal yet, so we&apos;re
+            rechecking. Ask the restaurant before ordering.
+          </p>
+        )}
+        {r.rechecking && (
+          <p className={styles.addr}>
+            This restaurant is no longer shown as certified on the {r.certBody} list. We&apos;re checking it with {r.certBody} again.
+          </p>
+        )}
+        <div className={styles.detailActions}>
+          <a href={mapsUrl(r.address)} target="_blank" rel="noopener noreferrer" className={styles.dir}>
+            Directions →
+          </a>
+          {r.certEvidenceUrl && (
+            <a href={r.certEvidenceUrl} target="_blank" rel="noopener noreferrer" className={styles.dir}>
+              See the {r.certBody} record →
             </a>
-            {r.certEvidenceUrl && (
-              <a href={r.certEvidenceUrl} target="_blank" rel="noopener noreferrer" className={styles.dir}>
-                See the {r.certBody} record →
-              </a>
-            )}
-            {isPremium && (
-              <a href={`/${r.slug}`} className={styles.full} data-track="restaurant_page_click">
-                View full page →
-              </a>
-            )}
-          </div>
+          )}
+          {isPremium && (
+            <a href={`/${r.slug}`} className={styles.full} data-track="restaurant_page_click">
+              View full page →
+            </a>
+          )}
         </div>
-      )}
+      </div>
 
       <a
         href={claimHref(r.name)}

@@ -6,9 +6,30 @@
 //   import { restaurantPageSchema, blogPostSchema, homepageSchema } from '@/app/lib/schema'
 // ============================================================
 
-const SITE_URL  = 'https://chicagohalalrestaurants.com'
+import { CONTACT_EMAIL } from '@/lib/siteConfig'
+
+// Use the www host: the bare domain 308-redirects here, and canonicals use it.
+const SITE_URL  = 'https://www.chicagohalalrestaurants.com'
 const SITE_NAME = 'Chicago Halal Restaurants'
 const LOGO_URL  = `${SITE_URL}/logo.png`
+
+// Safe to place inside a <script> tag.
+export function jsonLd(data) {
+  return JSON.stringify(data).replace(/</g, '\\u003c')
+}
+
+// faqs = [{ q, a }]
+export function faqSchema(faqs) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(({ q, a }) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  }
+}
 
 // ── Shared publisher block (reused across all schemas) ────────────────────────
 const publisher = {
@@ -74,7 +95,7 @@ export function restaurantPageSchema({ cuisine, neighborhood, restaurants }) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home',                              item: SITE_URL },
-      { '@type': 'ListItem', position: 2, name: `${cuisineLabel} Restaurants`,       item: `${SITE_URL}/${cuisine}` },
+      { '@type': 'ListItem', position: 2, name: `${cuisineLabel} Restaurants`,       item: `${SITE_URL}/${cuisine}/chicago` },
       { '@type': 'ListItem', position: 3, name: `${cuisineLabel} in ${neighborLabel}`, item: pageUrl },
     ],
   }
@@ -166,33 +187,46 @@ export function blogPostSchema({
 // ─────────────────────────────────────────────────────────────────────────────
 // 3. HOMEPAGE  (app/page.js)
 // ─────────────────────────────────────────────────────────────────────────────
-export function homepageSchema({ totalRestaurants }) {
+// restaurants = the shown listings, in page order. The text says "checked
+// against", not "certified", because a listing can be waiting on a renewal.
+export function homepageSchema({ restaurants }) {
   return [
     {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
+      '@id': `${SITE_URL}/#website`,
       name: SITE_NAME,
       url: SITE_URL,
-      description:
-        'Find halal restaurants across Chicago and suburbs. Browse by cuisine or neighborhood.',
-      publisher,
-      potentialAction: {
-        '@type': 'SearchAction',
-        target: { '@type': 'EntryPoint', urlTemplate: `${SITE_URL}/search?q={search_term_string}` },
-        'query-input': 'required name=search_term_string',
-      },
+      inLanguage: 'en-US',
+      publisher: { '@id': `${SITE_URL}/#organization` },
     },
     {
       '@context': 'https://schema.org',
       '@type': 'Organization',
+      '@id': `${SITE_URL}/#organization`,
       name: SITE_NAME,
       url: SITE_URL,
       logo: { '@type': 'ImageObject', url: LOGO_URL },
-      sameAs: [
-        // Add your Facebook, Instagram URLs here when ready
-        // 'https://www.facebook.com/chicagohalalrestaurants',
-      ],
-      description: `Zabihah-certified halal restaurant directory for Chicago and suburbs: ${totalRestaurants} listings, each matched to a current HMS or HFSAA certificate.`,
+      email: CONTACT_EMAIL,
+      telephone: '+1-630-210-4365',
+      areaServed: { '@type': 'City', name: 'Chicago', containedInPlace: { '@type': 'State', name: 'Illinois' } },
+      description: `Free online directory of ${restaurants.length} halal restaurants in Chicago and the suburbs, each checked against the HMS or HFSAA Zabihah certified list. Owners of certified restaurants can claim a listing for free.`,
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: 'Halal restaurants in Chicagoland checked against the HMS and HFSAA lists',
+      numberOfItems: restaurants.length,
+      itemListElement: restaurants.map((r, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: {
+          '@type': 'Restaurant',
+          name: r.name,
+          address: r.address,
+          servesCuisine: toLabel(r.cuisine),
+        },
+      })),
     },
   ]
 }
@@ -256,7 +290,7 @@ export function homepageSchema({ totalRestaurants }) {
 //   import restaurants from '@/app/data/restaurants.json'
 //
 //   export default function Home() {
-//     const schemas = homepageSchema({ totalRestaurants: restaurants.length })
+//     const schemas = homepageSchema({ restaurants: listed })
 //     return (
 //       <>
 //         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }} />
