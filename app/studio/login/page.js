@@ -67,7 +67,7 @@ export default function LoginPage() {
           {busy ? "Logging in…" : "Log in"}
         </button>
         <div className="studio-help" style={{ marginTop: 14, textAlign: "center" }}>
-          New here? <Link href="/studio/signup">Create an account</Link>
+          Featured customer, new here? <Link href="/studio/signup">Create your account</Link>
         </div>
       </form>
     </div>

@@ -4,6 +4,7 @@
 import { generateJSON, StudioAIError } from "../../../../lib/studio/aiProvider";
 import { buildReviewPrompt } from "../../../../lib/studio/prompts";
 import { getSessionFromRequest } from "../../../../lib/studio/session";
+import { hasStudioAccess, noStudioAccess } from "../../../../lib/studio/serverAuth";
 
 export const maxDuration = 60;
 
@@ -12,6 +13,7 @@ export async function POST(request) {
   if (!session) {
     return Response.json({ ok: false, error: "Please log in again." }, { status: 401 });
   }
+  if (!(await hasStudioAccess(session.id))) return noStudioAccess();
 
   let body;
   try {

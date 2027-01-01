@@ -99,6 +99,11 @@ export default function MarketingStudioPage() {
             Start with a free visibility report
           </Link>
         </div>
+        <p className="ms-login">
+          Featured customer? <Link href="/studio/login">Log in to the Studio</Link>
+          {" · "}
+          <Link href="/studio/signup">Create your account</Link>
+        </p>
       </section>
 
       <section className="ms-section">
@@ -179,6 +184,9 @@ export default function MarketingStudioPage() {
         <div className="ms-row">
           <Link href="/advertise" className="ms-btn primary">
             View plans &amp; pricing
+          </Link>
+          <Link href="/studio/login" className="ms-btn ghost">
+            Featured customer? Log in
           </Link>
         </div>
       </section>

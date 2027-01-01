@@ -4,6 +4,7 @@
 import bcrypt from "bcryptjs";
 import { query, ensureSchema } from "../../../../../lib/studio/db";
 import { createSessionToken, serializeSessionCookie } from "../../../../../lib/studio/session";
+import { signupCodeOk } from "../../../../../lib/studio/serverAuth";
 
 function isValidEmail(email) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
@@ -20,6 +21,13 @@ export async function POST(request) {
   const email = String(body?.email || "").trim().toLowerCase();
   const password = String(body?.password || "");
   const restaurantName = String(body?.restaurantName || "").trim().slice(0, 200);
+
+  if (!signupCodeOk(body?.accessCode)) {
+    return Response.json(
+      { ok: false, error: "That access code isn't right. It comes with your Featured Listing welcome message." },
+      { status: 403 }
+    );
+  }
 
   if (!isValidEmail(email)) {
     return Response.json({ ok: false, error: "Enter a valid email address." }, { status: 400 });
@@ -44,8 +52,8 @@ export async function POST(request) {
 
     const passwordHash = await bcrypt.hash(password, 10);
     const result = await query(
-      `INSERT INTO studio_users (email, password_hash, restaurant_name)
-       VALUES ($1, $2, $3)
+      `INSERT INTO studio_users (email, password_hash, restaurant_name, plan, subscription_status)
+       VALUES ($1, $2, $3, 'featured', 'active')
        RETURNING id, email, restaurant_name`,
       [email, passwordHash, restaurantName]
     );
