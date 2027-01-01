@@ -7,6 +7,7 @@ import {
 import { CERT_BODIES, directoryStats } from '@/lib/restaurants'
 import { DEALS_FAQ, PLANS, TOOL_FAQS } from '@/lib/listingInfo'
 import { faqSchema, jsonLd } from '@/app/lib/schema'
+import StudioPromo from '@/components/studio/StudioPromo'
 import allRestaurants from '../data/restaurants.json'
 
 // Counts come from the data and refresh daily.
@@ -129,7 +130,10 @@ export default function Advertise() {
                   fontSize: '0.86rem', color: '#333', paddingLeft: '1.1rem', position: 'relative',
                   wordBreak: 'break-word', overflowWrap: 'anywhere',
                 }}>
-                  <span style={{ position: 'absolute', left: 0, top: '0.15rem', color: GOLD }}>✓</span>{f}
+                  <span style={{ position: 'absolute', left: 0, top: '0.15rem', color: GOLD }}>✓</span>
+                  {f.startsWith('AI Marketing Studio') ? (
+                    <Link href="/marketing-studio" style={{ color: FOREST, fontWeight: 600 }}>{f}</Link>
+                  ) : f}
                 </li>
               ))}
             </ul>
@@ -160,6 +164,8 @@ export default function Advertise() {
         Prefer to pay by Zelle instead of card?{' '}
         <a href="https://wa.me/16302104365" style={{ color: FOREST, fontWeight: 600 }}>Message us on WhatsApp</a> and we'll set you up directly.
       </p>
+
+      <StudioPromo />
 
       {/* Accepted Certifications */}
       <div style={{ background: '#fff', border: '1px solid #e6dfc9', borderRadius: '16px', padding: '1.75rem', marginBottom: '2rem' }}>

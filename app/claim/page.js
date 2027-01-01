@@ -4,6 +4,7 @@ import {
 } from '@/lib/siteConfig'
 
 import { CLAIM_CHECKLIST, TOOL_FAQS } from '@/lib/listingInfo'
+import StudioPromo from '@/components/studio/StudioPromo'
 
 export const metadata = {
   title: 'Claim Your Free Halal Restaurant Listing in Chicago | Chicago Halal Restaurants',
@@ -122,6 +123,8 @@ export default async function ClaimPage({ searchParams }) {
           </div>
         ))}
       </section>
+
+      <StudioPromo />
 
       <p style={{ textAlign: 'center', color: '#888', fontSize: '0.85rem', marginTop: '2rem' }}>
         Want more visibility? <Link href="/advertise" style={{ color: FOREST, fontWeight: 600 }}>See Featured options →</Link>
