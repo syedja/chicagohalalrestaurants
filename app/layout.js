@@ -109,6 +109,10 @@ export default function RootLayout({ children }) {
           <Link href="/advertise" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
             For restaurant owners: claim or fix your listing →
           </Link>
+          <span style={{ color: '#d1d5db', margin: '0 0.6rem' }}>·</span>
+          <Link href="/marketing-studio" style={{ color: '#15803d', fontWeight: 600, textDecoration: 'none' }}>
+            Marketing Studio
+          </Link>
           <VisitCounter />
         </footer>
         <Analytics />
