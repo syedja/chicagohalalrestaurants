@@ -14,8 +14,8 @@ import allRestaurants from '../data/restaurants.json'
 export const revalidate = 86400
 
 export const metadata = {
-  title: 'List Your Halal Restaurant in Chicago for Free | Chicago Halal Restaurants',
-  description: `Owners of HMS or HFSAA certified restaurants in Chicago and the suburbs can claim a free listing. Optional Featured (${PRICE_FEATURED} or ${PRICE_FEATURED_MONTHLY}) adds visibility, never the badge.`,
+  title: 'List Your Halal Restaurant in Chicago for Free',
+  description: `HMS or HFSAA certified restaurants in Chicagoland can claim a free listing. Optional Featured (${PRICE_FEATURED} or ${PRICE_FEATURED_MONTHLY}) adds visibility, never the badge.`,
   alternates: { canonical: 'https://www.chicagohalalrestaurants.com/advertise' },
 }
 

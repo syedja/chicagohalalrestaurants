@@ -30,6 +30,14 @@ function joinList(items) {
   return `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}`
 }
 
+// Search results cut titles past about 60 characters: drop ", IL" when the
+// area name is long (e.g. Glendale Heights).
+function shortTitle(place, count) {
+  const tail = `${count} Checked ${count === 1 ? 'Listing' : 'Listings'}`
+  const full = `Halal Restaurants ${place}: ${tail}`
+  return full.length <= 60 ? full : `Halal Restaurants ${place.replace(/, IL$/, '')}: ${tail}`
+}
+
 export async function generateMetadata({ params }) {
   const { neighborhood } = await params
   const count = publicRestaurants(allRestaurants).filter(r => r.neighborhood === neighborhood).length
@@ -38,7 +46,7 @@ export async function generateMetadata({ params }) {
   // show the whole title and how many checked listings the page has.
   // Not "certified": the count includes listings waiting on a renewal.
   return {
-    title: `Halal Restaurants ${place}: ${count} Checked ${count === 1 ? 'Listing' : 'Listings'}`,
+    title: shortTitle(place, count),
     description: `${count} halal ${count === 1 ? 'restaurant' : 'restaurants'} ${place}, checked against the HMS or HFSAA Zabihah certified list, with the date we checked.`,
     alternates: { canonical: `https://www.chicagohalalrestaurants.com/neighborhood/${neighborhood}` },
   }

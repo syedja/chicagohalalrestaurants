@@ -6,9 +6,9 @@ import Link from "next/link";
 import "./marketing-studio.css";
 
 export const metadata = {
-  title: "AI Marketing Studio for Halal Restaurants | Chicago Halal Restaurants",
+  title: "AI Marketing Studio for Halal Restaurants",
   description:
-    "RestaurantAI Studio writes your Instagram, Facebook, Google Business, and WhatsApp marketing — plus branded promo graphics — built for halal restaurants. Comes with Featured Listings on Chicago Halal Restaurants.",
+    "Instagram, Facebook, Google Business and WhatsApp posts plus promo graphics, written for halal restaurants. Included with a Featured Listing.",
   alternates: {
     canonical: "https://www.chicagohalalrestaurants.com/marketing-studio",
   },
