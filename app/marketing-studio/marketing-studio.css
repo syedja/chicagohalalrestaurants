@@ -84,6 +84,17 @@
   background: #f0f7f1;
 }
 
+.ms-login {
+  margin: 18px 0 0;
+  font-size: 14.5px;
+  color: #4b5563;
+}
+
+.ms-login a {
+  color: #15803d;
+  font-weight: 600;
+}
+
 .ms-section {
   padding: 34px 0 8px;
 }

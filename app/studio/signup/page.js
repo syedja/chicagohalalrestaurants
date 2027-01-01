@@ -9,6 +9,7 @@ export default function SignupPage() {
   const [restaurantName, setRestaurantName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [accessCode, setAccessCode] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
@@ -25,11 +26,11 @@ export default function SignupPage() {
         method: "POST",
         credentials: "include",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ email, password, restaurantName }),
+        body: JSON.stringify({ email, password, restaurantName, accessCode }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Couldn't create your account.");
-      router.push("/studio/billing");
+      router.push("/studio/onboarding");
     } catch (err) {
       setError(err.message);
       setBusy(false);
@@ -41,10 +42,23 @@ export default function SignupPage() {
       <div className="studio-eyebrow">Get started</div>
       <h1 className="studio-page-title">Create your account</h1>
       <p className="studio-page-sub">
-        One account, saved on our servers — your profile and posts follow you to any
-        device.
+        For Featured Listing customers. Enter the access code from your welcome
+        message. Don&apos;t have one?{" "}
+        <Link href="/advertise">See Featured Listings</Link>.
       </p>
       <form className="studio-card" onSubmit={submit}>
+        <div className="studio-field">
+          <label className="studio-label">
+            Access code
+            <input
+              className="studio-input"
+              value={accessCode}
+              onChange={(e) => setAccessCode(e.target.value)}
+              autoComplete="off"
+              required
+            />
+          </label>
+        </div>
         <div className="studio-field">
           <label className="studio-label">
             Restaurant name
