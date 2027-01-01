@@ -45,7 +45,7 @@
     "listingStatus": "listed",
     "certBody": "HMS",
     "certNumber": "HMS #4",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
@@ -53,13 +53,17 @@
       "Veal",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/bundoo-khan-restaurant",
     "town": "Chicago (Devon Ave)",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #4, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #4, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -125,7 +129,7 @@
     "listingStatus": "listed",
     "certBody": "HMS",
     "certNumber": "HMS #97",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
@@ -133,13 +137,17 @@
       "Veal",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/ali-nihari",
     "town": "Chicago (Devon Ave)",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #97, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #97, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -376,7 +384,7 @@
     "listingStatus": "listed",
     "certBody": "HMS",
     "certNumber": "HMS #15",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
@@ -384,13 +392,17 @@
       "Veal",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/tabaq-restaurant",
     "town": "Chicago",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #15, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #15, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -408,7 +420,7 @@
     "listingStatus": "listed",
     "certBody": "HMS",
     "certNumber": "HMS #18",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
@@ -416,13 +428,17 @@
       "Veal",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/khan-bbq",
     "town": "Chicago (Devon Ave)",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #18, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #18, status Reinstated / Recertified, valid through 2027-12-31"
       }
     ]
   },
@@ -538,7 +554,7 @@
     "listingStatus": "listed",
     "certBody": "HMS",
     "certNumber": "HMS #130",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
@@ -546,13 +562,17 @@
       "Veal",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/zahid-nihari",
     "town": "Streamwood",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #130, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #130, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -570,19 +590,23 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #3221",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Goat",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/kabab-mahal",
     "town": "Villa Park",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #3221, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #3221, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -1644,19 +1668,23 @@
     "listingStatus": "listed",
     "certBody": "HMS",
     "certNumber": "HMS #79",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/al-safa-restaurant",
     "town": "Chicago",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #79, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #79, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -2521,20 +2549,24 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #974",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
       "Veal",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/milliy-family-restaurant",
     "town": "Naperville",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #974, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #974, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -2901,18 +2933,22 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #93",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/student-burger",
     "town": "Addison",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #93, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #93, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -2942,18 +2978,22 @@
     "listingStatus": "listed",
     "certBody": "HMS",
     "certNumber": "HMS #474",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/the-halal-burger-1",
     "town": "Chicago",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #474, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #474, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -2996,20 +3036,24 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #7",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
       "Goat",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/halal-express-cusine",
     "town": "Oakbrook Terrace",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #7, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #7, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -3429,20 +3473,24 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #3376",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
       "Goat",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/jk-kabab-naperville",
     "town": "Naperville",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #3376, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #3376, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -3532,7 +3580,7 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #29",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
@@ -3540,13 +3588,17 @@
       "Veal",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/bundoo-khan-express",
     "town": "Naperville",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #29, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #29, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -3637,7 +3689,7 @@
       "Goat",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/chicago-pros",
     "town": "Hanover Park",
     "statusLog": [
@@ -3685,19 +3737,23 @@
     "listingStatus": "listed",
     "certBody": "HMS",
     "certNumber": "HMS #141",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/lazzat-uzbek-restaurant",
     "town": "Hanover Park",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #141, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #141, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -3727,19 +3783,23 @@
     "listingStatus": "listed",
     "certBody": "HMS",
     "certNumber": "HMS #90",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/la-charanga-mexican-halal",
     "town": "Rolling Meadows",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #90, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #90, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -3781,20 +3841,24 @@
     "listingStatus": "listed",
     "certBody": "HMS",
     "certNumber": "HMS #2893",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
       "Goat",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/the-halal-steakhouse",
     "town": "Hanover Park",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #2893, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #2893, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -4180,7 +4244,7 @@
       "Lamb",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/nyc-halal-eats-lombard",
     "town": "Lombard",
     "statusLog": [
@@ -4240,18 +4304,22 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #88",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/sweet-reserve-bakery",
     "town": "Lombard",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #88, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #88, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -4353,18 +4421,22 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #3320",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/rude-rooster",
     "town": "Lombard",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #3320, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #3320, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -4454,18 +4526,22 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #2002",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/fyve-bros",
     "town": "Glendale Heights",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #2002, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #2002, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -4495,18 +4571,22 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #69",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/fahrenheit",
     "town": "Glendale Heights",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #69, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #69, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -4524,19 +4604,23 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #32",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/nay-restaurant",
     "town": "Glendale Heights",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #32, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #32, status Reinstated / Recertified, valid through 2027-12-31"
       }
     ]
   },
@@ -4614,7 +4698,7 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #3197",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
@@ -4622,13 +4706,17 @@
       "Veal",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-18",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/jbeez",
     "town": "Carol Stream",
     "statusLog": [
       {
         "date": "2026-12-18",
         "note": "Listed: on the HMS list as HMS #3197, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #3197, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -4883,7 +4971,7 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #3395",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
@@ -4891,13 +4979,17 @@
       "Veal",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-29",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/taj-restaurant-and-banquet",
     "town": "Bolingbrook",
     "statusLog": [
       {
         "date": "2026-12-29",
         "note": "Listed: on the HMS list as HMS #3395, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #3395, status Certified, valid through 2027-12-31"
       }
     ]
   },
@@ -4948,7 +5040,7 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #259",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Lamb",
@@ -4956,13 +5048,17 @@
       "Veal",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-29",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/3-chefs-persian-cuisine",
     "town": "Aurora",
     "statusLog": [
       {
         "date": "2026-12-29",
         "note": "Listed: on the HMS list as HMS #259, valid through 2026-12-31"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #259, status Reinstated / Recertified, valid through 2027-12-31"
       }
     ]
   },
@@ -5060,12 +5156,12 @@
     "certStatus": "certified",
     "certBody": "HMS",
     "certNumber": "HMS #3333",
-    "certValidThrough": "2026-12-31",
+    "certValidThrough": "2027-12-31",
     "certMeats": [
       "Chicken",
       "Beef"
     ],
-    "certCheckedAt": "2026-12-30",
+    "certCheckedAt": "2027-01-01",
     "certEvidenceUrl": "https://hmsusa.org/certified-detail/villa-palermo",
     "town": "Chicago (Devon Ave)",
     "reviewNote": "Owner asked to be listed (email, Dec 5, 2026). Listing decided by the HMS record only. HMS certifies Chicken and Beef; the owner's 'all meats' is not used.",
@@ -5073,6 +5169,10 @@
       {
         "date": "2026-12-30",
         "note": "Listed: on the HMS list as HMS #3333, valid through 2026-12-31 (Chicken, Beef)"
+      },
+      {
+        "date": "2027-01-01",
+        "note": "Renewed: on the HMS list as HMS #3333, status Certified, valid through 2027-12-31"
       }
     ]
   }
