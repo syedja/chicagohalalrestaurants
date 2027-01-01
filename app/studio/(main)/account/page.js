@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { PLANS } from "../../../../lib/studio/billingPlans";
+import { CONTACT_EMAIL } from "../../../../lib/siteConfig";
 
 const STATUS_LABELS = {
   trialing: "Free trial",
@@ -74,7 +75,15 @@ export default function AccountPage() {
       <h1 className="studio-page-title">Billing</h1>
 
       <div className="studio-card" style={{ marginBottom: 18 }}>
-        {plan ? (
+        {status?.plan === "featured" ? (
+          <>
+            <strong style={{ fontSize: 17 }}>Studio included with your Featured Listing</strong>
+            <p className="studio-kicker" style={{ marginTop: 6 }}>
+              To change or cancel your Featured Listing, email{" "}
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+            </p>
+          </>
+        ) : plan ? (
           <>
             <div className="studio-row" style={{ marginBottom: 6 }}>
               <strong style={{ fontSize: 17 }}>
@@ -138,7 +147,7 @@ export default function AccountPage() {
               You don't have an active plan yet.
             </p>
             <Link href="/studio/billing" className="studio-btn primary">
-              View plans
+              Turn on my Studio
             </Link>
           </>
         )}

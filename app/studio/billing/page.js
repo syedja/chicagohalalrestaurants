@@ -1,128 +1,102 @@
 "use client";
 
+// Shown when a logged-in account doesn't have Studio access yet.
+// Dec 31, 2026: the Studio comes with a Featured Listing. The old $149/$249
+// Studio plans are no longer offered here.
+
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import { PLANS, TRIAL_DAYS } from "../../../lib/studio/billingPlans";
 import { checkAuth } from "../../../lib/studio/authClient";
-
-const PAID_PLANS = [PLANS.essentials, PLANS.growth];
-const PROVIDERS = [
-  { id: "stripe", label: "Pay with card (Stripe)" },
-  { id: "paypal", label: "Pay with PayPal" },
-];
+import {
+  STRIPE_FEATURED_URL,
+  STRIPE_FEATURED_MONTHLY_URL,
+  PRICE_FEATURED,
+  PRICE_FEATURED_MONTHLY,
+} from "../../../lib/siteConfig";
 
 export default function BillingPage() {
   const router = useRouter();
   const [ready, setReady] = useState(false);
-  const [planId, setPlanId] = useState("essentials");
-  const [provider, setProvider] = useState("stripe");
+  const [accessCode, setAccessCode] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
   useEffect(() => {
     checkAuth().then((user) => {
-      if (!user) {
-        router.replace("/studio/login");
-      } else {
-        setReady(true);
-      }
+      if (!user) router.replace("/studio/login");
+      else setReady(true);
     });
   }, [router]);
 
-  if (!ready) return null;
-
-  async function startCheckout() {
+  async function activate(e) {
+    e.preventDefault();
     setError("");
     setBusy(true);
     try {
-      const path =
-        provider === "stripe" ? "/api/studio/billing/checkout" : "/api/studio/billing/paypal-create";
-      const res = await fetch(path, {
+      const res = await fetch("/api/studio/auth/activate", {
         method: "POST",
         credentials: "include",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ plan: planId }),
+        body: JSON.stringify({ accessCode }),
       });
       const data = await res.json();
-      if (!res.ok || !data.url) throw new Error(data.error || "Couldn't start checkout.");
-      window.location.href = data.url;
+      if (!res.ok) throw new Error(data.error || "Couldn't turn on your Studio.");
+      router.push("/studio/onboarding");
     } catch (err) {
       setError(err.message);
       setBusy(false);
     }
   }
 
+  if (!ready) return null;
+
   return (
-    <div style={{ maxWidth: 640, margin: "40px auto" }}>
-      <div className="studio-eyebrow">We run your marketing for you</div>
-      <h1 className="studio-page-title">{TRIAL_DAYS} days free, then billed monthly</h1>
+    <div style={{ maxWidth: 520, margin: "48px auto" }}>
+      <div className="studio-eyebrow">Marketing Studio</div>
+      <h1 className="studio-page-title">The Studio comes with Featured Listings</h1>
       <p className="studio-page-sub">
-        Pick a plan. You won't be charged for {TRIAL_DAYS} days, and you can cancel
-        anytime before then.
+        Featured customer? Enter the access code from your welcome message to turn on
+        your Studio.
       </p>
 
-      <div className="studio-kicker" style={{ marginBottom: 16 }}>
-        Just want the free directory listing, no service? {" "}
-        <Link href="/grade">Get listed free</Link> — no account needed.
-      </div>
-
-      <div className="studio-grid cols-2" style={{ marginBottom: 24 }}>
-        {PAID_PLANS.map((p) => (
-          <button
-            type="button"
-            key={p.id}
-            className={`studio-tile${planId === p.id ? " selected" : ""}`}
-            onClick={() => setPlanId(p.id)}
-            style={{ textAlign: "left" }}
-          >
-            <div className="studio-tile-label">
-              {p.label} — {p.price}
-              {p.period}
-            </div>
-            <ul style={{ margin: "8px 0 0", paddingLeft: 18, fontSize: 13.5, color: "var(--ink-soft)" }}>
-              {p.features.map((f, i) => (
-                <li key={i}>{f}</li>
-              ))}
-            </ul>
-          </button>
-        ))}
-      </div>
-
-      <div className="studio-field">
-        <span className="studio-label">Payment method</span>
-        <div className="studio-checks">
-          {PROVIDERS.map((p) => (
-            <label key={p.id} className={`studio-check${provider === p.id ? " on" : ""}`}>
-              <input
-                type="radio"
-                name="provider"
-                checked={provider === p.id}
-                onChange={() => setProvider(p.id)}
-              />
-              {p.label}
-            </label>
-          ))}
+      <form className="studio-card" onSubmit={activate} style={{ marginBottom: 20 }}>
+        <div className="studio-field">
+          <label className="studio-label">
+            Access code
+            <input
+              className="studio-input"
+              value={accessCode}
+              onChange={(e) => setAccessCode(e.target.value)}
+              autoComplete="off"
+              required
+            />
+          </label>
         </div>
-      </div>
+        {error ? <div className="studio-alert">{error}</div> : null}
+        <button type="submit" className="studio-btn primary" disabled={busy} style={{ width: "100%" }}>
+          {busy ? "Checking…" : "Turn on my Studio"}
+        </button>
+      </form>
 
-      {error ? <div className="studio-alert">{error}</div> : null}
-
-      <button
-        type="button"
-        className="studio-btn primary"
-        onClick={startCheckout}
-        disabled={busy}
-        style={{ width: "100%", marginTop: 8 }}
-      >
-        {busy ? "Starting checkout…" : `Start ${TRIAL_DAYS}-day free trial with ${provider === "stripe" ? "card" : "PayPal"}`}
-      </button>
-      <div className="studio-help" style={{ textAlign: "center", marginTop: 10 }}>
-        Prefer to pay by Zelle or check instead? {" "}
-        <a href="https://wa.me/16302104365" target="_blank" rel="noopener">
-          Message us on WhatsApp
-        </a>{" "}
-        and we'll set you up directly.
+      <div className="studio-card">
+        <strong style={{ fontSize: 17 }}>Not Featured yet?</strong>
+        <p style={{ margin: "6px 0 14px" }}>
+          Featured is {PRICE_FEATURED} or {PRICE_FEATURED_MONTHLY}. It includes the
+          Marketing Studio, highlighted placement and your own restaurant page. We send
+          your access code after you sign up.
+        </p>
+        <div className="studio-row" style={{ gap: 10, flexWrap: "wrap" }}>
+          <a href={STRIPE_FEATURED_URL} target="_blank" rel="noopener noreferrer" className="studio-btn primary">
+            Get Featured: pay yearly
+          </a>
+          <a href={STRIPE_FEATURED_MONTHLY_URL} target="_blank" rel="noopener noreferrer" className="studio-btn ghost">
+            Pay {PRICE_FEATURED_MONTHLY.replace("/mo", "")} monthly
+          </a>
+        </div>
+        <p className="studio-kicker" style={{ marginTop: 12 }}>
+          <Link href="/advertise">See everything in Featured</Link>
+        </p>
       </div>
     </div>
   );
